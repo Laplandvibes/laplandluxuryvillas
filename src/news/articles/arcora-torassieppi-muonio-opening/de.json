@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-cars",
+      "title": "Transfers gibt es nur mit den Paketen",
+      "text": "Flughafentransfers von Kittilä oder Enontekiö gehören zu den Arcora Stay-Paketen über drei und vier Nächte. Wenn Sie nur ein Zimmer buchen, bringt Sie ein Mietwagen ab dem Flughafen Kittilä ans Ziel.",
+      "items": [
+        "Mietwagen in Kittilä"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Vier Möglichkeiten zu übernachten"
     },

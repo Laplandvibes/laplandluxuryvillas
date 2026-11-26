@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Il prezzo cambia molto con le date",
+      "text": "Lo stesso igloo di vetro costa diverse volte di più subito prima di Natale che nelle prime settimane di apertura. Confronti gli alloggi a Rovaniemi per le Sue date.",
+      "items": [
+        "Alloggi a Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Per l’area non esiste un piano particolareggiato: l’edificazione è regolata dal piano regolatore generale. Il Comune non vende i lotti ma li concede in locazione per un massimo di 30 anni, e nel settembre 2025 gli operatori attivi nell’area o con lotti prenotati erano 17."
     },

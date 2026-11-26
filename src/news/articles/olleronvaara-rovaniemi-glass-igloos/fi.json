@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Hinta riippuu päivistä",
+      "text": "Sama lasi-iglu maksaa juuri ennen joulua moninkertaisesti sen ensimmäisiin viikkoihin verrattuna. Vertaa Rovaniemen majoituksia omille päivillesi.",
+      "items": [
+        "Rovaniemen majoitukset"
+      ]
+    },
+    {
       "t": "p",
       "text": "Alueella ei ole asemakaavaa, vaan rakentamista ohjaa yleiskaava. Kaupunki ei myy rakennuspaikkoja vaan vuokraa niitä enintään 30 vuodeksi, ja syyskuussa 2025 alueella oli toimintaa tai varauksia 17 toimijalla."
     },

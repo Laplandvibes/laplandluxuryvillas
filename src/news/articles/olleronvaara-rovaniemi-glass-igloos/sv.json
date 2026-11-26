@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Priset beror mycket på datumen",
+      "text": "Samma glasiglo kostar flera gånger mer strax före jul än under de första veckorna. Jämför boenden i Rovaniemi för dina egna datum.",
+      "items": [
+        "Boenden i Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Området saknar detaljplan, och byggandet styrs av en översiktsplan. Staden säljer inte tomterna utan arrenderar ut dem för högst 30 år, och i september 2025 hade 17 aktörer verksamhet eller tomtreservationer i området."
     },

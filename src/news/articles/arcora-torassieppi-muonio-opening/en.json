@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-cars",
+      "title": "Transfers come only with the packages",
+      "text": "Return transfers from Kittilä or Enontekiö are part of the three- and four-night Arcora Stay packages. If you book a room only, a car from Kittilä airport covers the drive.",
+      "items": [
+        "Car rental in Kittilä"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Four ways to stay"
     },

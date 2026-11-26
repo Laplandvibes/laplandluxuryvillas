@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Le prix varie beaucoup selon les dates",
+      "text": "Le même igloo de verre coûte plusieurs fois plus cher juste avant Noël que pendant ses premières semaines. Comparez les hébergements à Rovaniemi pour vos dates.",
+      "items": [
+        "Hébergements à Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "La zone n’a pas de plan d’aménagement détaillé ; la construction y est encadrée par un plan général d’aménagement. La ville ne vend pas les terrains à bâtir, elle les loue pour 30 ans au maximum, et en septembre 2025, 17 opérateurs y étaient actifs ou y avaient réservé des terrains."
     },

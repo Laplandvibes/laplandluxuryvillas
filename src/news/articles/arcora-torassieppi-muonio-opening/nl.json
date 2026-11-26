@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-cars",
+      "title": "Transfers zitten alleen in de pakketten",
+      "text": "Luchthaventransfers vanaf Kittilä of Enontekiö horen bij de Arcora Stay-pakketten van drie en vier nachten. Boekt u alleen een kamer, dan brengt een huurauto vanaf de luchthaven van Kittilä u er.",
+      "items": [
+        "Huurauto in Kittilä"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Vier manieren om te verblijven"
     },

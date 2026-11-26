@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "Der Preis hängt stark vom Datum ab",
+      "text": "Dasselbe Glasiglu kostet kurz vor Weihnachten ein Mehrfaches dessen, was es in den ersten Wochen kostet. Vergleichen Sie Unterkünfte in Rovaniemi für Ihre Reisedaten.",
+      "items": [
+        "Unterkünfte in Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "Einen Bebauungsplan gibt es für das Gebiet nicht; die Bebauung steuert ein Flächennutzungsplan. Die Stadt verkauft die Baugrundstücke nicht, sondern verpachtet sie für höchstens 30 Jahre. Im September 2025 waren in dem Gebiet 17 Betreiber tätig oder hatten dort Grundstücke reserviert."
     },

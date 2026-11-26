@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "El precio depende mucho de la fecha",
+      "text": "El mismo iglú de cristal cuesta varias veces más justo antes de Navidad que en sus primeras semanas. Compare alojamientos en Rovaniemi para sus fechas.",
+      "items": [
+        "Alojamiento en Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "La zona no cuenta con un plan urbanístico detallado; la construcción se rige por un plan general. La ciudad no vende los terrenos, sino que los arrienda por un máximo de 30 años, y en septiembre de 2025 había 17 operadores con actividad o con terrenos reservados en la zona."
     },

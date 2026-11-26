@@ -22,6 +22,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-cars",
+      "title": "Transfer ingår bara i paketen",
+      "text": "Flygplatstransfer från Kittilä eller Enontekiö ingår i paketen Arcora Stay på tre och fyra nätter. Bokar du bara ett rum tar du dig dit med hyrbil från Kittilä flygplats.",
+      "items": [
+        "Hyrbil i Kittilä"
+      ]
+    },
+    {
       "t": "h2",
       "text": "Fyra sätt att bo"
     },

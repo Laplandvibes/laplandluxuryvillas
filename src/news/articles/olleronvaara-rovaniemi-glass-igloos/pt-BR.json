@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "O preço muda muito conforme a data",
+      "text": "O mesmo iglu de vidro custa várias vezes mais pouco antes do Natal do que nas primeiras semanas. Compare hospedagens em Rovaniemi para as suas datas.",
+      "items": [
+        "Hospedagem em Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "A área não tem plano urbanístico detalhado; a construção é orientada por um plano diretor. A prefeitura não vende os terrenos, mas os arrenda por até 30 anos, e em setembro de 2025 havia 17 operadores com atividade ou terrenos reservados na área."
     },

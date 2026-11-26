@@ -21,6 +21,15 @@
       ]
     },
     {
+      "t": "embed",
+      "id": "action-stay",
+      "title": "The price depends on the dates",
+      "text": "The same glass igloo costs several times more just before Christmas than in its first weeks. Compare places to stay in Rovaniemi for your own dates.",
+      "items": [
+        "Stays in Rovaniemi"
+      ]
+    },
+    {
       "t": "p",
       "text": "There is no detailed zoning plan for the area; building is guided by a general plan. The city does not sell the building sites but leases them for up to 30 years, and in September 2025 there were 17 operators active or holding reservations in the area."
     },

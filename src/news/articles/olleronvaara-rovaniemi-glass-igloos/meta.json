@@ -106,6 +106,11 @@
     },
     "facts-hinnat": {
       "kind": "facts"
+    },
+    "action-stay": {
+      "type": "action",
+      "kind": "stay",
+      "href": "https://go.laplandvibes.com/go/hotels?sid=news_olleronvaara_igloos_stay&ss=Rovaniemi"
     }
   },
   "ogCard": {

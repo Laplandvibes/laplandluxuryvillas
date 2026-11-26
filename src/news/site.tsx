@@ -27,6 +27,7 @@ import type { NewsBlock, NewsMeta } from './types'
 import { ScaleFigure } from './embeds'
 import { renderFactsEmbed } from './factsEmbeds'
 import './news.css'
+import { renderActionEmbed } from './actionEmbed'
 
 export const SITE = {
   name: 'LaplandLuxuryVillas',
@@ -90,6 +91,9 @@ export function useNewsHead(m: {
 }
 
 export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: NewsMeta): ReactNode {
+  // Toimintanappi (actionEmbed.tsx, 26.11.2026) ensin: type 'action'.
+  const action = renderActionEmbed(block, meta)
+  if (action) return action
   // Tietokortit (facts/bars) ensin; sivuston oma mitta-asteikko (embeds.tsx) ennallaan.
   const facts = renderFactsEmbed(block, meta)
   if (facts) return facts
