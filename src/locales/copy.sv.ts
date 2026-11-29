@@ -181,7 +181,7 @@ const sv: SiteCopy = {
     packages: {
       "eyebrow": "Färdiga veckor",
       "h2": "Tre veckor i Lappland, planerade in i sista kvällen.",
-      "lede": "Välj villan, lägg till bilen från flygplatsen och boka den enda kväll som måste bli rätt. Varje länk nedan går till partnerns egen bokningssida, med priset synligt.",
+      "lede": "Välj villan, lägg till bilen från flygplatsen och boka den enda kväll som måste bli rätt. Varje länk nedan går till partnerns egen bokningssida. För bilen syns priserna så fort du fyller i dina resdatum.",
       "season": "Säsong",
       "stay": "Var du sover",
       "car": "Hur du tar dig fram",

@@ -187,7 +187,7 @@ const ptBR: SiteCopy = {
     packages: {
       "eyebrow": "Semanas prontas",
       "h2": "Três semanas na Lapônia, planejadas até a última noite.",
-      "lede": "Cada link abaixo leva à página de reservas do próprio parceiro, com o preço visível antes de você decidir.",
+      "lede": "Cada link abaixo leva à página de reservas do próprio parceiro. No caso do carro, os preços aparecem assim que você informar as datas.",
       "season": "Temporada",
       "stay": "Onde você dorme",
       "car": "Como você se desloca",

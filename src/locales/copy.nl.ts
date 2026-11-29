@@ -181,7 +181,7 @@ const nl: SiteCopy = {
     packages: {
       "eyebrow": "Kant-en-klare weken",
       "h2": "Drie weken Lapland, tot de laatste avond uitgewerkt.",
-      "lede": "Kies de villa, voeg de auto vanaf de luchthaven toe en boek die ene avond die goed moet gaan. Elke link hieronder gaat naar de eigen boekingspagina van de partner, met de prijs in beeld.",
+      "lede": "Kies de villa, voeg de auto vanaf de luchthaven toe en boek die ene avond die goed moet gaan. Elke link hieronder gaat naar de eigen boekingspagina van de partner. Bij de huurauto verschijnen de prijzen zodra u uw reisdata invult.",
       "season": "Seizoen",
       "stay": "Waar u slaapt",
       "car": "Hoe u zich verplaatst",

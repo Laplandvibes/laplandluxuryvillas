@@ -187,7 +187,7 @@ const de: SiteCopy = {
     packages: {
       "eyebrow": "Fertige Wochen",
       "h2": "Drei Wochen in Lappland, geplant bis zum letzten Abend.",
-      "lede": "Wählen Sie die Villa, nehmen Sie den Mietwagen ab Flughafen dazu und buchen Sie den einen Abend, der sitzen muss. Jeder Link unten führt zur Buchungsseite des Partners, mit sichtbarem Preis.",
+      "lede": "Wählen Sie die Villa, nehmen Sie den Mietwagen ab Flughafen dazu und buchen Sie den einen Abend, der sitzen muss. Jeder Link unten führt zur Buchungsseite des Partners. Beim Mietwagen erscheinen die Preise, sobald Sie Ihre Reisedaten eingeben.",
       "season": "Saison",
       "stay": "Wo Sie schlafen",
       "car": "Wie Sie unterwegs sind",

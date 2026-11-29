@@ -187,7 +187,7 @@ const fi: SiteCopy = {
     packages: {
       "eyebrow": "Valmiit viikot",
       "h2": "Kolme Lapin viikkoa, suunniteltu viimeistä iltaa myöten.",
-      "lede": "Valitse huvila, lisää auto lentokentältä ja varaa se yksi ilta, jonka pitää onnistua. Jokainen linkki vie kumppanin omalle varaussivulle, hinta näkyvissä.",
+      "lede": "Valitse huvila, lisää auto lentokentältä ja varaa se yksi ilta, jonka pitää onnistua. Jokainen linkki vie kumppanin omalle varaussivulle. Autojen hinnat näkyvät heti, kun syötät matkasi päivät.",
       "season": "Kausi",
       "stay": "Missä nukut",
       "car": "Miten liikut",

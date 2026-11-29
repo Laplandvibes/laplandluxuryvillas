@@ -187,7 +187,7 @@ const es: SiteCopy = {
     packages: {
       "eyebrow": "Semanas ya preparadas",
       "h2": "Tres semanas en Laponia, planificadas hasta la última noche.",
-      "lede": "Elija la villa, añada el coche desde el aeropuerto y reserve la única noche que tiene que salir bien. Todos los enlaces de abajo llevan a la página de reservas del propio socio, con el precio a la vista.",
+      "lede": "Elija la villa, añada el coche desde el aeropuerto y reserve la única noche que tiene que salir bien. Todos los enlaces de abajo llevan a la página de reservas del propio socio. En el caso del coche, los precios aparecen en cuanto introduzca sus fechas.",
       "season": "Temporada",
       "stay": "Dónde duerme",
       "car": "Cómo se mueve",

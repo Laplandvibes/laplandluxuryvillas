@@ -187,7 +187,7 @@ const en: SiteCopy = {
     packages: {
       "eyebrow": "Ready-made weeks",
       "h2": "Three Lapland weeks, planned down to the last evening.",
-      "lede": "Pick the villa, add the car from the airport and book the one evening that has to be right. Every link below goes to the partner's own booking page, with the price in view.",
+      "lede": "Pick the villa, add the car from the airport and book the one evening that has to be right. Every link below opens the partner's own booking page. For the car, the prices appear as soon as you enter your dates.",
       "season": "Season",
       "stay": "Where you sleep",
       "car": "How you get around",
