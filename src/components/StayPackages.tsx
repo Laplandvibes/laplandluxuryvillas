@@ -31,7 +31,8 @@ import nordicnestPicks from '../shared/ads/data/nordicnestPicks'
  *   stay   /go/hotels with the property's Sembo/Trip.com ids (fi → Sembo,
  *          other languages → Trip.com; "view options" where the partner
  *          serving this language has no page for the property)
- *   car    /go/cars with the airport IATA (EconomyBookings pre-filled)
+ *   car    /go/discovercars with the airport IATA (the DiscoverCars page of
+ *          that airport; the reader picks the dates there, 29.11.2026)
  *   night  /go/activities (GetYourGuide search or product) or, for the
  *          private chef, the site's own inquiry page: no partner sells it,
  *          or a paid partner's own page (Visit Inari's Lake Inari cruise)
@@ -212,7 +213,7 @@ export default function StayPackages() {
             const nearbyHref = property
               ? buildAffiliateUrl({ partner: 'hotels', sid: `package_${pk.key}_area`, destination: property.city, lang })
               : null
-            const carHref = buildAffiliateUrl({ partner: 'cars', sid: `package_${pk.key}_car`, query: { pickup_location: pk.iata }, lang })
+            const carHref = buildAffiliateUrl({ partner: 'discovercars', sid: `package_${pk.key}_car`, query: { pickup_location: pk.iata }, lang })
             const night = pk.night
             const nightHref =
               night.kind === 'search'

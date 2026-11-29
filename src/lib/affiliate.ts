@@ -8,6 +8,7 @@
 
 import { PROPERTIES, type Property, type PropertyKey } from '../data/properties'
 import { GYG_LOCALE_PREFIX, gygProductPath } from '../shared/gyg/picks'
+import { discoverCarsUrl } from './discoverCars'
 
 // The Worker injects partner_id and the `lv_<domain>_<sid>` campaign tag from
 // the Referer, so neither belongs in this file any more.
@@ -17,7 +18,7 @@ export type Partner =
   | 'hotels'
   | 'hotels-seasonal'
   | 'hotels-budget'
-  | 'cars'
+  | 'discovercars'
   | 'activities'
 
 
@@ -36,21 +37,6 @@ const HOTELS_LOCALE: Record<Lang, string> = {
   it: "it_IT",
   nl: "nl_NL",
   sv: "sv_SE",
-};
-
-const CARS_LANG: Record<Lang, string> = {
-  en: "en",
-  fi: "fi",
-  de: "de",
-  ja: "ja",
-  es: "es",
-  "pt-BR": "pt",
-  "zh-CN": "zh",
-  ko: "ko",
-  fr: "fr",
-  it: "it",
-  nl: "nl",
-  sv: "sv",
 };
 
 export interface BuildAffiliateOptions {
@@ -86,16 +72,21 @@ export function buildAffiliateUrl({
     return gygProduct(destination ?? "", sid);
   }
 
-  // ─── Hotels / Cars via Worker ─────────────────────────────────────────
+  // ─── Cars: DiscoverCars via Worker ────────────────────────────────────
+  // Vesa 29.11.2026: every car rental button goes to DiscoverCars
+  // (EconomyBookings /go/cars stays only on social posts). The Worker reads
+  // pickup_location (IATA) and a dest on discovercars.com: the airport page
+  // in the reader's language. DiscoverCars takes no dates in the address, so
+  // none are sent and the reader picks the dates on its page.
+  if (partner === "discovercars") {
+    return discoverCarsUrl(String(destination || query?.pickup_location || "RVN"), lang, sid);
+  }
+
+  // ─── Hotels via Worker ────────────────────────────────────────────────
   const params = new URLSearchParams();
   params.set("sid", sid);
 
-  if (destination) {
-    // 🔴 cars käyttää pickup_location=IATA, EI ss:ää — ss=IATA valuu EB:n
-    // ?location=-tekstihakuun, jonka EB pudottaa tyhjäksi etusivuksi (3.8.2026).
-    if (partner === "cars") params.set('pickup_location', destination);
-    else params.set('ss', anchorHotelsSs(partner, destination));
-  }
+  if (destination) params.set('ss', anchorHotelsSs(partner, destination));
 
   if (partner === "hotels" || partner === "hotels-seasonal" || partner === "hotels-budget") {
     params.set("locale", HOTELS_LOCALE[lang]);
@@ -109,8 +100,6 @@ export function buildAffiliateUrl({
       params.set("trip_city", property.trip[0]);
       params.set("trip_hotel", property.trip[1]);
     }
-  } else if (partner === "cars") {
-    params.set("lang", CARS_LANG[lang]);
   }
 
   if (query) {
@@ -193,12 +182,12 @@ function toSnake(key: string): string {
   return key.replace(/([a-z0-9])([A-Z])/g, '$1_$2').toLowerCase()
 }
 
-// ─── EconomyBookings (cars) — premium pickup hubs ────────────────────────────
+// ─── DiscoverCars (cars) — premium pickup hubs ───────────────────────────────
 export const CARS = (lang: Lang = "en") => ({
-  fromHelsinki: buildAffiliateUrl({ partner: 'cars', sid: 'cars_helsinki', query: { pickup_location: 'HEL' }, lang }),
-  fromRovaniemi: buildAffiliateUrl({ partner: 'cars', sid: 'cars_rovaniemi', query: { pickup_location: 'RVN' }, lang }),
-  fromKittila: buildAffiliateUrl({ partner: 'cars', sid: 'cars_kittila', query: { pickup_location: 'KTT' }, lang }),
-  fromIvalo: buildAffiliateUrl({ partner: 'cars', sid: 'cars_ivalo', query: { pickup_location: 'IVL' }, lang }),
+  fromHelsinki: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_helsinki', query: { pickup_location: 'HEL' }, lang }),
+  fromRovaniemi: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_rovaniemi', query: { pickup_location: 'RVN' }, lang }),
+  fromKittila: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_kittila', query: { pickup_location: 'KTT' }, lang }),
+  fromIvalo: buildAffiliateUrl({ partner: 'discovercars', sid: 'cars_ivalo', query: { pickup_location: 'IVL' }, lang }),
 })
 
 // ─── GetYourGuide — through the Worker, as a real SEARCH ─────────────────────
