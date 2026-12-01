@@ -143,11 +143,14 @@ export default function CabinCarousel({ sid, attached = false }: { sid: string; 
         </div>
       </div>
 
-      {/* Horizontal rail: scrolls on small screens, three across from sm up.
+      {/* Horizontal rail: scrolls on small screens (right edge fades so the cut card reads as
+          "more this way"), two across from sm and three from lg; a lone third card on a tablet
+          is centred at the same width. Columns follow the card count: two cabins never leave an
+          empty third column (gate:asettelu tyhja-raita + puristettu-ruudukko, 1.12.2026).
           `relative` on the row is load-bearing — an absolutely positioned child
           inside a scroll row anchors to the nearest positioned ancestor, and
           without it the mobile viewport inflates (Lomarengas lesson 2026-07-25). */}
-      <div className="relative -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pb-2 sm:grid sm:grid-cols-3 sm:overflow-visible">
+      <div className={`relative -mx-1 flex snap-x snap-mandatory gap-4 overflow-x-auto px-1 pb-2 [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] sm:grid sm:grid-cols-2 sm:overflow-visible sm:[mask-image:none] ${cabins.length >= 3 ? 'lg:grid-cols-3 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.5rem)]' : ''}`}>
         {cabins.map((cab) => {
           const href = lomarengasCabinUrl(cab.slug, `${sid}_cabin_${cab.id}`, lang)
           return (
