@@ -61,7 +61,10 @@ import { useLang, type Lang } from '../i18n/useLang'
 const CURATED: readonly string[] = [
   '15142',  // Tunturinlaita penthouse, Levi — 5★, 117 m², 10 484 €/wk
   '15429',  // Kairapolanne B, Saariselkä — 5★, 205 m², 5 766 €/wk
-  '830469', // Arctic Chalet, Ylläsjärvi — 5★, 120 m², 3 542 €/wk
+  // 830469 Arctic Chalet (Ylläsjärvi) dropped out of the feed 24.10.2026 and the row showed two
+  // cabins of three. Replaced 1.12.2026 (Vesa: "Toteuta kaikki") by the closest match in the feed:
+  // 5★, Ylläs, 127 m², rated 4.9/5 from 46 reviews on lomarengas.fi.
+  '14132',  // Tuppuvaara, Äkäslompolo (Ylläs) — 5★, 127 m², 2 bedrooms, sleeps 4+4
 ]
 
 interface Cabin {
