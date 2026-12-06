@@ -16,8 +16,9 @@
  *     "secondaryHref": "…" } }
  *
  * - `kind` valitsee pienen yläotsikon (Majoitus, Liput, Retket, Lennot, Vuokra-auto, Avoimet työpaikat).
- * - Workerin linkki saa sivun kielen itse: hotels ⇒ `locale`, cars ⇒ `lang`, activities ⇒ `language`
- *   (sama taulu kuin hubin blogissa). Kumppanin nimi ei kuulu napin tekstiin: majoituksen kumppani
+ * - Workerin linkki saa sivun kielen itse: hotels ⇒ `locale`, activities ⇒ `language`, discovercars ⇒
+ *   `dest` = DiscoverCarsin kenttäsivu sivun kielellä (`pickup_location` = IATA). Autonappi on aina
+ *   /go/discovercars (Vesa 29.11.2026), ei /go/cars (EconomyBookings vain somessa). Kumppanin nimi ei kuulu napin tekstiin: majoituksen kumppani
  *   vaihtuu kielen mukaan (Sembo fi/sv/de/en, muut Trip.com).
  * - GetYourGuidessa vain sijainti- ja kategoriapolut (`-l…`, `-tc…`): tuotepolku (`-t…`) tarvitsisi
  *   oman kieliprefiksin (CLAUDE.md, gygProductPath).
@@ -30,6 +31,7 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import type { NewsBlock, NewsMeta } from './types';
+import { discoverCarsUrl } from '../lib/discoverCars';
 
 export type ActionKind = 'stay' | 'tickets' | 'activity' | 'flights' | 'cars' | 'jobs';
 
@@ -75,10 +77,6 @@ const HOTELS_LOCALE: Record<Lang, string> = {
   en: 'en_US', fi: 'fi_FI', de: 'de_DE', ja: 'ja_JP', es: 'es_ES', 'pt-BR': 'pt_BR',
   'zh-CN': 'zh_CN', ko: 'ko_KR', fr: 'fr_FR', it: 'it_IT', nl: 'nl_NL', sv: 'sv_SE',
 };
-const CARS_LANG: Record<Lang, string> = {
-  en: 'en', fi: 'fi', de: 'de', ja: 'ja', es: 'es', 'pt-BR': 'pt',
-  'zh-CN': 'zh', ko: 'ko', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv',
-};
 const GYG_LANG: Partial<Record<Lang, string>> = {
   fi: 'fi', de: 'de', ja: 'ja', es: 'es', 'pt-BR': 'pt-br', 'zh-CN': 'zh',
   ko: 'ko', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv',
@@ -91,8 +89,10 @@ export function withLang(href: string, lang: Lang): string {
   const route = url.pathname.split('/').filter(Boolean)[1];
   if (route === 'hotels' || route === 'hotels-seasonal' || route === 'hotels-budget') {
     url.searchParams.set('locale', HOTELS_LOCALE[lang]);
-  } else if (route === 'cars') {
-    url.searchParams.set('lang', CARS_LANG[lang]);
+  } else if (route === 'discovercars') {
+    const iata = url.searchParams.get('pickup_location');
+    const sid = url.searchParams.get('sid');
+    if (iata && sid) return discoverCarsUrl(iata, lang, sid);
   } else if (route === 'activities') {
     const gyg = GYG_LANG[lang];
     if (gyg) url.searchParams.set('language', gyg);

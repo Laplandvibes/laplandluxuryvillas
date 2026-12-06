@@ -103,7 +103,7 @@
     "action-cars": {
       "type": "action",
       "kind": "cars",
-      "href": "https://go.laplandvibes.com/go/cars?sid=news_arcora_muonio_cars&pickup_location=KTT"
+      "href": "https://go.laplandvibes.com/go/discovercars?sid=news_arcora_muonio_cars&pickup_location=KTT"
     }
   },
   "ogCard": {
