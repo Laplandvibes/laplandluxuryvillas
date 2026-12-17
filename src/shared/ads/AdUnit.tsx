@@ -413,14 +413,14 @@ export default function AdUnit({
             into Tailwind classes. */}
         <h3
           className="font-heading text-2xl sm:text-3xl tracking-wide leading-tight mb-3 max-w-2xl text-balance"
-          style={{ color: dark ? '#F9FAFB' : '#101828' }}
+          style={{ color: dark ? '#F9FAFB' : '#101828', wordBreak: lang === 'ko' ? 'keep-all' : undefined }}
         >
           {c.headline}
         </h3>
         </>}
         <p
           className="text-sm sm:text-base leading-relaxed max-w-2xl"
-          style={{ color: dark ? 'rgba(249,250,251,0.80)' : '#334155' }}
+          style={{ color: dark ? 'rgba(249,250,251,0.80)' : '#334155', wordBreak: lang === 'ko' ? 'keep-all' : undefined }}
         >
           {c.sub}
         </p>
