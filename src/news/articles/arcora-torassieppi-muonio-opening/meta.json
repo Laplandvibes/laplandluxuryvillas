@@ -1,6 +1,7 @@
 {
   "slug": "arcora-torassieppi-muonio-opening",
   "date": "2026-11-20",
+  "updated": "2026-12-17",
   "hero": {
     "src": "/images/news/muonio-church-winter-1600.webp",
     "srcSmall": "/images/news/muonio-church-winter-800.webp",
@@ -38,7 +39,7 @@
       "title": "Plan Your Stay",
       "lang": "en",
       "url": "https://arcora.fi/en/plan-your-stay",
-      "read": "2026-11-17"
+      "read": "2026-12-17"
     },
     {
       "publisher": "Arcora Boutique Hotel & Villas",
@@ -66,7 +67,7 @@
       "title": "Press & Media",
       "lang": "en",
       "url": "https://arcora.fi/en/press-media",
-      "read": "2026-11-17"
+      "read": "2026-12-17"
     },
     {
       "publisher": "Harriniva Hotels & Safaris",
@@ -88,6 +89,48 @@
       "lang": "en",
       "url": "https://www.breakingtravelnews.com/news/article/introducing-arcora-boutique-hotel-villas-in-finnish-lapland-fresh-for-the-2/",
       "date": "2026-07-14"
+    },
+    {
+      "publisher": "Lapin Kansa",
+      "title": "Muonion Torassieppiin avautui uusi luksushotelli",
+      "lang": "fi",
+      "url": "https://www.lapinkansa.fi/muonion-torassieppiin-avautui-uusi-luksushotelli/13813358",
+      "date": "2026-12-16"
+    },
+    {
+      "publisher": "Arcora Boutique Hotel & Villas",
+      "title": "Investment in a New Tourism Destination",
+      "lang": "en",
+      "url": "https://arcora.fi/en/investment",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "Arcora Boutique Hotel & Villas",
+      "title": "Events at Arcora",
+      "lang": "en",
+      "url": "https://arcora.fi/en/events",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "Arcora Boutique Hotel & Villas",
+      "title": "Dine & Wine at Arcora",
+      "lang": "en",
+      "url": "https://arcora.fi/en/dine-wine",
+      "read": "2026-12-17"
+    },
+    {
+      "publisher": "Arcora Boutique Hotel & Villas",
+      "title": "Arcora Boutique Hotel & Villas aims to set a new standard for Nordic luxury travel in Lapland",
+      "lang": "en",
+      "url": "https://arcora.fi/trade/arcora-press-release-2025-10-09.pdf",
+      "date": "2025-10-09"
+    },
+    {
+      "publisher": "La Revue des Hôtels",
+      "title": "The Arcora hotel joins Preferred Hotels and will open on 14 December in Finnish Lapland, from €874 a night",
+      "lang": "en",
+      "url": "https://larevuedeshotels.com/en/arcora-hotel-finnish-lapland-opening-rooftop-pool",
+      "date": "2026-11-17"
     }
   ],
   "embeds": {
@@ -104,10 +147,13 @@
       "type": "action",
       "kind": "cars",
       "href": "https://go.laplandvibes.com/go/discovercars?sid=news_arcora_muonio_cars&pickup_location=KTT"
+    },
+    "facts-paiva": {
+      "kind": "facts"
     }
   },
   "ogCard": {
-    "line": "New luxury hotel opens in Muonio",
+    "line": "New luxury hotel has opened in Muonio",
     "focus": "50% 38%"
   }
 }

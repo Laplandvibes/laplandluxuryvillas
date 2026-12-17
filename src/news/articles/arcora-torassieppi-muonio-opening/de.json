@@ -1,21 +1,21 @@
 {
-  "title": "Arcora öffnet in Muonio am 14. Dezember",
-  "seoTitle": "Arcora eröffnet in Torassieppi in Muonio",
-  "description": "Arcora Boutique Hotel & Villas eröffnet am 14. Dezember 2026 in Torassieppi in Muonio, mit 59 Suiten und Villen und einem Infinity-Pool auf dem Dach.",
+  "title": "Arcora in Muonio am 14. Dezember eröffnet",
+  "seoTitle": "Arcora in Torassieppi in Muonio eröffnet",
+  "description": "Arcora Boutique Hotel & Villas eröffnete am 14. Dezember in Torassieppi in Muonio, eine 33-Millionen-Euro-Investition des Familienbetriebs Harriniva.",
   "dek": "Eine Nacht beginnt bei etwa 874 Euro, und Frühstück, Winterkleidung und der Zugang zum Spa sind in jedem Aufenthalt enthalten. Die erste Saison endet am 18. April.",
   "heroAlt": "Eine gelbe Holzkirche mit schwarzer Turmspitze steht in tiefem Schnee, daneben reifbedeckte Birken unter blauem Winterhimmel.",
   "heroCaption": "Im Bild. Die Kirche im Zentrum von Muonio im Februar 2008, nicht Arcora, das in Torassieppi in derselben Gemeinde steht.",
   "body": [
     {
       "t": "p",
-      "text": "Arcora Boutique Hotel & Villas eröffnet am 14. Dezember 2026 in Torassieppi, einem kleinen Ort in der Gemeinde Muonio nördlich des Polarkreises und am Rand des Pallas-Yllästunturi-Nationalparks. Dahinter steht die Familie Pietikäinen, deren Unternehmen Harriniva Hotels & Safaris seit 1973 Reisende durch diesen Teil Lapplands führt und inzwischen in dritter Generation geführt wird."
+      "text": "Arcora Boutique Hotel & Villas eröffnete am 14. Dezember 2026 in Torassieppi, einem kleinen Ort in der Gemeinde Muonio nördlich des Polarkreises und am Rand des Pallas-Yllästunturi-Nationalparks. Dahinter steht die Familie Pietikäinen, deren Unternehmen Harriniva Hotels & Safaris seit 1973 Reisende durch diesen Teil Lapplands führt und inzwischen in dritter Generation geführt wird. Laut Lapin Kansa ist das Hotel eine 33-Millionen-Euro-Investition, und das ELY-Zentrum, heute elinvoimakeskus, hat dafür 1,5 Millionen Euro an EU-kofinanzierter Förderung zur Unternehmensentwicklung bewilligt."
     },
     {
       "t": "embed",
       "id": "facts-lyhyesti",
       "title": "Arcora in Kürze",
       "items": [
-        "Eröffnung: 14. Dezember 2026",
+        "Eröffnet: 14. Dezember 2026",
         "Erste Saison: 14. Dezember 2026 bis 18. April 2027",
         "Suiten und Villen: 59",
         "Nächster Flughafen: Kittilä, 60 km und 50 Minuten entfernt"
@@ -29,6 +29,22 @@
       "items": [
         "Mietwagen in Kittilä"
       ]
+    },
+    {
+      "t": "h2",
+      "text": "Weihnachten und Silvester stehen schon im Kalender"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "24. Dezember ab 19:00 Uhr: ein Champagnerempfang in der Kajo Bar, ein Festmenü mit arktischen Aromen im Restaurant 8 und der Abend am Kamin in der Pyry Champagne Bar.",
+        "25. Dezember ab 19:00 Uhr: ein Weihnachtsmenü in fünf Gängen im Restaurant 8, zum Auftakt festliche Häppchen und ein Glas Champagner im Kajo.",
+        "31. Dezember ab 19:00 Uhr: Silvester über drei Etagen, mit einem Live-Auftritt von Janna, einer Fire & Ice-Zeremonie um Mitternacht und einem DJ bis spät in die Nacht im Pyry."
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Plätze für alle drei Abende werden über den Tischreservierungsdienst des Hotels gebucht. Arcora hat nicht mitgeteilt, wie viele Plätze jeder Abend bietet. Fragen Sie also besser jetzt nach als erst zwischen den Jahren."
     },
     {
       "t": "h2",
@@ -54,7 +70,7 @@
     },
     {
       "t": "p",
-      "text": "Frühstück, Winterkleidung für den gesamten Aufenthalt und täglicher Zugang zum Spa sind in jedem Zimmerpreis enthalten, und der Preis selbst erscheint erst, wenn Sie Ihre Reisedaten in das Buchungssystem eingeben. Laut der deutschen Zeitschrift reisen EXCLUSIV beginnt eine Nacht bei etwa 874 Euro."
+      "text": "Frühstück, Winterkleidung für den gesamten Aufenthalt und täglicher Zugang zum Spa sind in jedem Zimmerpreis enthalten, und der Preis selbst erscheint erst, wenn Sie Ihre Reisedaten in das Buchungssystem eingeben. Laut der Fachzeitschrift La Revue des Hôtels, die am 3. Dezember 2026 die offizielle Website geprüft hat, kostete eine Junior Suite Kalle für zwei Personen in der Nacht vom 14. auf den 15. Januar 2027 ab 874 Euro. Das Hotel ist der L.V.X. Collection of Preferred Hotels & Resorts beigetreten, als erstes Haus der Gruppe in Finnisch-Lappland."
     },
     {
       "t": "p",
@@ -66,7 +82,19 @@
     },
     {
       "t": "p",
-      "text": "Das Spa liegt im obersten Geschoss des Hotels, ein beheizter Infinity-Pool, drei Saunen, ein Whirlpool im Freien, ein Fitnessraum und ein Behandlungsraum. Abends ist der Bereich Erwachsenen vorbehalten. Restaurant 8 folgt unter Küchenchef Arto Rastas den acht Jahreszeiten, in die das Jahr in Lappland traditionell geteilt wird, während Kajo Bar & Artisan Bakery den ganzen Tag backt und einen Arctic Afternoon Tea serviert, und Pyry Champagne Bar liegt eine Etage höher mit Blick über die Baumkronen."
+      "text": "Das Spa liegt im obersten Geschoss des Hotels, ein beheizter Infinity-Pool, drei Saunen, ein Whirlpool im Freien, ein Fitnessraum und ein Behandlungsraum. Abends ist der Bereich Erwachsenen vorbehalten. Restaurant 8 folgt unter Küchenchef Arto Rastas den acht Jahreszeiten, in die das Jahr in Lappland traditionell geteilt wird."
+    },
+    {
+      "t": "embed",
+      "id": "facts-paiva",
+      "title": "Vom ersten Brot bis zum letzten Glas",
+      "items": [
+        "Frühstück 7:00–11:00 Uhr im Restaurant 8, am Tisch serviert",
+        "Mittagessen 12:00–14:30 Uhr und arktischer Afternoon Tea 15:00–17:00 Uhr in der Kajo Bar & Artisan Bakery",
+        "Abendessen 17:00–23:00 Uhr im Restaurant 8, das Menü Signature 8 Seasons oder à la carte",
+        "Pyry Champagne Bar ab 18:00 Uhr im obersten Geschoss, neben dem Spa",
+        "Kajo ist rund um die Uhr geöffnet, und die Bar hat eine Schankerlaubnis für 07:00–04:00 Uhr"
+      ]
     },
     {
       "t": "p",
@@ -93,7 +121,7 @@
     },
     {
       "t": "p",
-      "text": "Muonio hat etwa 2.340 Einwohner auf 2.040 Quadratkilometern, und genau auf dieser Stille baut das Resort auf. Laut der von Harriniva veröffentlichten Projektmeldung beträgt das Gesamtbudget für das neue Reiseziel 25 Millionen Euro, davon 1,5 Millionen Euro EU-Förderung, und die Arbeiten laufen von Mai 2025 bis Dezember 2026."
+      "text": "Muonio hat etwa 2.340 Einwohner auf 2.040 Quadratkilometern, und genau auf dieser Stille baut das Resort auf. Schon vor der Eröffnung gewann das Projekt Gold bei den MUSE Hotel Awards 2026 in der Kategorie für Hotelarchitektur in landschaftlich reizvoller Umgebung."
     },
     {
       "t": "link",

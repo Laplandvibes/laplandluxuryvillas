@@ -1,14 +1,14 @@
 {
-  "title": "Arcora abre em Muonio no dia 14 de dezembro",
-  "seoTitle": "Arcora abre em Torassieppi, em Muonio",
-  "description": "O Arcora Boutique Hotel & Villas abre em 14 de dezembro de 2026 em Torassieppi, em Muonio, com 59 suítes e vilas e uma piscina de borda infinita no terraço.",
+  "title": "Arcora abriu em Muonio no dia 14 de dezembro",
+  "seoTitle": "Arcora abriu em Torassieppi, Muonio",
+  "description": "O Arcora Boutique Hotel & Villas abriu em Torassieppi, em Muonio, em 14 de dezembro: 33 milhões de euros investidos pela empresa familiar Harriniva.",
   "dek": "A diária começa em cerca de 874 euros, e café da manhã, roupas de inverno e acesso ao spa estão incluídos em cada estadia. A primeira temporada termina em 18 de abril.",
   "heroAlt": "Uma igreja de madeira amarela com torre de ponta preta em meio à neve profunda, com bétulas cobertas de geada ao lado, sob um céu de inverno azul.",
   "heroCaption": "Na foto. A igreja no centro de Muonio em fevereiro de 2008, não o Arcora, que fica em Torassieppi, no mesmo município.",
   "body": [
     {
       "t": "p",
-      "text": "O Arcora Boutique Hotel & Villas abre em 14 de dezembro de 2026 em Torassieppi, uma pequena localidade no município de Muonio, ao norte do Círculo Polar Ártico e à beira do Parque Nacional Pallas-Yllästunturi. Por trás dele está a família Pietikäinen, cuja empresa Harriniva Hotels & Safaris leva viajantes por esta parte da Lapônia desde 1973 e já está na terceira geração."
+      "text": "O Arcora Boutique Hotel & Villas abriu em 14 de dezembro de 2026 em Torassieppi, uma pequena localidade no município de Muonio, ao norte do Círculo Polar Ártico e à beira do Parque Nacional Pallas-Yllästunturi. Por trás dele está a família Pietikäinen, cuja empresa Harriniva Hotels & Safaris leva viajantes por esta parte da Lapônia desde 1973 e já está na terceira geração. Segundo o Lapin Kansa, o hotel é um investimento de 33 milhões de euros, e o centro ELY, agora elinvoimakeskus, concedeu ao projeto 1,5 milhão de euros em auxílio ao desenvolvimento empresarial cofinanciado pela UE."
     },
     {
       "t": "embed",
@@ -29,6 +29,22 @@
       "items": [
         "Carros em Kittilä"
       ]
+    },
+    {
+      "t": "h2",
+      "text": "Natal e Ano-Novo já estão no calendário"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "24 de dezembro a partir das 19:00: recepção com champanhe no Kajo Bar, jantar de festa com sabores árticos no Restaurant 8 e a noite junto à lareira no Pyry Champagne Bar.",
+        "25 de dezembro a partir das 19:00: jantar do dia de Natal em cinco pratos no Restaurant 8, com canapés festivos e uma taça de champanhe no Kajo para começar.",
+        "31 de dezembro a partir das 19:00: a virada do ano em três andares, com show de Janna, uma cerimônia Fire & Ice à meia-noite e um DJ pela madrugada no Pyry."
+      ]
+    },
+    {
+      "t": "p",
+      "text": "A reserva de lugares para as três noites é feita pelo serviço de reserva de mesas do hotel. O Arcora não informou quantos lugares cada noite comporta, então vale perguntar agora, e não nos dias entre o Natal e o Ano-Novo."
     },
     {
       "t": "h2",
@@ -54,7 +70,7 @@
     },
     {
       "t": "p",
-      "text": "Café da manhã, roupas de inverno para toda a estadia e acesso diário ao spa estão incluídos em cada tarifa de quarto, e a tarifa em si aparece somente quando você insere as datas no sistema de reservas. Segundo a revista alemã reisen EXCLUSIV, a diária começa em cerca de 874 euros."
+      "text": "Café da manhã, roupas de inverno para toda a estadia e acesso diário ao spa estão incluídos em cada tarifa de quarto, e a tarifa em si aparece somente quando você insere as datas no sistema de reservas. Segundo a revista especializada La Revue des Hôtels, que consultou o site oficial em 3 de dezembro de 2026, uma Junior Suite Kalle custava a partir de 874 euros por noite para duas pessoas na noite de 14 para 15 de janeiro de 2027. O hotel entrou para a L.V.X. Collection of Preferred Hotels & Resorts como o primeiro endereço do grupo na Lapônia finlandesa."
     },
     {
       "t": "p",
@@ -66,7 +82,19 @@
     },
     {
       "t": "p",
-      "text": "O spa fica no último pavimento do hotel, uma piscina de borda infinita aquecida, três saunas, um ofurô externo, uma academia e uma sala de tratamentos. À noite a área é reservada para adultos. O Restaurant 8 acompanha, sob o chef Arto Rastas, as oito estações em que o ano é tradicionalmente dividido na Lapônia, enquanto o Kajo Bar & Artisan Bakery assa ao longo do dia e serve um Arctic Afternoon Tea, e o Pyry Champagne Bar fica um andar acima, com vista sobre as copas das árvores."
+      "text": "O spa fica no último pavimento do hotel, uma piscina de borda infinita aquecida, três saunas, um ofurô externo, uma academia e uma sala de tratamentos. À noite a área é reservada para adultos. O Restaurant 8 acompanha, sob o chef Arto Rastas, as oito estações em que o ano é tradicionalmente dividido na Lapônia."
+    },
+    {
+      "t": "embed",
+      "id": "facts-paiva",
+      "title": "Do primeiro pão à última taça",
+      "items": [
+        "Café da manhã 7:00–11:00 no Restaurant 8, servido à mesa",
+        "Almoço 12:00–14:30 e chá da tarde ártico 15:00–17:00 no Kajo Bar & Artisan Bakery",
+        "Jantar 17:00–23:00 no Restaurant 8, o menu Signature 8 Seasons ou à la carte",
+        "Pyry Champagne Bar a partir das 18:00 no último andar, ao lado do spa",
+        "O Kajo fica aberto dia e noite, e o bar tem licença para servir bebidas das 07:00 às 04:00"
+      ]
     },
     {
       "t": "p",
@@ -93,7 +121,7 @@
     },
     {
       "t": "p",
-      "text": "Muonio tem cerca de 2.340 moradores em 2.040 quilômetros quadrados, e é nesse silêncio que o empreendimento se apoia. Segundo o aviso de projeto publicado pela Harriniva, o orçamento total do novo destino é de 25 milhões de euros, dos quais 1,5 milhão de euros é financiamento da UE, e as obras vão de maio de 2025 a dezembro de 2026."
+      "text": "Muonio tem cerca de 2.340 moradores em 2.040 quilômetros quadrados, e é nesse silêncio que o empreendimento se apoia. Antes mesmo da abertura, o projeto levou o ouro no MUSE Hotel Awards 2026 na categoria de arquitetura hoteleira em ambiente paisagístico."
     },
     {
       "t": "link",

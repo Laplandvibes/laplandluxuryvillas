@@ -1,21 +1,21 @@
 {
-  "title": "Arcora avaa Muoniossa 14. joulukuuta",
-  "seoTitle": "Arcora avautuu Torassiepissä Muoniossa",
-  "description": "Arcora Boutique Hotel & Villas avaa ovensa Torassiepissä Muoniossa 14. joulukuuta 2026. Kohteessa on 59 sviittiä ja huvilaa sekä katolla infinity-allas.",
+  "title": "Arcora avautui Muoniossa 14. joulukuuta",
+  "seoTitle": "Arcora avautui Torassiepissä Muoniossa",
+  "description": "Arcora Boutique Hotel & Villas avautui Torassiepissä Muoniossa 14. joulukuuta. Kyseessä on perheyhtiö Harrinivan 33 miljoonan euron investointi.",
   "dek": "Yö alkaa noin 874 eurosta, ja hintaan kuuluvat aamiainen, talvivaatteet ja kylpylä. Ensimmäinen kausi päättyy 18. huhtikuuta.",
   "heroAlt": "Keltainen puukirkko, jonka tornissa on musta huippu, seisoo syvässä lumessa, ja sen vieressä on kuuraisia koivuja sinisen talvitaivaan alla.",
   "heroCaption": "Kuvassa Muonion kirkonkylä helmikuussa 2008, ei Arcora, joka sijaitsee saman kunnan Torassiepissä.",
   "body": [
     {
       "t": "p",
-      "text": "Arcora Boutique Hotel & Villas avaa ovensa 14. joulukuuta 2026 Torassiepissä, pienessä paikassa Muonion kunnassa napapiirin pohjoispuolella ja Pallas-Yllästunturin kansallispuiston reunalla. Takana on Pietikäisten perhe, jonka yritys Harriniva Hotels & Safaris on vienyt matkailijoita tähän osaan Lappia vuodesta 1973 ja on nyt kolmannessa sukupolvessa."
+      "text": "Arcora Boutique Hotel & Villas avautui 14. joulukuuta 2026 Torassiepissä, pienessä paikassa Muonion kunnassa napapiirin pohjoispuolella ja Pallas-Yllästunturin kansallispuiston reunalla. Takana on Pietikäisten perhe, jonka yritys Harriniva Hotels & Safaris on vienyt matkailijoita tähän osaan Lappia vuodesta 1973 ja on nyt kolmannessa sukupolvessa. Lapin Kansan mukaan hotelli on 33 miljoonan euron investointi, ja ELY-keskus, nykyinen elinvoimakeskus, on myöntänyt hankkeelle 1,5 miljoonan euron EU-osarahoitteisen yrityksen kehittämisavustuksen."
     },
     {
       "t": "embed",
       "id": "facts-lyhyesti",
       "title": "Arcora lyhyesti",
       "items": [
-        "Avaus: 14. joulukuuta 2026",
+        "Avautui: 14. joulukuuta 2026",
         "Ensimmäinen kausi: 14. joulukuuta 2026 alkaen 18. huhtikuuta 2027 saakka",
         "Sviittejä ja huviloita: 59",
         "Lähin lentoasema: Kittilä, 60 kilometriä ja 50 minuuttia"
@@ -29,6 +29,22 @@
       "items": [
         "Vuokra-auto Kittilästä"
       ]
+    },
+    {
+      "t": "h2",
+      "text": "Joulu ja uusivuosi ovat jo kalenterissa"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "24. joulukuuta kello 19:00 alkaen: samppanjavastaanotto Kajo Barissa, juhlaillallinen arktisin maustein Restaurant 8:ssa ja ilta takkatulen ääressä Pyry Champagne Barissa.",
+        "25. joulukuuta kello 19:00 alkaen: joulupäivän viiden ruokalajin illallinen Restaurant 8:ssa, aluksi juhlavat cocktailpalat ja lasi samppanjaa Kajossa.",
+        "31. joulukuuta kello 19:00 alkaen: uudenvuodenaatto kolmessa kerroksessa, Jannan live-esiintyminen, Fire & Ice -seremonia keskiyöllä ja yön DJ Pyryssä."
+      ]
+    },
+    {
+      "t": "p",
+      "text": "Paikat kaikkiin kolmeen iltaan varataan hotellin pöytävarauspalvelusta. Arcora ei ole kertonut, montako paikkaa iltoihin mahtuu, joten kysyä kannattaa nyt eikä vasta välipäivinä."
     },
     {
       "t": "h2",
@@ -54,7 +70,7 @@
     },
     {
       "t": "p",
-      "text": "Aamiainen, talvivaatteet koko oleskelun ajaksi ja päivittäinen pääsy kylpylään kuuluvat jokaiseen huonehintaan, ja itse hinta näkyy vasta, kun syöttää päivämäärät varausjärjestelmään. Saksalaisen reisen EXCLUSIV -lehden mukaan yö alkaa noin 874 eurosta."
+      "text": "Aamiainen, talvivaatteet koko oleskelun ajaksi ja päivittäinen pääsy kylpylään kuuluvat jokaiseen huonehintaan, ja itse hinta näkyy vasta, kun syöttää päivämäärät varausjärjestelmään. Alan lehden La Revue des Hôtels mukaan Junior Suite Kallen hinta alkoi 874 eurosta yöltä kahdelle, kun lehti tarkisti 3. joulukuuta 2026 hinnan yölle 14.–15. tammikuuta 2027. Hotelli on liittynyt Preferred Hotels & Resortsin L.V.X. Collection -kokoelmaan ketjun ensimmäisenä kohteena Suomen Lapissa."
     },
     {
       "t": "p",
@@ -66,7 +82,19 @@
     },
     {
       "t": "p",
-      "text": "Kylpylä on hotellin ylimmässä kerroksessa, lämmitetty infinity-allas, kolme saunaa, ulkoporeallas, kuntosali ja hoitohuone. Illalla osasto on varattu aikuisille. Restaurant 8 seuraa niitä kahdeksaa vuodenaikaa, joihin vuosi Lapissa perinteisesti jaetaan, ja sitä johtaa keittiömestari Arto Rastas. Kajo Bar & Artisan Bakery leipoo pitkin päivää ja tarjoilee Arctic Afternoon Tean, ja Pyry Champagne Bar on kerrosta ylempänä näköalalla puiden latvojen yli."
+      "text": "Kylpylä on hotellin ylimmässä kerroksessa, lämmitetty infinity-allas, kolme saunaa, ulkoporeallas, kuntosali ja hoitohuone. Illalla osasto on varattu aikuisille. Restaurant 8 seuraa niitä kahdeksaa vuodenaikaa, joihin vuosi Lapissa perinteisesti jaetaan, ja sitä johtaa keittiömestari Arto Rastas."
+    },
+    {
+      "t": "embed",
+      "id": "facts-paiva",
+      "title": "Ensimmäisestä leivästä viimeiseen lasiin",
+      "items": [
+        "Aamiainen 7:00–11:00 Restaurant 8:ssa, tarjoiltuna pöytään",
+        "Lounas 12:00–14:30 ja arktinen iltapäivätee 15:00–17:00 Kajo Bar & Artisan Bakeryssä",
+        "Illallinen 17:00–23:00 Restaurant 8:ssa, Signature 8 Seasons -menu tai à la carte",
+        "Pyry Champagne Bar kello 18:00 alkaen ylimmässä kerroksessa kylpylän vieressä",
+        "Kajo on auki ympäri vuorokauden, ja baarilla on anniskeluoikeudet 07:00–04:00"
+      ]
     },
     {
       "t": "p",
@@ -93,7 +121,7 @@
     },
     {
       "t": "p",
-      "text": "Muoniossa on noin 2 340 asukasta 2 040 neliökilometrin alueella, ja juuri sen hiljaisuuden varaan kohde rakentuu. Harrinivan julkaiseman hankeilmoituksen mukaan uuden matkailukohteen kokonaisbudjetti on 25 miljoonaa euroa, josta EU-rahoitusta on 1,5 miljoonaa euroa, ja työ ajoittuu toukokuusta 2025 joulukuuhun 2026."
+      "text": "Muoniossa on noin 2 340 asukasta 2 040 neliökilometrin alueella, ja juuri sen hiljaisuuden varaan kohde rakentuu. Jo ennen avausta hanke voitti kullan MUSE Hotel Awards 2026 -kilpailussa sarjassa, joka palkitsee maisemaan rakennetun hotellin arkkitehtuurin."
     },
     {
       "t": "link",
