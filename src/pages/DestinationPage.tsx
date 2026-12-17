@@ -15,6 +15,7 @@ import NewsletterSection from '../components/NewsletterSection'
 import PhotoCredit from '../components/PhotoCredit'
 import { creditFor } from '../data/photoCredits'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
+import ArcticHouseAd from '../components/ArcticHouseAd'
 import { propertyForVilla, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { destinationBySlug, imagePosition } from '../lib/destinations'
 import { villasByDestination } from '../lib/villas'
@@ -264,7 +265,11 @@ export default function DestinationPage() {
             {/* Myytävä Esittelykumppani-paikka kohteen villalistan kärjessä
                 (KKV: merkitty mainokseksi). Tyhjänä = kanoninen vaalea
                 house-ad; muilla kuin fi/en/sv ei renderöidy mitään. */}
-            <FeaturedPartnerSlot placement="destination_villas" locale={lang} />
+            {dest.slug === 'levi' ? (
+              <ArcticHouseAd sid="llv_levi_destination_villas" className="mb-8" />
+            ) : (
+              <FeaturedPartnerSlot placement="destination_villas" locale={lang} />
+            )}
 
             <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
               {villas.map((v) => (
