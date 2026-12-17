@@ -21,11 +21,25 @@
   },
   "sources": [
     {
+      "publisher": "Lapin Kansa",
+      "title": "Muonion Torassieppiin avautui uusi luksushotelli",
+      "lang": "fi",
+      "url": "https://www.lapinkansa.fi/muonion-torassieppiin-avautui-uusi-luksushotelli/13813358",
+      "date": "2026-12-16"
+    },
+    {
       "publisher": "Arcora Boutique Hotel & Villas",
       "title": "Arcora Boutique Hotel & Villas | Luxury stay in Finnish Lapland",
       "lang": "en",
       "url": "https://arcora.fi/",
       "read": "2026-11-17"
+    },
+    {
+      "publisher": "La Revue des Hôtels",
+      "title": "The Arcora hotel joins Preferred Hotels and will open on 14 December in Finnish Lapland, from €874 a night",
+      "lang": "en",
+      "url": "https://larevuedeshotels.com/en/arcora-hotel-finnish-lapland-opening-rooftop-pool",
+      "date": "2026-11-17"
     },
     {
       "publisher": "Arcora Boutique Hotel & Villas",
@@ -91,13 +105,6 @@
       "date": "2026-07-14"
     },
     {
-      "publisher": "Lapin Kansa",
-      "title": "Muonion Torassieppiin avautui uusi luksushotelli",
-      "lang": "fi",
-      "url": "https://www.lapinkansa.fi/muonion-torassieppiin-avautui-uusi-luksushotelli/13813358",
-      "date": "2026-12-16"
-    },
-    {
       "publisher": "Arcora Boutique Hotel & Villas",
       "title": "Investment in a New Tourism Destination",
       "lang": "en",
@@ -124,13 +131,6 @@
       "lang": "en",
       "url": "https://arcora.fi/trade/arcora-press-release-2025-10-09.pdf",
       "date": "2025-10-09"
-    },
-    {
-      "publisher": "La Revue des Hôtels",
-      "title": "The Arcora hotel joins Preferred Hotels and will open on 14 December in Finnish Lapland, from €874 a night",
-      "lang": "en",
-      "url": "https://larevuedeshotels.com/en/arcora-hotel-finnish-lapland-opening-rooftop-pool",
-      "date": "2026-11-17"
     }
   ],
   "embeds": {
