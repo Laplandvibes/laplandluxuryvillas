@@ -6,7 +6,7 @@ import { trackAffiliateClick } from '../lib/analytics';
 /** Arctic House Prestige placement (Levi premium / villa-list featured slot). */
 export default function ArcticHouseAd({ sid, className = '' }: { sid: string; className?: string }) {
   const lang = useLang();
-  const credit = lang === 'fi' ? arctichousePrestige.photoCredit!.fi : arctichousePrestige.photoCredit!.en;
+  const credit = arctichousePrestige.photoCredit![lang];
   return (
     <div className={className}>
       <AdUnit
