@@ -313,6 +313,9 @@ export function DestinationExperiences({ slug, name }: { slug: string; name: str
           {picks.map((p) => {
             const id = p.path.slice(p.path.lastIndexOf('-t') + 2)
             const href = gygProduct(p.path, `dest_${slug}_${id}`, lang)
+            const title = lang === 'fi' ? (p.titleFi ?? p.title) : p.title
+            const duration = p.duration ? (lang === 'fi' ? p.duration.replace('days', 'pv').replace('day', 'pv') : p.duration) : undefined
+            const image = `/images/gyg/${id}.webp`
             return (
               <a
                 key={p.path}
@@ -320,34 +323,36 @@ export function DestinationExperiences({ slug, name }: { slug: string; name: str
                 target="_blank"
                 rel="sponsored nofollow noopener"
                 onClick={() => trackAffiliateClick('gyg', `destination_experience:${id}`, href)}
-                className="group flex flex-col justify-between gap-5 rounded-xl border border-[color:var(--color-mist)]/60 bg-[color:var(--color-onyx)] p-6 no-underline transition-colors hover:border-[color:var(--color-brass)]/60"
+                className="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.055] no-underline shadow-[0_18px_40px_-28px_rgba(0,0,0,0.8)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[color:var(--color-brass)]/60 hover:bg-white/[0.08]"
               >
-                <div>
-                  <div className="mb-2 flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] font-body text-[color:var(--color-bone)]/75">
+                <div className="relative aspect-[16/9] overflow-hidden bg-[color:var(--color-deep-night)]">
+                  <img src={image} alt={title} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+                </div>
+                <div className="flex flex-1 flex-col p-5 sm:p-6">
+                  <div className="mb-2 flex flex-wrap items-center gap-2 text-[11px] uppercase tracking-[0.16em] font-body text-[color:var(--color-bone)]/70">
                     <span>{p.place}</span>
-                    {p.duration && (
+                    {duration && (
                       <>
-                        <span className="text-[color:var(--color-mist)]">·</span>
-                        <span>{p.duration}</span>
+                        <span aria-hidden="true" className="text-[color:var(--color-mist)]">·</span>
+                        <span>{duration}</span>
                       </>
                     )}
                   </div>
-                  <h3 className="font-heading text-xl text-[color:var(--color-snow)] leading-tight">{p.title}</h3>
-                </div>
-                <div className="flex items-end justify-between gap-3">
-                  {/* Yli 7 vrk vanha GYG-hinta ei näy (Vesa 4.10.2026, shared/gyg/luxury.ts). */}
-                  {isLuxuryPriceFresh() ? (
-                    <div>
-                      <div className="text-[10px] uppercase tracking-[0.16em] font-body text-[color:var(--color-bone)]/70">
-                        {s(S.expFrom, lang)}
+                  <h3 className="font-body text-lg sm:text-xl font-semibold text-[color:var(--color-snow)] leading-snug text-balance">{title}</h3>
+                  <div className="mt-5 flex items-end justify-between gap-3">
+                    {isLuxuryPriceFresh() ? (
+                      <div>
+                        <div className="text-[10px] uppercase tracking-[0.16em] font-body text-[color:var(--color-bone)]/65">
+                          {s(S.expFrom, lang)}
+                        </div>
+                        <div className="font-heading text-2xl text-[color:var(--color-brass)] leading-none">{fmt(p.price)} €</div>
                       </div>
-                      <div className="font-heading text-xl text-[color:var(--color-brass)]">{fmt(p.price)} €</div>
-                    </div>
-                  ) : <div />}
-                  <span className="inline-flex shrink-0 items-center gap-1.5 border border-[color:var(--color-brass)]/70 px-3.5 py-2 text-[10px] tracking-[0.18em] uppercase font-body text-[color:var(--color-brass)] transition-colors group-hover:bg-[color:var(--color-brass)] group-hover:text-[color:var(--color-deep-night)]">
-                    {s(S.expCta, lang)}
-                    <ArrowUpRight size={12} aria-hidden="true" />
-                  </span>
+                    ) : <div />}
+                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[color:var(--color-brass)] px-4 py-2.5 text-xs font-semibold font-body text-[color:var(--color-deep-night)] transition-colors group-hover:bg-[color:var(--color-brass-bright)]">
+                      {s(S.expCta, lang)}
+                      <ArrowUpRight size={13} aria-hidden="true" />
+                    </span>
+                  </div>
                 </div>
               </a>
             )

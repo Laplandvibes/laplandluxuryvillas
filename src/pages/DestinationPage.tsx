@@ -15,6 +15,17 @@ import NewsletterSection from '../components/NewsletterSection'
 import PhotoCredit from '../components/PhotoCredit'
 import { creditFor } from '../data/photoCredits'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
+import ArcticHouseAd from '../components/ArcticHouseAd'
+
+const AHS_PREVIEW = import.meta.env.VITE_AHS_PREVIEW === '1'
+
+/** Split long prose into short paragraphs of one or two sentences (no translation changes). */
+function lueKappaleet(text: string): string[] {
+  const parts = text.split(/(?<=[.!?])\s+/).filter(Boolean)
+  const out: string[] = []
+  for (let i = 0; i < parts.length; i += 2) out.push(parts.slice(i, i + 2).join(' '))
+  return out.length ? out : [text]
+}
 import { propertyForVilla, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { destinationBySlug, imagePosition } from '../lib/destinations'
 import { villasByDestination } from '../lib/villas'
@@ -148,41 +159,51 @@ export default function DestinationPage() {
        </div>
       </section>
 
-      {/* COPY + STATS */}
-      <section className="bg-[color:var(--color-deep-night)] py-16 md:py-24">
-        <div className="mx-auto max-w-6xl px-5 sm:px-7 grid lg:grid-cols-[1.6fr,1fr] gap-12 lg:gap-16">
-          <div className="space-y-6 text-[color:var(--color-bone)]/85 font-body leading-relaxed">
-            <p>{dest.copy[0]}</p>
-            <p>{dest.copy[1]}</p>
+      {/* INTRO + FACTS: short paragraphs and separate cards, not one text wall */}
+      <section className="bg-[color:var(--color-deep-night)] py-12 md:py-20">
+        <div className="mx-auto max-w-6xl px-5 sm:px-7 grid lg:grid-cols-[1.55fr,1fr] gap-8 lg:gap-12 items-start">
+          <div className="space-y-4 font-body leading-relaxed">
+            {dest.copy.flatMap((para, pi) => lueKappaleet(para).map((chunk, ci) => (
+              <p key={`${pi}-${ci}`} className={pi === 0 && ci === 0 ? 'text-lg sm:text-xl text-[color:var(--color-snow)] leading-relaxed' : 'text-[color:var(--color-bone)]/85 leading-relaxed'}>
+                {chunk}
+              </p>
+            )))}
           </div>
-          <aside className="card-onyx p-7 self-start">
-            <div className="space-y-6">
-              <div>
-                <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2 inline-flex items-center gap-2">
-                  <Plane size={12} /> {c.destinationPage.arrival}
-                </div>
-                <p className="text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed">{dest.arrival}</p>
+          <aside className="grid gap-4">
+            <div className="card-onyx p-5">
+              <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2 inline-flex items-center gap-2">
+                <Plane size={12} /> {c.destinationPage.arrival}
               </div>
-              <div>
-                <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2 inline-flex items-center gap-2">
-                  <Compass size={12} /> {c.destinationPage.aurora}
-                </div>
-                <p className="text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed">{dest.auroraNote}</p>
+              <p className="text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed">{dest.arrival}</p>
+            </div>
+            <div className="card-onyx p-5">
+              <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2 inline-flex items-center gap-2">
+                <Compass size={12} /> {c.destinationPage.aurora}
               </div>
-              <div>
-                <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2">{c.destinationPage.highlights}</div>
-                <ul className="space-y-2">
-                  {dest.highlights.map((h) => (
-                    <li key={h} className="relative pl-3.5 text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed before:absolute before:left-0 before:content-['·'] before:text-[color:var(--color-brass)]">
-                      {h}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <p className="text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed">{dest.auroraNote}</p>
+            </div>
+            <div className="card-onyx p-5">
+              <div className="eyebrow text-[color:var(--color-bone)]/75 mb-2">{c.destinationPage.highlights}</div>
+              <ul className="space-y-2">
+                {dest.highlights.map((h) => (
+                  <li key={h} className="relative pl-3.5 text-[color:var(--color-bone)]/85 font-body text-sm leading-relaxed before:absolute before:left-0 before:content-['·'] before:text-[color:var(--color-brass)]">
+                    {h}
+                  </li>
+                ))}
+              </ul>
             </div>
           </aside>
         </div>
       </section>
+
+      {/* Arctic House Prestige preview (hidden in production until approved). */}
+      {dest.slug === 'levi' && AHS_PREVIEW && (
+        <section className="bg-[color:var(--color-deep-night)] pb-8 md:pb-12">
+          <div className="mx-auto max-w-4xl px-5 sm:px-7">
+            <ArcticHouseAd sid="llv_levi_after_intro" />
+          </div>
+        </section>
+      )}
 
       {/* 🔴 Vesa 2026-08-02, asked what these pages still lacked, put images
           first: "vain hero on kuva". The page shows this country in its two

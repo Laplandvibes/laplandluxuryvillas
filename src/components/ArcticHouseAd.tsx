@@ -13,10 +13,10 @@ export default function ArcticHouseAd({ sid, className = '' }: { sid: string; cl
         spec={arctichousePrestige}
         sid={sid}
         lang={lang}
-        variant="dark"
+        variant="light"
         onCtaClick={(key, s, url) => trackAffiliateClick(key, `ad_unit:${s}`, url)}
       />
-      <p className="mt-2 px-1 text-[11.5px] text-[color:var(--color-bone)]/60 font-body">{credit}</p>
+      <p className="mt-2 px-1 text-[11.5px] text-[color:var(--color-bone)]/70 font-body">{credit}</p>
     </div>
   );
 }

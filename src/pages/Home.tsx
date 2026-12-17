@@ -16,6 +16,9 @@ import RelatedSites from '../components/RelatedSites'
 import PhotoCredit from '../components/PhotoCredit'
 import HomeAdSlots from '../shared/HomeAdSlots'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
+import ArcticHouseAd from '../components/ArcticHouseAd'
+
+const AHS_PREVIEW = import.meta.env.VITE_AHS_PREVIEW === '1'
 import { AD_SLOTS } from '../data/adSlots'
 import { propertyForVilla, bestGoogleRated, editorialPickNote } from '../data/properties'
 import { creditFor } from '../data/photoCredits'
@@ -181,6 +184,15 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Arctic House Prestige preview after the villa/hotel grid (hidden in production until approved). */}
+      {AHS_PREVIEW && (
+        <section className="bg-[color:var(--color-deep-night)] py-10 md:py-14">
+          <div className="mx-auto max-w-5xl px-5 sm:px-7">
+            <ArcticHouseAd sid="llv_home_after_grid" />
+          </div>
+        </section>
+      )}
 
       {/* DESTINATIONS RAIL */}
       <section className="bg-[color:var(--color-onyx)] py-14 sm:py-20 md:py-32 border-y border-[color:var(--color-mist)]/60">
