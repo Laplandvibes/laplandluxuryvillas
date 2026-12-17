@@ -17,7 +17,6 @@ import { creditFor } from '../data/photoCredits'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
 import ArcticHouseAd from '../components/ArcticHouseAd'
 
-const AHS_PREVIEW = import.meta.env.VITE_AHS_PREVIEW === '1'
 
 /** Split long prose into short paragraphs of one or two sentences (no translation changes). */
 function lueKappaleet(text: string): string[] {
@@ -196,8 +195,8 @@ export default function DestinationPage() {
         </div>
       </section>
 
-      {/* Arctic House Prestige preview (hidden in production until approved). */}
-      {dest.slug === 'levi' && AHS_PREVIEW && (
+      {/* Arctic House Prestige (Vesan hyväksymä ulkoasu 17.12.2026). */}
+      {dest.slug === 'levi' && (
         <section className="bg-[color:var(--color-deep-night)] pb-8 md:pb-12">
           <div className="mx-auto max-w-4xl px-5 sm:px-7">
             <ArcticHouseAd sid="llv_levi_after_intro" />

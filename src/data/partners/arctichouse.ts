@@ -12,7 +12,7 @@ const FI: AdCopy = {
   eyebrow: 'Arctic House Prestige',
   headline: 'Huvila Levillä? Prestige tuo oman isännän koko lomaksi',
   sub: 'Sama isäntä on vastassa lentoasemalla, vetää retket ja kuvaa matkan, jos haluatte. Ohjelma suunnitellaan teidän toiveidenne mukaan.',
-  trust: ['Oma isäntä ja auto', 'Sertifioidut oppaat', 'Isäntä myös valokuvaaja'],
+  trust: ['Oma isäntä ja auto', 'Sertifioidut oppaat', 'Isäntä myös valokuvaaja', 'Koko loma hoidettuna'],
   cta: 'Tutustu Prestigeen',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'Hirsimökki lumisessa metsässä ilmasta kuvattuna. Kuva: Sami Laitinen / Filved Agency',
@@ -22,7 +22,7 @@ const EN: AdCopy = {
   eyebrow: 'Arctic House Prestige',
   headline: 'Staying in a villa in Levi? Prestige gives you your own host',
   sub: 'The same host meets you at the airport, guides your excursions and photographs your trip if you wish. The programme is planned around you.',
-  trust: ['Your own host and car', 'Certified guides', 'Your host is also a photographer'],
+  trust: ['Your own host and car', 'Certified guides', 'Your host is also a photographer', 'The whole stay taken care of'],
   cta: 'Explore Prestige',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'The log cabin in snow-covered forest, seen from the air. Photo: Sami Laitinen / Filved Agency',
@@ -34,12 +34,14 @@ export type ArcticHouseAdSpec = AdSpec & {
 
 const arctichousePrestige: ArcticHouseAdSpec = {
   key: 'arctichouse_prestige',
+  compactHeader: true,
+  hidePoweredBy: true,
   brand: 'Arctic House Prestige',
   logo: '/images/partners/arctic-house-safaris.png',
   image: '/images/partners/arctic-house-safaris-llv.webp',
   linkFor: () => `https://www.arctichousesafaris.com/prestige/hosting?${UTM}&utm_content=llv-levi`,
   accent: '#DB2777',
-  accentDark: '#BE185D',
+  accentDark: '#9D174D',
   icon: Snowflake,
   photoCredit: {
     fi: 'Kuva: Sami Laitinen / Filved Agency',

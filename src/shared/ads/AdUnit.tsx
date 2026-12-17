@@ -55,7 +55,7 @@ export interface AdCopy {
   eyebrow: string
   headline: string
   sub: string
-  trust: [string, string, string]
+  trust: readonly string[]
   cta: string
   poweredBy: string
   /** Secondary link label, e.g. "Lue lisää" — shown only when the placement
@@ -87,6 +87,11 @@ export interface AdSpec {
   linkFor: (sid: string, lang?: AdLang) => string
   accent: string
   accentDark: string
+  /** Kompakti otsikkorivi (AHS 17.12.2026): ikoni + kicker ja logo samalla rivillä,
+   *  ei erillistä suurta logolohkoa otsikon yläpuolella. */
+  compactHeader?: boolean
+  /** Jätä CTA:n viereinen pieni "poweredBy" -brändirivi pois, kun logo on jo kortissa. */
+  hidePoweredBy?: boolean
   /** Napin tekstiväri tunnusvärin päällä, kun brändi parittaa täytön omalla musteellaan:
    *  Lomarengas tummansininen #153D8A keltaisella #FDC300 (6,3:1, mitattu logosta ja
    *  lomarengas.fi:stä 1.11.2026). Käytetään vain jos se ylittää 4,5:1 täyttöä vasten. */
@@ -333,6 +338,35 @@ export default function AdUnit({
             `min-w-0` so the eyebrow wraps instead of forcing overflow. From sm up
             the original two-column header is unchanged. */}
         {!band && <>
+        {spec.compactHeader ? (
+          <div className="mb-4 flex items-center justify-between gap-3">
+            <div className="flex min-w-0 flex-1 items-center gap-2.5">
+              <span
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl"
+                style={{ background: `${ink}${dark ? '26' : '14'}`, boxShadow: `inset 0 0 0 1px ${ink}${dark ? '59' : '33'}` }}
+              >
+                <Icon className="h-5 w-5" style={{ color: ink }} aria-hidden="true" />
+              </span>
+              <p
+                className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] leading-snug"
+                style={{ color: dark ? ink : spec.accentDark }}
+              >
+                {c.eyebrow}
+              </p>
+            </div>
+            {logo && (
+              <img
+                src={logo}
+                alt={spec.brand}
+                width={260}
+                height={80}
+                loading="lazy"
+                decoding="async"
+                className={`h-12 w-auto max-w-[100px] sm:h-14 sm:max-w-[130px] object-contain shrink-0 ${dark && !spec.logoDark ? 'rounded-lg bg-white/95 px-2 py-1' : ''}`}
+              />
+            )}
+          </div>
+        ) : (
         <div className="mb-4 flex flex-col-reverse items-start gap-3 xl:flex-row xl:items-start xl:justify-between xl:gap-4">
           <div className="flex min-w-0 items-center gap-3">
             <span
@@ -369,6 +403,7 @@ export default function AdUnit({
             </span>
           )}
         </div>
+        )}
 
         {/* 🔴 TEXT COLOURS ARE INLINE ON PURPOSE (Vesa 2026-07-25). Tailwind does
             not reliably scan shared/ from the consuming sites, so `text-[#101828]`
@@ -385,20 +420,23 @@ export default function AdUnit({
         </>}
         <p
           className="text-sm sm:text-base leading-relaxed max-w-2xl"
-          style={{ color: dark ? 'rgba(249,250,251,0.80)' : 'rgba(16,24,40,0.75)' }}
+          style={{ color: dark ? 'rgba(249,250,251,0.80)' : '#334155' }}
         >
           {c.sub}
         </p>
 
-        {/* Trust points, advertiser-accent dots. */}
-        <ul className="mt-5 flex flex-wrap gap-x-5 gap-y-2.5">
+        {/* Trust points, advertiser-accent dots. Four points sit in a tidy 2x2 on
+            phones/tablets and one row of four from lg up, so no point is left alone. */}
+        <ul className={c.trust.length >= 4
+          ? 'mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5 lg:grid-cols-4'
+          : 'mt-5 flex flex-wrap gap-x-5 gap-y-2.5'}>
           {c.trust.map((point) => (
             <li
               key={point}
-              className="flex items-center gap-2 text-sm"
-              style={{ color: dark ? 'rgba(249,250,251,0.85)' : 'rgba(16,24,40,0.80)' }}
+              className="flex items-start gap-2 text-sm leading-snug"
+              style={{ color: dark ? 'rgba(249,250,251,0.85)' : '#1E293B' }}
             >
-              <span className="h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: ink }} aria-hidden="true" />
+              <span className="mt-1.5 h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: ink }} aria-hidden="true" />
               <span>{point}</span>
             </li>
           ))}
@@ -433,15 +471,17 @@ export default function AdUnit({
           )}
           {/* Vaalean kortin pieni versaalirivi /66 (oli /45 = 2,8–2,9:1 valkoisella, mitattu kirjainmaskilla
               hubin vaaleilta sivuilta 6.12.2026: "Varusteet Haltilta", "Bear Kuusamo"); /66 = 5,7:1. */}
+          {!spec.hidePoweredBy && (
           <span
             className="uppercase"
             style={{
               fontSize: '11px', letterSpacing: '0.12em',
-              color: dark ? 'rgba(249,250,251,0.60)' : 'rgba(16,24,40,0.66)',
+              color: dark ? 'rgba(249,250,251,0.60)' : '#475569',
             }}
           >
             {c.poweredBy}
           </span>
+          )}
         </div>
 
         {disclosure ? <div className="mt-6">{disclosure}</div> : null}
@@ -450,9 +490,9 @@ export default function AdUnit({
 
       {/* Ad label — bottom-right corner (Vesa 2026-07-06). Kaistallisessa kortissa merkintä on kaistan oikeassa yläkulmassa. */}
       {!band && <span
-        className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
+        className="absolute bottom-3.5 right-4 z-10 inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-[0.16em]"
         style={{
-          background: `${ink}${dark ? '2E' : '14'}`,
+          background: dark ? `${ink}2E` : '#FCE7F3',
           color: dark ? ink : spec.accentDark,
         }}
       >
