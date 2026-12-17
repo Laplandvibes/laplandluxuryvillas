@@ -22,7 +22,7 @@ const EN: AdCopy = {
   eyebrow: 'Arctic House Prestige',
   headline: 'Staying in a villa in Levi? Prestige gives you your own host',
   sub: 'The same host meets you at the airport, guides your excursions and photographs your trip if you wish. The programme is planned around you.',
-  trust: ['Your own host and car', 'Certified guides', 'Your host is also a photographer', 'The whole stay taken care of'],
+  trust: ['Your own host and car', 'Certified guides', 'Host also photographs', 'Whole stay handled'],
   cta: 'Explore Prestige',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'The log cabin in snow-covered forest, seen from the air. Photo: Sami Laitinen / Filved Agency',

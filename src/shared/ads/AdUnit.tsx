@@ -307,9 +307,9 @@ export default function AdUnit({
           an ad worth its price rather than a text box (Vesa 2026-07-25). Stacks
           above the copy on mobile, sits beside it from md up. Renders only when the
           spec/placement supplies a photo, so image-less advertisers are unchanged. */}
-      <div className={photo ? 'relative md:grid md:grid-cols-[minmax(0,40%)_1fr] md:items-stretch' : 'relative'}>
+      <div className={photo ? `relative ${spec.compactHeader ? 'lg:grid lg:grid-cols-[minmax(0,40%)_1fr] lg:items-stretch' : 'md:grid md:grid-cols-[minmax(0,40%)_1fr] md:items-stretch'}` : 'relative'}>
         {photo && (
-          <div className="relative h-52 sm:h-64 md:h-auto md:min-h-[19rem] overflow-hidden">
+          <div className={`relative h-52 sm:h-64 overflow-hidden ${spec.compactHeader ? 'lg:h-auto lg:min-h-[19rem]' : 'md:h-auto md:min-h-[19rem]'}`}>
             <img
               src={photo}
               alt={imageAlt ?? c.imageAlt ?? spec.brand}
@@ -325,7 +325,7 @@ export default function AdUnit({
           room above it. With the default p-6 / sm:p-8 a wrapped last line ran into the
           label: "Nouto Welcome Pickupsin kautta" (fi, 375 px) and "Autovermietung über
           EconomyBookings" (de, 390 px) touched or went under MAINOS / ANZEIGE. */}
-      <div className="relative p-6 sm:p-8" style={band ? undefined : { paddingBottom: '3rem' }}>
+      <div className={`relative ${spec.compactHeader ? 'p-5 sm:p-8' : 'p-6 sm:p-8'}`} style={band ? undefined : { paddingBottom: '3rem' }}>
         {/* Header: icon badge + eyebrow left, BIG real partner logo right.
             🔴 MOBILE (Vesa 2026-07-26: "logo näkyy vain puoliksi"): side by side,
             a wide wordmark (`shrink-0`) plus a long uppercase eyebrow with
@@ -428,15 +428,15 @@ export default function AdUnit({
         {/* Trust points, advertiser-accent dots. Four points sit in a tidy 2x2 on
             phones/tablets and one row of four from lg up, so no point is left alone. */}
         <ul className={c.trust.length >= 4
-          ? 'mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5 lg:grid-cols-4'
+          ? 'mt-5 grid grid-cols-2 gap-x-2 gap-y-2.5 sm:gap-x-4'
           : 'mt-5 flex flex-wrap gap-x-5 gap-y-2.5'}>
           {c.trust.map((point) => (
             <li
               key={point}
-              className="flex items-start gap-2 text-sm leading-snug"
-              style={{ color: dark ? 'rgba(249,250,251,0.85)' : '#1E293B' }}
+              className="flex items-center gap-1.5 text-[12px] leading-tight sm:gap-2 sm:text-[12.5px]"
+              style={{ color: dark ? 'rgba(249,250,251,0.85)' : '#1E293B', whiteSpace: 'nowrap' }}
             >
-              <span className="mt-1.5 h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: ink }} aria-hidden="true" />
+              <span className="h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: ink }} aria-hidden="true" />
               <span>{point}</span>
             </li>
           ))}
