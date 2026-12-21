@@ -14,6 +14,7 @@ const FI: AdCopy = {
   sub: 'Sama isäntä on vastassa lentoasemalla, vetää retket ja kuvaa matkan, jos haluatte. Ohjelma suunnitellaan teidän toiveidenne mukaan.',
   trust: ['Oma isäntä ja auto', 'Sertifioidut oppaat', 'Isäntä myös valokuvaaja', 'Koko loma hoidettuna'],
   cta: 'Tutustu Prestigeen',
+  readMore: 'Lue artikkeli',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'Hirsimökki lumisessa metsässä ilmasta kuvattuna. Kuva: Sami Laitinen / Filved Agency',
 };
@@ -24,6 +25,7 @@ const EN: AdCopy = {
   sub: 'The same host meets you at the airport, guides your excursions and photographs your trip if you wish. The programme is planned around you.',
   trust: ['Your own host and car', 'Certified guides', 'Host also photographs', 'Whole stay handled'],
   cta: 'Explore Prestige',
+  readMore: 'Read the article',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'The log cabin in snow-covered forest, seen from the air. Photo: Sami Laitinen / Filved Agency',
 };
@@ -34,6 +36,7 @@ const DE: AdCopy = {
   sub: 'Derselbe Gastgeber empfängt Sie am Flughafen, leitet Ihre Ausflüge und fotografiert auf Wunsch Ihre Reise. Das Programm wird ganz nach Ihnen geplant.',
   trust: ['Gastgeber mit Auto', 'Zertifizierte Guides', 'Auch Ihr Fotograf', 'Rundum betreut'],
   cta: 'Prestige entdecken',
+  readMore: 'Artikel lesen',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'Das Blockhaus im verschneiten Wald aus der Luft. Foto: Sami Laitinen / Filved Agency',
 };
@@ -44,6 +47,7 @@ const JA: AdCopy = {
   sub: '同じホストが空港でお迎えし、ツアーを案内し、ご希望があれば旅の写真も撮影します。プログラムはご要望に合わせて組みます。',
   trust: ['専任ホストと専用車', '認定ガイド', 'ホストが写真も撮影', '滞在をまるごと手配'],
   cta: 'Prestigeを見る',
+  readMore: '記事を読む',
   poweredBy: 'Arctic House Prestige',
   imageAlt: '雪の森に建つログキャビンを空から撮影。写真：Sami Laitinen / Filved Agency',
 };
@@ -54,6 +58,7 @@ const ES: AdCopy = {
   sub: 'El mismo anfitrión le recibe en el aeropuerto, guía sus excursiones y, si quiere, fotografía el viaje. El programa se planifica a su medida.',
   trust: ['Anfitrión y coche', 'Guías certificados', 'Anfitrión y fotógrafo', 'Estancia resuelta'],
   cta: 'Descubrir Prestige',
+  readMore: 'Leer el artículo',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'La cabaña de troncos en el bosque nevado, vista desde el aire. Foto: Sami Laitinen / Filved Agency',
 };
@@ -64,6 +69,7 @@ const PT_BR: AdCopy = {
   sub: 'O mesmo anfitrião recebe você no aeroporto, guia os passeios e, se quiser, fotografa a viagem. A programação é planejada em torno de você.',
   trust: ['Anfitrião e carro', 'Guias certificados', 'Anfitrião fotógrafo', 'Estadia resolvida'],
   cta: 'Conhecer a Prestige',
+  readMore: 'Ler o artigo',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'A cabana de toras na floresta nevada, vista do ar. Foto: Sami Laitinen / Filved Agency',
 };
@@ -74,6 +80,7 @@ const ZH_CN: AdCopy = {
   sub: '同一位管家到机场迎接您，带领各项出行活动。如您愿意，管家还会为旅程拍照。行程完全围绕您的需求安排。',
   trust: ['专属管家与座驾', '持证向导', '管家兼任摄影师', '全程安排妥当'],
   cta: '了解 Prestige',
+  readMore: '阅读文章',
   poweredBy: 'Arctic House Prestige',
   imageAlt: '从空中俯瞰雪林中的原木屋。图片：Sami Laitinen / Filved Agency',
 };
@@ -84,6 +91,7 @@ const KO: AdCopy = {
   sub: '같은 호스트가 공항에서 맞이하고 투어를 이끌며, 원하시면 여행 사진도 찍어 드립니다. 프로그램은 손님에게 맞춰 계획됩니다.',
   trust: ['전담 호스트와 차량', '인증 가이드', '호스트가 사진 촬영', '전 일정 케어'],
   cta: 'Prestige 알아보기',
+  readMore: '기사 읽기',
   poweredBy: 'Arctic House Prestige',
   imageAlt: '눈 덮인 숲 속 통나무 오두막을 하늘에서 본 모습. 사진: Sami Laitinen / Filved Agency',
 };
@@ -94,6 +102,7 @@ const FR: AdCopy = {
   sub: 'Le même hôte vous accueille à l’aéroport, guide vos excursions et photographie votre séjour si vous le souhaitez. Le programme est pensé autour de vous.',
   trust: ['Hôte et voiture dédiés', 'Guides certifiés', 'Hôte et photographe', 'Séjour pris en main'],
   cta: 'Découvrir Prestige',
+  readMore: 'Lire l’article',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'Le chalet en rondins dans la forêt enneigée, vu du ciel. Photo : Sami Laitinen / Filved Agency',
 };
@@ -104,6 +113,7 @@ const IT: AdCopy = {
   sub: 'Lo stesso host vi accoglie in aeroporto, guida le escursioni e, se volete, fotografa il viaggio. Il programma è pensato intorno a voi.',
   trust: ['Host e auto per voi', 'Guide certificate', 'L’host è fotografo', 'Vacanza organizzata'],
   cta: 'Scopri Prestige',
+  readMore: 'Leggi l’articolo',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'La baita in tronchi nella foresta innevata, vista dall’alto. Foto: Sami Laitinen / Filved Agency',
 };
@@ -114,6 +124,7 @@ const NL: AdCopy = {
   sub: 'Dezelfde gastheer haalt u af op de luchthaven, leidt uw tochten en fotografeert desgewenst uw reis. Het programma wordt rond u gepland.',
   trust: ['Eigen gastheer en auto', 'Gecertificeerde gidsen', 'Gastheer fotografeert', 'Alles geregeld'],
   cta: 'Ontdek Prestige',
+  readMore: 'Lees het artikel',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'De blokhut in het besneeuwde bos, vanuit de lucht gezien. Foto: Sami Laitinen / Filved Agency',
 };
@@ -124,6 +135,7 @@ const SV: AdCopy = {
   sub: 'Samma värd möter dig på flygplatsen, leder utflykterna och fotograferar resan om du vill. Programmet planeras kring dig.',
   trust: ['Egen värd och bil', 'Certifierade guider', 'Värden fotograferar', 'Allt är ordnat'],
   cta: 'Upptäck Prestige',
+  readMore: 'Läs artikeln',
   poweredBy: 'Arctic House Prestige',
   imageAlt: 'Timmerstugan i den snötäckta skogen, sedd från luften. Foto: Sami Laitinen / Filved Agency',
 };
