@@ -5,7 +5,8 @@ import { COPY, loadCopy } from './locales/copy'
 import { isOverlayLoaded, loadOverlays } from './lib/villaI18n'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
-import CookieBanner from './shared/CookieBanner'
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
 import { trackPageView, initScrollDepth, initOutboundTracking } from './lib/analytics'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
@@ -136,11 +137,6 @@ function LegacyConciergeRedirect() {
   return <Navigate to={pathname.replace(/\/concierge\/?$/, '/private-inquiry/')} replace />
 }
 
-function LocalisedCookieBanner() {
-  const lang = useLang()
-  return <CookieBanner consentKey="laplandluxuryvillas_cookie_consent" lang={lang} />
-}
-
 /**
  * Non-EN copy lives in per-language lazy chunks (see locales/copy.ts).
  * Gate the UI until the active language's chunk is registered in COPY, so
@@ -176,7 +172,7 @@ export default function App() {
         <Footer />
       </div>
       </CopyGate>
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     <AppPromoNudge />
     </BrowserRouter>
