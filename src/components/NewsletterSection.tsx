@@ -175,8 +175,9 @@ export default function NewsletterSection() {
       const data = await res.json().catch(() => ({}))
       if (!res.ok) {
         setStatus('error')
-        setMessage(data?.error || c.genericError)
-        track('nl_error', funnelData)
+        // Lukija saa virheen omalla kielellään. Palvelimen englanninkielinen lause menee vain mittaukseen (25.12.2026).
+        setMessage(c.genericError)
+        track('nl_error', { ...funnelData, reason: String(data?.error ?? res.status).slice(0, 60) })
         return
       }
       if (data?.alreadySubscribed) {
