@@ -11,7 +11,7 @@ export const KOKO = {
   puolikas: '(min-width: 1024px) 780px, 96vw',
   laatta: '(min-width: 1024px) 352px, 48vw',
   /** Etusivun yläkuva: tietokoneella kolme neljäsosaa ruudusta. Sama arvo on index.html:n ennakkolatauksessa. */
-  yla: '(min-width: 1680px) 84vw, (min-width: 1024px) 78vw, 100vw',
+  yla: '(min-width: 1680px) 80vw, (min-width: 1024px) 78vw, 100vw',
 } as const
 
 /**

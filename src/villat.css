@@ -139,7 +139,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
   .lx-alku { position: relative; overflow: hidden; background: var(--lx-yo); }
   .lx-alku .lx-hero--iso { position: static; min-height: 830px; background: none; overflow: visible; }
   .lx-alku .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0 0 auto 0; height: 1010px; -webkit-mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); }
-  .lx-alku .lx-hero--iso .lx-hero-kuva img { width: 84%; }
+  .lx-alku .lx-hero--iso .lx-hero-kuva img { width: 76%; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .22) 18%, rgb(0 0 0 / .46) 32%, #000 52%); mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .22) 18%, rgb(0 0 0 / .46) 32%, #000 52%); }
   .lx-alku .lx-hero--iso .lx-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgb(10 22 48 / .62) 87%, rgb(10 22 48 / .9) 100%); }
   .lx-alku .lx-hero--iso .ev-sisus { position: relative; z-index: 1; }
   .lx-alku .lx-hero--iso .lx-levy { gap: 24px; max-width: 880px; padding: 64px 0 96px; }

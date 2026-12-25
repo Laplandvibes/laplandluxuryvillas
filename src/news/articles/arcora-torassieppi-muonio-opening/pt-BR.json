@@ -3,8 +3,8 @@
   "seoTitle": "Arcora abriu em Torassieppi, Muonio",
   "description": "O Arcora Boutique Hotel & Villas abriu em Torassieppi, em Muonio, em 14 de dezembro, com 33 milhões de euros investidos pela empresa familiar Harriniva.",
   "dek": "A diária começa em cerca de 874 euros, e café da manhã, roupas de inverno e acesso ao spa estão incluídos em cada estadia. A primeira temporada termina em 18 de abril.",
-  "heroAlt": "Uma igreja de madeira amarela com torre de ponta preta em meio à neve profunda, com bétulas cobertas de geada ao lado, sob um céu de inverno azul.",
-  "heroCaption": "A foto mostra a igreja no centro de Muonio em fevereiro de 2008, não o Arcora, que fica em Torassieppi, no mesmo município.",
+  "heroAlt": "Um riacho corre entre campos em direção a um lago, com um monte ao longe.",
+  "heroCaption": "O vilarejo de Torassieppi, em Muonio, em setembro de 2019. O Arcora não aparece na foto.",
   "body": [
     {
       "t": "p",
@@ -103,6 +103,12 @@
     {
       "t": "h2",
       "text": "Como chegar"
+    },
+    {
+      "t": "embed",
+      "id": "kuva-pallas",
+      "title": "Árvores carregadas de neve em uma encosta enquanto o sol tinge os cumes de rosa.",
+      "text": "Os montes Pallas em Muonio em janeiro de 2019."
     },
     {
       "t": "embed",

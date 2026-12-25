@@ -3,8 +3,8 @@
   "seoTitle": "Arcora avautui Torassiepissä Muoniossa",
   "description": "Arcora Boutique Hotel & Villas avautui Torassiepissä Muoniossa 14. joulukuuta. Kyseessä on perheyhtiö Harrinivan 33 miljoonan euron investointi.",
   "dek": "Yö alkaa noin 874 eurosta, ja hintaan kuuluvat aamiainen, talvivaatteet ja kylpylä. Ensimmäinen kausi päättyy 18. huhtikuuta.",
-  "heroAlt": "Keltainen puukirkko, jonka tornissa on musta huippu, seisoo syvässä lumessa, ja sen vieressä on kuuraisia koivuja sinisen talvitaivaan alla.",
-  "heroCaption": "Kuvassa Muonion kirkonkylä helmikuussa 2008, ei Arcora, joka sijaitsee saman kunnan Torassiepissä.",
+  "heroAlt": "Joki virtaa niittyjen välistä kohti järveä, taustalla tunturi.",
+  "heroCaption": "Torassiepin kylää Muoniossa syyskuussa 2019. Kuvassa ei ole Arcoraa.",
   "body": [
     {
       "t": "p",
@@ -103,6 +103,12 @@
     {
       "t": "h2",
       "text": "Miten perille pääsee"
+    },
+    {
+      "t": "embed",
+      "id": "kuva-pallas",
+      "title": "Tykkylumisia puita tunturin rinteellä, ja aurinko värjää huiput vaaleanpunaisiksi.",
+      "text": "Pallastuntureita Muoniossa tammikuussa 2019."
     },
     {
       "t": "embed",

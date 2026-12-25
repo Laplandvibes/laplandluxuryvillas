@@ -3,20 +3,22 @@
   "date": "2026-11-20",
   "updated": "2026-12-17",
   "hero": {
-    "src": "/images/news/muonio-church-winter-1600.webp",
-    "srcSmall": "/images/news/muonio-church-winter-800.webp",
+    "src": "/images/news/torassieppi-village-september-1600.webp",
+    "srcSmall": "/images/news/torassieppi-village-september-800.webp",
+    "srcLarge": "/images/news/torassieppi-village-september-2400.webp",
     "width": 1600,
-    "height": 2133,
-    "position": "50% 45%",
+    "height": 1067,
+    "position": "50% 55%",
     "credit": {
-      "author": "David Ooms",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muonio_Church_20080228.jpg",
-      "assetId": "File:Muonio Church 20080228.jpg",
+      "author": "EerikLehto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toras-Siepin_maisema_j%C3%A4rvelle.jpg",
+      "assetId": "File:Toras-Siepin maisema järvelle.jpg",
       "sourceName": "Wikimedia Commons",
-      "taken": "2008-02-28",
-      "retrieved": "2026-11-17"
+      "taken": "2019-09",
+      "retrieved": "2026-12-23",
+      "cropped": true
     }
   },
   "sources": [
@@ -150,10 +152,39 @@
     },
     "facts-paiva": {
       "kind": "facts"
+    },
+    "kuva-pallas": {
+      "type": "image",
+      "src": "/images/news/pallastunturi-january-1600.webp",
+      "srcSmall": "/images/news/pallastunturi-january-800.webp",
+      "width": 1600,
+      "height": 1067,
+      "credit": {
+        "author": "Ximonic (Simo Räsänen)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pallastunturi_winter_landscape_with_Palkaskero_and_Pallaskero_in_Muonio,_Finland,_2019_January.jpg",
+        "assetId": "File:Pallastunturi winter landscape with Palkaskero and Pallaskero in Muonio, Finland, 2019 January.jpg",
+        "sourceName": "Wikimedia Commons",
+        "taken": "2019-01",
+        "retrieved": "2026-12-23",
+        "cropped": true
+      }
     }
   },
   "ogCard": {
     "line": "New luxury hotel has opened in Muonio",
-    "focus": "50% 38%"
+    "focus": "50% 38%",
+    "hero": "/images/news/muonio-church-winter-1600.webp",
+    "credit": {
+      "author": "David Ooms",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Muonio_Church_20080228.jpg",
+      "assetId": "File:Muonio Church 20080228.jpg",
+      "sourceName": "Wikimedia Commons",
+      "taken": "2008-02-28",
+      "retrieved": "2026-11-17"
+    }
   }
 }
