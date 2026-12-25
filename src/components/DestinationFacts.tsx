@@ -49,7 +49,8 @@ export default function DestinationFacts({ slug }: { slug: string }) {
   const f = destinationFacts(slug)
   if (!f) return null
 
-  const band = AURORA_BANDS[f.auroraBand]
+  // Inarille Ilmatieteen laitos ei anna omaa lukua, joten kohta jää silloin pois.
+  const band = f.auroraBand ? AURORA_BANDS[f.auroraBand] : undefined
   const km = t(FACT_LABELS.km, l)
   const m = t(FACT_LABELS.m, l)
   const num = (n: number) => new Intl.NumberFormat(lang === 'en' ? 'en-GB' : lang).format(n)
@@ -67,12 +68,14 @@ export default function DestinationFacts({ slug }: { slug: string }) {
             fact={f.airport.distanceKm}
           />
 
-          <Fact
-            lang={lang}
-            label={t(FACT_LABELS.aurora, l)}
-            value={t(FACT_LABELS.auroraScale, l, { a: band.nightsIn[0], b: band.nightsIn[1], ref: band.reference })}
-            fact={{ source: AURORA_SOURCE, verified: AURORA_VERIFIED }}
-          />
+          {band && (
+            <Fact
+              lang={lang}
+              label={t(FACT_LABELS.aurora, l)}
+              value={t(FACT_LABELS.auroraScale, l, { a: band.nightsIn[0], b: band.nightsIn[1], ref: band.reference })}
+              fact={{ source: AURORA_SOURCE, verified: AURORA_VERIFIED }}
+            />
+          )}
 
           {f.ski && (
             <Fact
