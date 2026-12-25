@@ -70,7 +70,7 @@ export function Kysymykset({ items }: { items: readonly { q: string; a: ReactNod
   return (
     <div className="lx-ukk">
       {items.map((f, i) => (
-        <details key={f.q} className={pariton && i === 0 ? 'lx-ukk-leve' : undefined} open={i === 0 ? true : undefined}>
+        <details key={f.q} className={pariton && i === 0 ? 'lx-ukk-leve' : undefined} open={pariton && i === 0 ? true : undefined}>
           <summary>
             <span>{f.q}</span>
             <i aria-hidden="true" />

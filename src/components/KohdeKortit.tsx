@@ -6,6 +6,7 @@ import { getVillas } from '../lib/villas'
 import { destinationFacts } from '../shared/destinations/facts'
 import { FACT_LABELS, t } from '../shared/destinations/labels'
 import { Nuoli, Ruudut } from './evOsat'
+import Kuva from './Kuva'
 
 /** Viisi kohdetta samassa rivissä. Jokaisessa on matka lentoasemalta ja huviloiden määrä samassa kohdassa, joten niitä voi verrata. */
 export default function KohdeKortit() {
@@ -21,7 +22,7 @@ export default function KohdeKortit() {
           <li key={d.slug}>
             <Link className="ev-kortti" to={to(`/destinations/${d.slug}`)}>
               <div className="ev-kortti-kuva">
-                {d.image && <img src={d.image} alt={d.name} loading="lazy" decoding="async" style={{ objectPosition: imagePosition(d.image) }} />}
+                {d.image && <Kuva src={d.image} alt={d.name} koko="rivi" kohta={imagePosition(d.image)} />}
               </div>
               <div className="ev-kortti-sisus">
                 <h3>{d.name}</h3>

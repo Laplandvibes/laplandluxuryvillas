@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import { useSeoTeksti } from '../locales/seo'
 import { Murut } from './evOsat'
 import { useLang } from '../i18n/useLang'
+import Kuva from './Kuva'
 
 const MURUPOLKU: Record<string, string> = {
   en: 'Breadcrumb', fi: 'Murupolku', de: 'Brotkrümelnavigation', ja: 'パンくずリスト', es: 'Ruta de navegación', 'pt-BR': 'Trilha de navegação',
@@ -32,7 +33,7 @@ export default function PageHero({ kuva, kuvaAlt, kohta, video, murut, title, le
       <div className="ev-sisus">
         <div className="lx-hero-kortti">
           <div className="lx-hero-kuva">
-            <img src={kuva} alt={kuvaAlt} loading="eager" decoding="async" fetchPriority="high" style={style} />
+            <Kuva src={kuva} alt={kuvaAlt} koko="puolikas" kohta={kohta} heti />
             {video && (
               <video className="motion-reduce:hidden" src={video} poster={kuva} style={style} autoPlay muted loop playsInline preload="metadata" aria-hidden="true" tabIndex={-1} />
             )}

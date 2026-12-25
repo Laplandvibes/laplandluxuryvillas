@@ -72,9 +72,10 @@
     "source": "https://www.getyourguide.com/kittila-l165074/levi-private-aurora-hunt-in-the-wilderness-t1116971",
     "cdn": "https://cdn.getyourguide.com/img/tour/2da9a2ab98c55dd78335ec5a12862aedea39a3005af7fc37e14827a115590d83.jpg/145.jpg",
     "fetched": "2026-09-21",
-    "width": 1200,
-    "height": 800,
-    "bytes": 28510
+    "width": 900,
+    "height": 600,
+    "bytes": 14846,
+    "changes": "Cropped 1200x800 -> 900x600 (box 300,150) so that the operator badge is not in the picture."
   },
   "1117488": {
     "tourId": "1117488",

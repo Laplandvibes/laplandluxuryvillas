@@ -8,6 +8,7 @@ import Newsletter from '../components/Newsletter'
 import { Nuoli, Osio, OsionOtsikko } from '../components/evOsat'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
+import Kuva from '../components/Kuva'
 
 /** Seuraava yöttömän yön kesä: elokuusta alkaen kysytään jo ensi vuoden päiviä. */
 const seuraavaKesa = (): number => {
@@ -16,8 +17,8 @@ const seuraavaKesa = (): number => {
 }
 
 const KUVA = '/images/hero-midnight-sun-tana.webp'
-/** LaplandVibesin omat kuvat heinäkuulta 2026 samassa järjestyksessä kuin kortit: lasikattoiset mökit, järvi, tunturi ja mökki metsässä. */
-const KUVAT = ['/images/midnight-sun/glass.webp', '/images/midnight-sun/lakeside.webp', '/images/midnight-sun/fell.webp', '/images/midnight-sun/forest.webp']
+/** Samassa järjestyksessä kuin kortit: lasikattoiset mökit Rovaniemellä, Kemijärven ranta ja Levitunturi (omia kuvia heinäkuulta 2026) sekä koivikko Kilpisjärvellä. */
+const KUVAT = ['/images/midnight-sun/glass.webp', '/images/midnight-sun/lakeside.webp', '/images/midnight-sun/fell.webp', '/images/commons/hero-about-summer.webp']
 
 export default function MidnightSun() {
   const lang = useLang()
@@ -68,7 +69,7 @@ export default function MidnightSun() {
         <div className="lx-kortit lx-kortit--rivit" data-maara={m.summerCollection.cards.length}>
           {m.summerCollection.cards.map((k, i) => (
             <article key={k.title} className="ev-kortti">
-              <div className="ev-kortti-kuva"><img src={KUVAT[i]} alt="" loading="lazy" decoding="async" /></div>
+              <div className="ev-kortti-kuva"><Kuva src={KUVAT[i]} koko="rivi" /></div>
               <div className="ev-kortti-sisus">
                 <h3>{k.title}</h3>
                 <p>{k.copy}</p>
@@ -89,7 +90,7 @@ export default function MidnightSun() {
       </Osio>
 
       <InquiryBand yla="yo" ala="yo" otsikko={m.inquiryTitle} teksti={m.inquiryBody} />
-      <KuvienTekijat kuvat={[KUVA, KUVAT[0]]} />
+      <KuvienTekijat kuvat={[KUVA, KUVAT[0], KUVAT[3]]} />
       <Newsletter yla="yo" />
     </Page>
   )

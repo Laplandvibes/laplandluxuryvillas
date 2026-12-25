@@ -4,7 +4,7 @@ import { COPY } from '../locales/copy'
 import { Nuoli, Osio, type Vari } from './evOsat'
 
 /** Kysy meiltä: yksi paneeli, jossa on otsikko, pinkki nappi lomakkeelle ja sähköposti niille, jotka kirjoittavat mieluummin itse. */
-export default function InquiryBand({ otsikko, teksti, yla, ala }: { otsikko?: string; teksti?: string; yla: Vari; ala: Vari }) {
+export default function InquiryBand({ otsikko, teksti, nappi, yla, ala }: { otsikko?: string; teksti?: string; nappi?: string; yla: Vari; ala: Vari }) {
   const lang = useLang()
   const to = useLocalePath()
   const c = COPY[lang].inquiry
@@ -16,7 +16,7 @@ export default function InquiryBand({ otsikko, teksti, yla, ala }: { otsikko?: s
           <p>{teksti ?? c.defaultBody}</p>
         </div>
         <div className="lx-kysy-napit">
-          <Link to={to('/private-inquiry')} className="ev-nappi ev-nappi--teko">{c.inquireBtn}<Nuoli /></Link>
+          <Link to={to('/private-inquiry')} className="ev-nappi ev-nappi--teko">{nappi ?? c.inquireBtn}<Nuoli /></Link>
           <a href="mailto:private@laplandvibes.com?subject=Lapland%20villa%20inquiry" className="ev-nappi ev-nappi--toinen lx-kysy-posti">{c.emailLabel}</a>
         </div>
         <ul className="lx-pallot lx-pallot--kolme">

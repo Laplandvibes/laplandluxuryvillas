@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import SEO from '../components/SEO'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
@@ -6,7 +5,7 @@ import Retket, { retketOsioon } from '../components/Retket'
 import InquiryBand from '../components/InquiryBand'
 import KuvienTekijat from '../components/KuvienTekijat'
 import Newsletter from '../components/Newsletter'
-import { Nuoli, Osio, OsionOtsikko } from '../components/evOsat'
+import { Osio, OsionOtsikko } from '../components/evOsat'
 import { HERO_CLIPS } from '../data/clips'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
@@ -48,17 +47,8 @@ export default function Experiences() {
         <Retket retket={retketOsioon('other', lang)} sid="experience" />
       </Osio>
 
-      <Osio yla="ilta" ala="yo">
-        <div className="lx-paneeli lx-kysy">
-          <div>
-            <h2 className="ev-h2">{o.onRequest.title}</h2>
-            <p>{o.onRequest.intro}</p>
-          </div>
-          <div className="lx-kysy-napit"><Link to={to('/private-inquiry')} className="ev-nappi ev-nappi--toinen">{o.onRequest.cta}<Nuoli /></Link></div>
-        </div>
-      </Osio>
-
-      <InquiryBand yla="yo" ala="yo" />
+      {/* Kokkia ja kuljetusta ei voi varata suoraan, joten kysely alkaa niistä. */}
+      <InquiryBand yla="ilta" ala="yo" otsikko={o.onRequest.title} teksti={o.onRequest.intro} nappi={o.onRequest.cta} />
       <KuvienTekijat kumppanit kuvat={[HERO_CLIPS.experiences]} />
       <Newsletter yla="yo" />
     </Page>

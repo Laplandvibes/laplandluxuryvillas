@@ -7,18 +7,21 @@ import { propertyForVilla, ctaPromisesProperty } from '../data/properties'
 import { creditFor } from '../data/photoCredits'
 import { villaGallery } from '../data/villaImages'
 import { Nuoli, Ruudut } from './evOsat'
+import Kuva from './Kuva'
 
 /**
  * Yksi huvila kortissa: kuva, paikka, nimi, yksi lause ja kaksi tietoa aina samassa kohdassa (SAANNOT 107, 108). Koko kortti vie huvilan
  * sivulle, ja reunustettu nappi vie varaussivulle. Napissa lukee "Katso hinnat" vain, kun kumppanilla on juuri tämän hotellin sivu
  * lukijan kielellä (`ctaPromisesProperty`), muuten "Katso vaihtoehdot".
  */
-export default function VillaCard({ villa, ensimmainen = 0, selaus = false }: {
+export default function VillaCard({ villa, ensimmainen = 0, selaus = false, yksin = false }: {
   villa: Villa
   /** Kuva, josta kortti alkaa. Sviittisivu alkaa toisesta kuvasta, jotta se ei näytä samalta kuin huvilasivu (Vesa 20.9.2026). */
   ensimmainen?: number
   /** Kuvien selaus nuolilla. */
   selaus?: boolean
+  /** Kortti on yksin rivillä, joten sen kuva on puoli riviä leveä. */
+  yksin?: boolean
 }) {
   const lang = useLang()
   const to = useLocalePath()
@@ -33,7 +36,7 @@ export default function VillaCard({ villa, ensimmainen = 0, selaus = false }: {
   return (
     <article className="ev-kortti lx-huvila">
       <div className="ev-kortti-kuva">
-        {kuva && <img key={kuva} src={kuva} alt={huom ? c.photo[huom] : `${villa.name}, ${villa.destination}`} loading="lazy" decoding="async" />}
+        {kuva && <Kuva key={kuva} src={kuva} alt={huom ? c.photo[huom] : `${villa.name}, ${villa.destination}`} koko={yksin ? 'puolikas' : selaus ? 'kortti' : 'rivi'} />}
         {selaus && kuvat.length > 1 && (
           <>
             <button type="button" className="lx-selaus lx-selaus--ed" onClick={() => siirry(-1)} aria-label={c.cta.prevPhoto}><Nuoli suunta="vasen" /></button>

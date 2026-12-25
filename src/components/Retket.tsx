@@ -8,6 +8,7 @@ import { retkiId, retkiKesto, retkiNimi } from '../lib/retkiNimet'
 import { SECTION_LABELS as S, s } from '../lib/destinationSections.i18n'
 import { useLang, type Lang } from '../i18n/useLang'
 import { Nuoli } from './evOsat'
+import Kuva from './Kuva'
 
 /** Retken järjestäjän oma kuva tuotteen omalta sivulta. Lähde, osoite ja hakupäivä ovat gygMedia.jsonissa. */
 const KUVAT = GYG_MEDIA_RAW as Record<string, { image: string }>
@@ -43,7 +44,7 @@ export default function Retket({ retket, sid }: { retket: readonly LuxuryPick[];
           const href = gygProduct(p.path, `${sid}_${id}`, lang)
           return (
             <a key={p.path} className="ev-kortti lx-retki" href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('gyg', `${sid}:${id}`, href)}>
-              <div className="ev-kortti-kuva">{KUVAT[id]?.image && <img src={KUVAT[id].image} alt="" loading="lazy" decoding="async" width={1200} height={800} />}</div>
+              <div className="ev-kortti-kuva">{KUVAT[id]?.image && <Kuva src={KUVAT[id].image} koko="rivikolmannes" />}</div>
               <div className="ev-kortti-sisus">
                 <p className="lx-huvila-paikka">{[p.place, retkiKesto(p.duration, lang)].filter(Boolean).join(', ')}</p>
                 <h3>{retkiNimi(p, lang)}</h3>

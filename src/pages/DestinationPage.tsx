@@ -12,8 +12,7 @@ import KuvienTekijat from '../components/KuvienTekijat'
 import Newsletter from '../components/Newsletter'
 import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
 import { KohteenTiedot, Sijainti, Valo } from '../components/KohdeTiedot'
-import { destinationFaqItems, ukkOtsikko } from '../components/DestinationFaq'
-import { Kysymykset, Nuoli, Osio, OsionOtsikko } from '../components/evOsat'
+import { Nuoli, Osio, OsionOtsikko } from '../components/evOsat'
 import { propertyForVilla } from '../data/properties'
 import { SECTION_LABELS as S, s } from '../lib/destinationSections.i18n'
 import { destinationBySlug, imagePosition } from '../lib/destinations'
@@ -36,7 +35,6 @@ export default function DestinationPage() {
   const h2 = seo?.h2 ?? {}
   const huvilat = villasByDestination(kohde.name, lang)
   const retket = retketKohteesta(kohde.slug, lang)
-  const kysymykset = destinationFaqItems(kohde.slug, lang)
   const haku = GYG_LINKS(lang).laplandPremium
 
   return (
@@ -44,19 +42,14 @@ export default function DestinationPage() {
       <SEO
         canonicalPath={`/destinations/${kohde.slug}`}
         keywords={[kohde.name, `${kohde.name} luxury villa`, `${kohde.name} aurora`, 'lapland luxury accommodation']}
-        jsonLd={[
-          {
-            '@context': 'https://schema.org',
-            '@type': 'TouristDestination',
-            name: `${kohde.name}, Finnish Lapland`,
-            description: kohde.position,
-            url: `https://laplandluxuryvillas.com/destinations/${kohde.slug}`,
-            includesAttraction: kohde.highlights.map((h) => ({ '@type': 'TouristAttraction', name: h })),
-          },
-          ...(kysymykset.length
-            ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: kysymykset.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }]
-            : []),
-        ]}
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'TouristDestination',
+          name: `${kohde.name}, Finnish Lapland`,
+          description: kohde.position,
+          url: `https://laplandluxuryvillas.com/destinations/${kohde.slug}`,
+          includesAttraction: kohde.highlights.map((h) => ({ '@type': 'TouristAttraction', name: h })),
+        }}
       />
 
       <PageHero
@@ -91,7 +84,7 @@ export default function DestinationPage() {
             <Link to={to('/villas')} className="ev-nappi ev-nappi--toinen">{c.destinationPage.fullCollection}<Nuoli /></Link>
           </OsionOtsikko>
           <FeaturedPartnerSlot placement="destination_villas" locale={lang} />
-          <div className="lx-kortit" data-maara={huvilat.length}>{huvilat.map((v) => <VillaCard key={v.slug} villa={v} selaus />)}</div>
+          <div className="lx-kortit" data-maara={huvilat.length}>{huvilat.map((v) => <VillaCard key={v.slug} villa={v} selaus yksin={huvilat.length === 1} />)}</div>
         </Osio>
       )}
 
@@ -117,20 +110,13 @@ export default function DestinationPage() {
           )}
         </OsionOtsikko>
         {retket.length > 0 ? <Retket retket={retket} sid={`dest_${kohde.slug}`} /> : (
-          <a href={haku} target="_blank" rel="sponsored nofollow noopener" className="ev-nappi ev-nappi--toinen w-full lg:hidden">{s(S.expNoneCta, lang)}<Nuoli suunta="ulos" /></a>
+          <a href={haku} target="_blank" rel="sponsored nofollow noopener" className="ev-nappi ev-nappi--toinen lx-puhelimen-nappi">{s(S.expNoneCta, lang)}<Nuoli suunta="ulos" /></a>
         )}
       </Osio>
 
       <Osio yla="ilta" ala="yo">
         {kohde.slug === 'levi' ? <ArcticHouseAd sid="llv_levi_after_intro" /> : <PartnerStayAd sid={`destination_${kohde.slug}`} />}
       </Osio>
-
-      {kysymykset.length > 0 && (
-        <Osio yla="yo" ala="yo" id="kysymykset">
-          <OsionOtsikko otsikko={ukkOtsikko(lang)} />
-          <Kysymykset items={kysymykset} />
-        </Osio>
-      )}
 
       <InquiryBand yla="yo" ala="ilta" otsikko={h2.kysy} teksti={c.destinationPage.inquiryBody} />
       <RelatedSites yla="ilta" ala="yo" />

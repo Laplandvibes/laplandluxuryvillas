@@ -2,6 +2,7 @@ import { useLang, type Lang } from '../i18n/useLang'
 import { sisterHref } from '../lib/sisterHref'
 import { COPY as SIVU } from '../locales/copy'
 import { Nuoli, Osio, OsionOtsikko, type Vari } from './evOsat'
+import Kuva from './Kuva'
 
 /**
  * Neljä verkoston sivua, jotka auttavat samaa matkaa. Osoite vie suoraan oikealle alasivulle lukijan kielellä (`sisterHref`), ei etusivulle.
@@ -139,7 +140,7 @@ export default function RelatedSites({ yla, ala }: { yla: Vari; ala: Vari }) {
       <div className="ev-ruudukko lx-verkosto">
         {t.cards.map((card) => (
           <a key={card.href} className="ev-kortti" href={sisterHref(card.href, lang)} target="_blank" rel="noopener">
-            <div className="ev-kortti-kuva"><img src={KUVA[new URL(card.href).hostname]} alt="" loading="lazy" decoding="async" /></div>
+            <div className="ev-kortti-kuva"><Kuva src={KUVA[new URL(card.href).hostname]} koko="laatta" /></div>
             <div className="ev-kortti-teksti">
               <h3>{card.label}</h3>
               <p>{card.body}</p>

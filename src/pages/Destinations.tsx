@@ -2,7 +2,7 @@ import SEO from '../components/SEO'
 import Page from '../components/Page'
 import PageHero from '../components/PageHero'
 import KohdeKortit from '../components/KohdeKortit'
-import { KohteidenVertailu } from '../components/KohdeTiedot'
+import { KohteidenValo } from '../components/KohdeTiedot'
 import InquiryBand from '../components/InquiryBand'
 import KuvienTekijat from '../components/KuvienTekijat'
 import Newsletter from '../components/Newsletter'
@@ -33,9 +33,9 @@ export default function Destinations() {
 
       <Osio yla="yo" ala="yo"><KohdeKortit /></Osio>
 
-      <Osio yla="yo" ala="ilta" id="vertailu">
+      <Osio yla="yo" ala="ilta" id="valo">
         <OsionOtsikko otsikko={c.destinationsPage.leadTitle} johdanto={c.destinationsPage.leadP1} />
-        <div className="lx-paneeli"><KohteidenVertailu /></div>
+        <div className="lx-paneeli"><KohteidenValo /></div>
         <p className="lx-johdanto mt-6 !max-w-[78ch]">{c.destinationsPage.leadP2}</p>
       </Osio>
 

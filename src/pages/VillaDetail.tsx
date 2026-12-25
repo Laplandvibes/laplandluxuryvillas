@@ -18,6 +18,7 @@ import { villaBySlug, getVillas } from '../lib/villas'
 import { useSeoTeksti } from '../locales/seo'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
+import Kuva from '../components/Kuva'
 
 /**
  * Yläkuva on hotellin oma kuva. Levin Iglutista on vain pieni kuva, joten sen yläosassa on revontulet Levin yllä, ja hotellin kuva on alempana.
@@ -105,7 +106,7 @@ export default function VillaDetail() {
       {kuvat.length > 0 && (
         <Osio yla="yo" ala="yo">
           <ul className="lx-galleria" data-maara={kuvat.length}>
-            {kuvat.map((k) => <li key={k}><img src={k} alt={hotelli?.name ?? villa.name} loading="lazy" decoding="async" /></li>)}
+            {kuvat.map((k) => <li key={k}><Kuva src={k} alt={hotelli?.name ?? villa.name} koko="kolmannes" /></li>)}
           </ul>
         </Osio>
       )}
@@ -113,7 +114,7 @@ export default function VillaDetail() {
       {kohde && (
         <Osio yla="yo" ala="ilta">
           <div className="ev-paneeli ev-jako">
-            <div className="ev-jako-kuva">{kohde.image && <img src={kohde.image} alt={kohde.name} loading="lazy" decoding="async" style={{ objectPosition: imagePosition(kohde.image) }} />}</div>
+            <div className="ev-jako-kuva">{kohde.image && <Kuva src={kohde.image} alt={kohde.name} koko="puolikas" kohta={imagePosition(kohde.image)} />}</div>
             <div className="ev-jako-teksti ev-jako-teksti--vasen">
               <h2 className="ev-h2">{kohde.name}</h2>
               <p>{kohde.position}</p>

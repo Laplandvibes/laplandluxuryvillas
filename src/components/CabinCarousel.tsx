@@ -83,8 +83,7 @@ export default function CabinCarousel({ sid }: { sid: string }) {
   const luku = (n: number) => new Intl.NumberFormat(lang === 'en' ? 'en-GB' : lang, { maximumFractionDigits: 0 }).format(n)
 
   return (
-    <div>
-      <h3 className="lx-mokit-ots">{c.h3}</h3>
+    <>
       <ul className="lx-mokkirivi" style={{ '--maara': cabins.length } as CSSProperties} tabIndex={0} aria-label={c.h3}>
         {cabins.map((cab) => {
           const href = lomarengasCabinUrl(cab.slug, `${sid}_cabin_${cab.id}`, lang)
@@ -115,7 +114,7 @@ export default function CabinCarousel({ sid }: { sid: string }) {
         })}
       </ul>
       {/* Luvut ovat mainostajan omia, ja niillä on päivä. */}
-      {updatedAt && <p className="lx-huom">{c.sourceNote(paiva(updatedAt, lang))}</p>}
-    </div>
+      {updatedAt && <p className="lx-huom lx-mokit-lahde">{c.sourceNote(paiva(updatedAt, lang))}</p>}
+    </>
   )
 }

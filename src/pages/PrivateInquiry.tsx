@@ -90,8 +90,8 @@ function Lomake({ lang }: { lang: Lang }) {
 
   const valikot = [
     { nimi: p.fields.headcount, kentta: 'headcount', vaihdot: headcount },
-    { nimi: p.fields.tripIntent, kentta: 'intent', vaihdot: intent },
     { nimi: p.fields.budget, kentta: 'budget', vaihdot: budget },
+    { nimi: p.fields.tripIntent, kentta: 'intent', vaihdot: intent },
   ] as const
 
   return (
@@ -101,7 +101,7 @@ function Lomake({ lang }: { lang: Lang }) {
       <form className="lx-lomake mt-6" onSubmit={laheta} onFocusCapture={aloita}>
         <div className="lx-lomake-pari">
           {valikot.map((v) => (
-            <label key={v.kentta} className={v.kentta === 'budget' ? 'lx-lomake-leve' : undefined}>
+            <label key={v.kentta} className={v.kentta === 'intent' ? 'lx-lomake-leve' : undefined}>
               <span>{v.nimi}</span>
               <span className="lx-valikko">
                 <select value={tiedot[v.kentta]} onChange={(e) => muuta({ [v.kentta]: e.target.value })}>
@@ -163,7 +163,7 @@ export default function PrivateInquiry() {
       <Osio yla="yo" ala="yo" id="lomake">
         <div className="lx-palstat lx-palstat--leveavasen">
           <div className="lx-paneeli"><Lomake key={lang} lang={lang} /></div>
-          <div className="lx-paneeli">
+          <div className="lx-paneeli lx-paneeli--seuraa">
             <dl className="lx-rivit lx-rivit--isot">
               {c.inquiryPage.trustStrip.map((t) => (
                 <div key={t.title}>

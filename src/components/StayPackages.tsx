@@ -6,6 +6,7 @@ import { propertyForVilla, ctaPromisesProperty } from '../data/properties'
 import { buildAffiliateUrl, gygProduct } from '../lib/affiliate'
 import { seasonal } from '../lib/season'
 import { Nuoli, Osio, OsionOtsikko, type Vari } from './evOsat'
+import Kuva from './Kuva'
 
 /**
  * Kolme Lapin viikkoa: tarina ensin, sitten majoitus, auto ja yksi ilta, joka kannattaa varata ennen matkaa (Vesa 19.9.2026).
@@ -76,7 +77,7 @@ export default function StayPackages({ yla, ala }: { yla: Vari; ala: Vari }) {
           return (
             <li key={v.avain}>
               <article className="ev-kortti">
-                <div className="ev-kortti-kuva"><img src={v.kuva} alt="" loading="lazy" decoding="async" /></div>
+                <div className="ev-kortti-kuva"><Kuva src={v.kuva} koko="kolmannes" /></div>
                 <div className="ev-kortti-sisus">
                   <p className="lx-viikko-kausi">{t.season}</p>
                   <h3>{t.title}</h3>

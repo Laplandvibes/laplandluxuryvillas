@@ -15,14 +15,16 @@ export default function ArcticHouseAd({ sid }: { sid: string }) {
   const lang = useLang()
   const juttu = sisterHref('https://laplandvibes.com/blog/arctic-house-safaris/', lang)
   return (
-    <AdUnit
-      spec={arctichousePrestige}
-      sid={sid}
-      lang={lang}
-      variant="light"
-      articleHref={juttu}
-      onArticleClick={(key, s) => trackAffiliateClick(key, `ad_article:${s}`, juttu)}
-      onCtaClick={(key, s, url) => trackAffiliateClick(key, `ad_unit:${s}`, url)}
-    />
+    <div className="lx-arctic">
+      <AdUnit
+        spec={arctichousePrestige}
+        sid={sid}
+        lang={lang}
+        variant="light"
+        articleHref={juttu}
+        onArticleClick={(key, s) => trackAffiliateClick(key, `ad_article:${s}`, juttu)}
+        onCtaClick={(key, s, url) => trackAffiliateClick(key, `ad_unit:${s}`, url)}
+      />
+    </div>
   )
 }

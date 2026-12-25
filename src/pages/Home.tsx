@@ -80,13 +80,13 @@ export default function Home() {
           </OsionOtsikko>
           <FeaturedPartnerSlot placement="home_signature" locale={lang} />
           <HuvilaHaku valinta={valinta} aseta={aseta} lyhyt>
-            <div className="lx-haku-loppu max-lg:hidden"><p className="lx-haku-maara">{withCounts(c.pageHero.home.eyebrow, lang)}</p></div>
+            <div className="lx-haku-loppu"><p className="lx-haku-maara">{withCounts(c.pageHero.home.eyebrow, lang)}</p></div>
           </HuvilaHaku>
           {valittu && !tarkka && <EiSopivia />}
           <div className="lx-kortit lx-kortit--rivit" data-maara={huvilat.length}>
             {huvilat.map((v) => <VillaCard key={v.slug} villa={v} />)}
           </div>
-          <Link to={to(`/villas/${loppu}`)} className="ev-nappi ev-nappi--toinen mt-4 w-full sm:hidden">{c.cta.fullCollection}<Nuoli /></Link>
+          <Link to={to(`/villas/${loppu}`)} className="ev-nappi ev-nappi--toinen lx-puhelimen-nappi">{c.cta.fullCollection}<Nuoli /></Link>
         </Osio>
       </div>
 

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
 import { Nuoli, Osio, type Vari } from './evOsat'
+import Kuva from './Kuva'
 
 /** Yöttömän yön ilta Tenojoen rannalla Nuorgamissa (Commons, Ninara). */
 export const KESAKUVA = '/images/commons/hero-inquiry-summer.webp'
@@ -17,7 +18,7 @@ export default function MidnightSunBand({ yla, ala }: { yla: Vari; ala: Vari }) 
   return (
     <Osio yla={yla} ala={ala}>
       <div className="ev-paneeli ev-jako">
-        <div className="ev-jako-kuva"><img src={KESAKUVA} alt={c.photo.heroAlt.inquirySummer} loading="lazy" decoding="async" /></div>
+        <div className="ev-jako-kuva"><Kuva src={KESAKUVA} alt={c.photo.heroAlt.inquirySummer} koko="puolikas" /></div>
         <div className="ev-jako-teksti ev-jako-teksti--vasen">
           <h2 className="ev-h2">{c.midnightSunBand.h2}</h2>
           <p>{c.midnightSunPage.reasons[2].body}</p>

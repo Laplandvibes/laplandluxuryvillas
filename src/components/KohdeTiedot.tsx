@@ -1,15 +1,13 @@
-import { DESTINATION_FACTS, destinationFacts, AURORA_BANDS, AURORA_SOURCE, AURORA_VERIFIED, type DestinationFacts } from '../shared/destinations/facts'
+import { DESTINATION_FACTS, destinationFacts, AURORA_SOURCE, AURORA_VERIFIED, type DestinationFacts } from '../shared/destinations/facts'
 import { factText } from '../shared/destinations/factsI18n'
 import { FACT_LABELS, t } from '../shared/destinations/labels'
 import { SECTION_LABELS as S, s } from '../lib/destinationSections.i18n'
 import { yearOfLight } from '../lib/daylight'
 import { getDestinations, type Destination } from '../lib/destinations'
-import { getVillas } from '../lib/villas'
 import { paiva } from '../lib/paiva'
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
 import { Link } from 'react-router-dom'
 import { COPY } from '../locales/copy'
-import { auroraVastaus } from './DestinationFaq'
 
 /*
  * Kohteen tarkistettavat tiedot. Jokainen luku tulee verkoston rekisteristä (shared/destinations/facts.ts), jossa sillä on virallinen lähde ja
@@ -26,12 +24,12 @@ const lahde = (url: string) => new URL(url).hostname.replace(/^(www|ski)\./, '')
 
 const luettelo = (osat: (string | false | undefined)[], lang: Lang) => osat.filter(Boolean).join(lang === 'ja' || lang === 'zh-CN' ? '、' : ', ')
 
-function hiihto(f: DestinationFacts, lang: Lang, lyhyt = false): string {
+function hiihto(f: DestinationFacts, lang: Lang): string {
   if (!f.ski) return ''
   const km = t(FACT_LABELS.km, lang)
   return luettelo([
     `${luku(f.ski.slopes.value, lang)} ${t(FACT_LABELS.slopes, lang)}`,
-    !lyhyt && `${luku(f.ski.lifts.value, lang)} ${t(FACT_LABELS.lifts, lang)}`,
+    `${luku(f.ski.lifts.value, lang)} ${t(FACT_LABELS.lifts, lang)}`,
     f.ski.crossCountryKm && `${luku(f.ski.crossCountryKm.value, lang)} ${km} ${t(FACT_LABELS.crossCountry, lang)}`,
   ], lang)
 }
@@ -122,7 +120,7 @@ export function Valo({ slug }: { slug: string }) {
         <li><i />{s(S.daylight, lang)}</li>
         <li><i data-merkki="revontuli" />{s(S.darkSky, lang)}</li>
       </ul>
-      <dl className="lx-rivit mt-6">
+      <dl className="lx-rivit lx-valo-jaksot">
         {yoton && <div><dt>{s(S.midnightSun, lang)}</dt><dd>{yoton}</dd></div>}
         {kaamos && <div><dt>{s(S.polarNight, lang)}</dt><dd>{kaamos}</dd></div>}
       </dl>
@@ -131,48 +129,43 @@ export function Valo({ slug }: { slug: string }) {
   )
 }
 
-/** Viisi kohdetta yhdessä taulukossa: lentoasema, revontulet, hiihto, kansallispuisto ja huvilat. Puuttuvan tiedon paikka on tyhjä. */
-export function KohteidenVertailu() {
+/** Kuukaudet, joiden välillä valo muuttuu eniten: joulukuun kaamoksesta kesäkuun yöttömään yöhön. */
+const VERTAILUN_KUUT = [12, 2, 4, 6]
+
+/** Viisi paikkaa ja niiden valo: montako tuntia päivä on valoisa ja milloin yö on tarpeeksi pimeä revontulille. */
+export function KohteidenValo() {
   const lang = useLang()
   const to = useLocalePath()
-  const c = COPY[lang]
-  const huvilat = getVillas(lang)
-  const kohteet = getDestinations(lang).map((d) => ({ d, f: destinationFacts(d.slug) }))
-  const otsikot = [t(FACT_LABELS.airport, lang), t(FACT_LABELS.aurora, lang), t(FACT_LABELS.ski, lang), t(FACT_LABELS.nationalPark, lang), c.nav.villas]
-  const lahteet = [...new Set(kohteet.flatMap(({ f }) => (f ? [f.airport.distanceKm.source, f.ski?.slopes.source, f.nationalPark?.source] : [])).concat(AURORA_SOURCE).filter((x): x is string => Boolean(x)).map(lahde))]
-  const luettu = kohteet.map(({ f }) => f?.airport.distanceKm.verified ?? '').sort().at(-1) ?? ''
-  const vertailupiste = AURORA_BANDS['northern-lapland']
+  const kuu = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { month: 'short', timeZone: 'UTC' })
   return (
     <>
-      <table className="lx-vertailu">
+      <table className="lx-valotaulu">
         <thead>
           <tr>
-            <th scope="col">{c.destinationsPage.destinationLabel}</th>
-            {otsikot.map((o) => <th key={o} scope="col">{o}</th>)}
+            <th scope="col">{COPY[lang].destinationsPage.destinationLabel}</th>
+            {VERTAILUN_KUUT.map((k) => <th key={k} scope="col">{kuu.format(new Date(Date.UTC(2026, k - 1, 15)))}</th>)}
           </tr>
         </thead>
         <tbody>
-          {kohteet.map(({ d, f }) => {
-            const revontulet = f?.auroraBand ? AURORA_BANDS[f.auroraBand].nightsIn.join('/') : ''
-            const arvot = [
-              f ? `${f.airport.name} ${f.airport.distanceKm.value} ${t(FACT_LABELS.km, lang)}` : '',
-              revontulet,
-              f ? hiihto(f, lang, true) : '',
-              f?.nationalPark ? (factText(f.nationalPark.name, lang) ?? f.nationalPark.name) : '',
-              String(huvilat.filter((v) => v.destination === d.name).length),
-            ]
+          {getDestinations(lang).map((d) => {
+            const f = destinationFacts(d.slug)
+            const kuukaudet = f ? yearOfLight(f.latitude) : []
             return (
               <tr key={d.slug}>
                 <th scope="row"><Link to={to(`/destinations/${d.slug}`)}>{d.name}</Link></th>
-                {arvot.map((a, i) => <td key={otsikot[i]} data-otsikko={otsikot[i]} className={a ? undefined : 'max-md:!hidden'}>{a}</td>)}
+                {VERTAILUN_KUUT.map((k) => {
+                  const m = kuukaudet[k - 1]
+                  return <td key={k}>{m && <><span>{luku(Math.round(m.hours * 10) / 10, lang)} {s(S.hoursShort, lang)}</span>{m.trueNight && <i />}</>}</td>
+                })}
               </tr>
             )
           })}
         </tbody>
       </table>
-      <p className="lx-huom">
-        {auroraVastaus(vertailupiste.nightsIn[0], vertailupiste.nightsIn[1], vertailupiste.reference, lang)} {t(FACT_LABELS.source, lang)} {luettelo(lahteet, lang)}. {t(FACT_LABELS.checked, lang, { d: paiva(luettu, lang) })}.
-      </p>
+      <ul className="lx-selite">
+        <li>{s(S.daylight, lang)}</li>
+        <li><i data-merkki="revontuli" />{s(S.darkSky, lang)}</li>
+      </ul>
     </>
   )
 }

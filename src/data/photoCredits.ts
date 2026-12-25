@@ -100,8 +100,8 @@ const sembo = (code: string, id: string, orig: string): PhotoCredit => ({
   cropped: true,
 })
 
-const PHOTO_CREDIT_OF: Record<string, PhotoCredit> = {
-  '/videos/aurora-forest-honkamies.mp4': {
+/** Retkisivun video ja sen ensimmäinen ruutu. */
+const REVONTULIVIDEO: PhotoCredit = {
     kind: 'pexels',
     author: 'T Honkamies',
     license: 'Pexels',
@@ -112,32 +112,7 @@ const PHOTO_CREDIT_OF: Record<string, PhotoCredit> = {
     retrieved: RETRIEVED,
     changes: 'Pexels 1920x1080 24 fps file, trimmed to 16 s, re-encoded H.264 CRF 29 without audio (3.9 MB); poster = frame at 6 s, WebP.',
     cropped: false,
-  },
-  '/videos/aurora-cabins-malviya.mp4': {
-    kind: 'pexels',
-    author: 'Utkarsh Malviya',
-    license: 'Pexels',
-    licenseUrl: 'https://www.pexels.com/license/',
-    sourceUrl: 'https://www.pexels.com/video/aurora-borealis-over-snowy-cabins-at-night-31401354/',
-    sourceId: 'pexels-video-31401354',
-    taken: '2025-03-30',
-    retrieved: RETRIEVED,
-    changes: 'Pexels 1920x1080 15 fps file, 11.9 s, re-encoded 1280x720 H.264 CRF 29 without audio (0.7 MB); poster = frame at 5 s, WebP.',
-    cropped: false,
-  },
-  '/videos/aurora-arc-distill.mp4': {
-    kind: 'pexels',
-    author: 'Distill',
-    license: 'Pexels',
-    licenseUrl: 'https://www.pexels.com/license/',
-    sourceUrl: 'https://www.pexels.com/video/time-lapse-video-of-aurora-borealis-852435/',
-    sourceId: 'pexels-video-852435',
-    taken: '2016-07-04',
-    retrieved: RETRIEVED,
-    changes: 'Pexels 1920x1080 30 fps file, 4.1 s, re-encoded 1280x720 H.264 CRF 29 without audio (0.4 MB); poster = frame at 2 s, WebP.',
-    cropped: false,
-  },
-}
+  }
 
 export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   // ── 9.10.2026: the five network cards and the midnight-sun band were AI renders (kuvavaihto, Vesa 4.10.) ──
@@ -152,11 +127,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     kind: 'commons', author: 'Romain Cloff', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
     sourceUrl: 'https://www.flickr.com/photos/romaincloff/6441338873/', sourceId: 'Flickr 6441338873 "Sauna traditionnel au feu de bois"',
     taken: '2011-03-20', retrieved: '2026-10-09', changes: 'Resized 5184x3456 to 1400x933, WebP; no crop.', cropped: false,
-  },
-  '/images/net-hoteldeals.webp': {
-    kind: 'pexels', author: 'ROMAN ODINTSOV', license: 'Pexels', licenseUrl: 'https://www.pexels.com/license/',
-    sourceUrl: 'https://www.pexels.com/photo/binoculars-in-home-interior-in-mountains-landscape-7539833/', sourceId: 'pexels:7539833',
-    taken: '2021-04-17', retrieved: '2026-10-09', changes: 'Resized 5472x3648 to 1400x933, WebP; no crop.', cropped: false,
   },
   '/images/net-kids.webp': {
     kind: 'pexels', author: 'Pavel Danilyuk', license: 'Pexels', licenseUrl: 'https://www.pexels.com/license/',
@@ -548,26 +518,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     changes: 'Gondola pylon, fireweed and the Levi road from the fell, 18:37. Cropped (4000x3000, box 0,0 to 4000,3000), resized to 1200x900, WebP.',
     cropped: true,
   },
-  '/images/midnight-sun/forest.webp': {
-    kind: 'own',
-    author: 'LaplandVibes',
-    sourceUrl: '',
-    sourceId: '20260717_221203.jpg',
-    taken: '2026-07-17',
-    retrieved: RETRIEVED,
-    changes: 'Dark timber cabin under pines at Ruka, 22:12. Cropped (4000x3000, box 800,450 to 4000,2850), resized to 1200x900, WebP.',
-    cropped: true,
-  },
-  '/images/hero-villas-ruka.webp': {
-    kind: 'own',
-    author: 'LaplandVibes',
-    sourceUrl: '',
-    sourceId: '20260717_221203.jpg',
-    taken: '2026-07-17',
-    retrieved: RETRIEVED,
-    changes: 'Dark timber cabin under pines at Ruka, 22:12; different crop from midnight-sun/forest, parked cars cropped out. Cropped (4000x3000, box 100,191 to 3900,2328), resized to 2000x1125, WebP.',
-    cropped: true,
-  },
   // 1.10.2026: was own 20260718_221602 (Kemijärvi 22:16), a sister frame of laplandweddings' 221606 (approved 20.9.).
   // The page has a share card (routes.json) => CC BY, not BY-SA (lv_permanent_rules 34.2). GPS 70.0028 N 26.5909 E:
   // Tana, Finnmark (Norway), about 20 km from Utsjoki across the Teno valley — the alt says so.
@@ -584,13 +534,9 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     cropped: false,
   },
 
-  // ── Pexels aurora clips on /experiences (hero + two cards) and their poster frames ──
-  '/videos/aurora-forest-honkamies.mp4': PHOTO_CREDIT_OF['/videos/aurora-forest-honkamies.mp4'],
-  '/videos/aurora-cabins-malviya.mp4': PHOTO_CREDIT_OF['/videos/aurora-cabins-malviya.mp4'],
-  '/videos/aurora-arc-distill.mp4': PHOTO_CREDIT_OF['/videos/aurora-arc-distill.mp4'],
-  '/images/hero-experiences-poster.webp': PHOTO_CREDIT_OF['/videos/aurora-forest-honkamies.mp4'],
-  '/images/experiences/private-aurora-photography-night.webp': PHOTO_CREDIT_OF['/videos/aurora-cabins-malviya.mp4'],
-  '/images/experiences/helicopter-aurora-flight.webp': PHOTO_CREDIT_OF['/videos/aurora-arc-distill.mp4'],
+  // ── Retkisivun yläosan video ja sen kuva ──
+  '/videos/aurora-forest-honkamies.mp4': REVONTULIVIDEO,
+  '/images/hero-experiences-poster.webp': REVONTULIVIDEO,
 }
 
 /**
