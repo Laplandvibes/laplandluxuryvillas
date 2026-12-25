@@ -7,6 +7,7 @@ import InquiryBand from '../components/InquiryBand'
 import PartnerStayAd from '../components/PartnerStayAd'
 import ArcticHouseAd, { MAINOKSEN_KUVA } from '../components/ArcticHouseAd'
 import RelatedSites, { VERKOSTON_KUVAT } from '../components/RelatedSites'
+import DestinationFaq, { destinationFaqItems } from '../components/DestinationFaq'
 import Retket, { retketKohteesta } from '../components/Retket'
 import KuvienTekijat from '../components/KuvienTekijat'
 import Newsletter from '../components/Newsletter'
@@ -36,20 +37,28 @@ export default function DestinationPage() {
   const huvilat = villasByDestination(kohde.name, lang)
   const retket = retketKohteesta(kohde.slug, lang)
   const haku = GYG_LINKS(lang).laplandPremium
+  const faq = destinationFaqItems(kohde.slug, lang)
 
   return (
     <Page>
       <SEO
         canonicalPath={`/destinations/${kohde.slug}`}
         keywords={[kohde.name, `${kohde.name} luxury villa`, `${kohde.name} aurora`, 'lapland luxury accommodation']}
-        jsonLd={{
-          '@context': 'https://schema.org',
-          '@type': 'TouristDestination',
-          name: `${kohde.name}, Finnish Lapland`,
-          description: kohde.position,
-          url: `https://laplandluxuryvillas.com/destinations/${kohde.slug}`,
-          includesAttraction: kohde.highlights.map((h) => ({ '@type': 'TouristAttraction', name: h })),
-        }}
+        jsonLd={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'TouristDestination',
+            name: `${kohde.name}, Finnish Lapland`,
+            description: kohde.position,
+            url: `https://laplandluxuryvillas.com/destinations/${kohde.slug}`,
+            includesAttraction: kohde.highlights.map((h) => ({ '@type': 'TouristAttraction', name: h })),
+          },
+          ...(faq.length ? [{
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+          }] : []),
+        ]}
       />
 
       <PageHero
@@ -57,7 +66,7 @@ export default function DestinationPage() {
         kuvaAlt={kohde.name}
         kohta={imagePosition(kohde.image)}
         murut={[{ nimi: c.cta.home, to: to('/') }, { nimi: c.nav.destinations, to: to('/destinations') }, { nimi: kohde.name }]}
-        title={kohde.name}
+        title={seo?.h1 ?? kohde.name}
         lead={kohde.position}
       >
         <div className="lx-teko">
@@ -119,7 +128,8 @@ export default function DestinationPage() {
       </Osio>
 
       <InquiryBand yla="yo" ala="ilta" otsikko={h2.kysy} teksti={c.destinationPage.inquiryBody} />
-      <RelatedSites yla="ilta" ala="yo" />
+      <DestinationFaq slug={kohde.slug} yla="ilta" ala="yo" />
+      <RelatedSites yla="yo" ala="ilta" />
 
       <KuvienTekijat
         kumppanit

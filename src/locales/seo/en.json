@@ -5,13 +5,13 @@
     "h1": "Lapland luxury villas"
   },
   "/about": {
-    "title": "About Us. LaPeso Oy, Finland",
-    "description": "A short list of villas and suites in Lapland, run by the Finnish company LaPeso Oy as part of the LaplandVibes network.",
+    "title": "About Us. LaPeso Oy, Finnish Lapland",
+    "description": "A small, hand-picked collection of villas and suites in Lapland, run from Finnish Lapland by LaPeso Oy as part of the LaplandVibes network.",
     "h1": "Who is behind this, and what we do not do"
   },
   "/contact": {
     "title": "Contact",
-    "description": "Write to private@laplandvibes.com. The site is run by the Finnish company LaPeso Oy. Press and partnership contacts are below.",
+    "description": "Write to private@laplandvibes.com. The site is run by LaPeso Oy from Finnish Lapland. Press and partnership contacts are below.",
     "h1": "Contact"
   },
   "/cookie-policy": {
@@ -136,7 +136,7 @@
   },
   "/villas": {
     "title": "Luxury Villas in Finland. Lapland Glass Cabins and Suites",
-    "description": "Private stays in Finnish Lapland, from glass-roof aurora cabins to designer suites and an apartment at the foot of the Ylläs slopes.",
+    "description": "Hand-picked private stays in Finnish Lapland, from glass-roof aurora cabins to designer suites and an apartment at the foot of the Ylläs slopes.",
     "h1": "Luxury Villas in Finland"
   },
   "/villas/apukka-resort-aurora-cabin": {
@@ -144,7 +144,7 @@
     "description": "Apukka Resort, Rovaniemi. A glass igloo with a private bathroom and a heated glass roof. The huskies and reindeer are on the same site.",
     "h1": "Apukka Aurora Cabin",
     "h2": {
-      "tiedot": "Key facts",
+      "tiedot": "Six things you can verify on arrival",
       "kysy": "Ask about villas in Rovaniemi",
       "muut": "Other villas and suites in Lapland"
     }
@@ -154,7 +154,7 @@
     "description": "Arctic TreeHouse Hotel, Rovaniemi. A spacious suite in the forest with its own sauna and a glazed terrace with a fireplace. You can walk to Santa Claus Village.",
     "h1": "ArcticScene Executive Suite",
     "h2": {
-      "tiedot": "Key facts",
+      "tiedot": "Six things you can verify on arrival",
       "kysy": "Ask about villas in Rovaniemi",
       "muut": "Other villas and suites in Lapland"
     }
@@ -164,7 +164,7 @@
     "description": "Aurora Village Ivalo, Inari. A glass-roof cabin in Ivalo, about 15 minutes by car from the airport. Breakfast is included.",
     "h1": "Aurora Village Glass Cabin",
     "h2": {
-      "tiedot": "Key facts",
+      "tiedot": "Six things you can verify on arrival",
       "kysy": "Ask about villas in Inari",
       "muut": "Other villas and suites in Lapland"
     }
@@ -174,9 +174,9 @@
     "description": "Kakslauttanen Arctic Resort, Saariselkä. A cabin built of kelo pine logs with a glass roof over the bedroom, a private sauna and a fireplace.",
     "h1": "Kakslauttanen Kelo-Glass Igloo",
     "h2": {
-      "tiedot": "Key facts",
-      "kysy": "Ask about villas in Saariselkä",
-      "muut": "Other villas and suites in Lapland"
+      "tiedot": "Six things you can verify on arrival",
+      "kysy": "Other villas and suites in Lapland",
+      "muut": "Open villa dates and the quiet weeks"
     }
   },
   "/villas/lapland-hotels-saaga-apartment": {
@@ -184,9 +184,9 @@
     "description": "Lapland Hotels Saaga, Ylläs. Your own apartment in Ylläsjärvi, 300 metres from the gondola lift. It has a sauna, and breakfast is included.",
     "h1": "Saaga Holiday Apartment",
     "h2": {
-      "tiedot": "Key facts",
-      "kysy": "Ask about villas in Ylläs",
-      "muut": "Other villas and suites in Lapland"
+      "tiedot": "Six things you can verify on arrival",
+      "kysy": "Other villas and suites in Lapland",
+      "muut": "Open villa dates and the quiet weeks"
     }
   },
   "/villas/levin-iglut-golden-crown": {
@@ -194,7 +194,7 @@
     "description": "Levin Iglut, Levi. Glass igloos on the slope of Utsuvaara, ten kilometres from Levi village. Open from late August to early April.",
     "h1": "Levin Iglut Golden Crown",
     "h2": {
-      "tiedot": "Key facts",
+      "tiedot": "Six things you can verify on arrival",
       "kysy": "Ask about villas in Levi",
       "muut": "Other villas and suites in Lapland"
     }
@@ -204,9 +204,9 @@
     "description": "Star Arctic Hotel, Saariselkä. A two-floor suite on Kaunispää fell for two adults and two children. The bed is in the loft, next to a large window.",
     "h1": "Star Arctic Scenic View Suite",
     "h2": {
-      "tiedot": "Key facts",
-      "kysy": "Ask about villas in Saariselkä",
-      "muut": "Other villas and suites in Lapland"
+      "tiedot": "Six things you can verify on arrival",
+      "kysy": "Other villas and suites in Lapland",
+      "muut": "Open villa dates and the quiet weeks"
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
@@ -214,7 +214,7 @@
     "description": "Wilderness Hotel Nellim, Inari. A glass-roof cabin in Nellim village, near Lake Inari. The winter season runs from late November to early April.",
     "h1": "Nellim Aurora Cabin",
     "h2": {
-      "tiedot": "Key facts",
+      "tiedot": "Six things you can verify on arrival",
       "kysy": "Ask about villas in Inari",
       "muut": "Other villas and suites in Lapland"
     }

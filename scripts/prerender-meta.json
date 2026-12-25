@@ -52,19 +52,19 @@
   "/about": {
     "en": {
       "title": "About Us. LaPeso Oy, Finnish Lapland",
-      "description": "A short list of villas and suites in Lapland, run from Finnish Lapland by LaPeso Oy as part of the LaplandVibes network."
+      "description": "A small, hand-picked collection of villas and suites in Lapland, run from Finnish Lapland by LaPeso Oy as part of the LaplandVibes network."
     },
     "fi": {
       "title": "Tietoa meistä. LaPeso Oy, Suomen Lappi",
-      "description": "Lyhyt lista Lapin huviloita ja sviittejä. Sivustoa pitää LaPeso Oy Suomen Lapista osana LaplandVibes-verkostoa."
+      "description": "Pieni, käsin valittu kokoelma Lapin huviloita ja sviittejä. Sivustoa pitää LaPeso Oy Suomen Lapista osana LaplandVibes-verkostoa."
     },
     "de": {
       "title": "Über uns. LaPeso Oy aus Finnisch-Lappland",
-      "description": "Eine kurze Liste von Villen und Suiten in Lappland, betrieben von LaPeso Oy aus Finnisch-Lappland, Teil des LaplandVibes-Netzwerks."
+      "description": "Eine kleine, handverlesene Auswahl von Villen und Suiten in Lappland, betrieben von LaPeso Oy aus Finnisch-Lappland, Teil des LaplandVibes-Netzwerks."
     },
     "ja": {
       "title": "私たちについて｜LaPeso Oy、フィンランド・ラップランド",
-      "description": "ラップランドのヴィラとスイートを集めた小さなコレクション。フィンランド・ラップランドのLaPeso Oyが、LaplandVibesネットワークの一員として運営しています。"
+      "description": "ラップランドのヴィラとスイートを厳選した小さなコレクション。フィンランド・ラップランドのLaPeso Oyが、LaplandVibesネットワークの一員として運営しています。"
     },
     "es": {
       "title": "Quiénes somos. LaPeso Oy, Laponia finlandesa",
@@ -76,11 +76,11 @@
     },
     "zh-CN": {
       "title": "关于我们，芬兰拉普兰的LaPeso Oy",
-      "description": "一份拉普兰别墅与套房的小合集，由芬兰拉普兰的LaPeso Oy运营，隶属LaplandVibes网络。本站不收取付款，您直接向住宿方预订。"
+      "description": "一份精选的拉普兰别墅与套房小合集，由芬兰拉普兰的LaPeso Oy运营，隶属LaplandVibes网络。本站不收取付款，您直接向住宿方预订。"
     },
     "ko": {
       "title": "소개, 핀란드 라플란드의 LaPeso Oy",
-      "description": "라플란드의 빌라와 스위트를 모은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 LaPeso Oy가 핀란드 라플란드에서 운영합니다."
+      "description": "라플란드의 빌라와 스위트를 골라 담은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 LaPeso Oy가 핀란드 라플란드에서 운영합니다."
     },
     "fr": {
       "title": "À propos. LaPeso Oy, Laponie finlandaise",
@@ -88,15 +88,15 @@
     },
     "it": {
       "title": "Chi siamo. LaPeso Oy, Lapponia finlandese",
-      "description": "Una piccola selezione di ville e suite in Lapponia. Il sito è gestito da LaPeso Oy nella Lapponia finlandese, parte della rete LaplandVibes."
+      "description": "Una piccola selezione di ville e suite in Lapponia, curata da LaPeso Oy nella Lapponia finlandese, parte della rete LaplandVibes."
     },
     "nl": {
       "title": "Over ons. LaPeso Oy, Fins Lapland",
-      "description": "Een kleine collectie villa’s en suites in Lapland, beheerd vanuit Fins Lapland door LaPeso Oy, onderdeel van het LaplandVibes-netwerk."
+      "description": "Een kleine, zorgvuldig gekozen collectie villa’s en suites in Lapland, beheerd vanuit Fins Lapland door LaPeso Oy, onderdeel van het LaplandVibes-netwerk."
     },
     "sv": {
       "title": "Om oss. LaPeso Oy i finska Lappland",
-      "description": "En kort lista med villor och sviter i Lappland. Den drivs från finska Lappland av LaPeso Oy, en del av LaplandVibes-nätverket."
+      "description": "En liten, handplockad samling villor och sviter i Lappland. Den drivs från finska Lappland av LaPeso Oy, en del av LaplandVibes-nätverket."
     }
   },
   "/contact": {
@@ -1002,51 +1002,51 @@
   "/villas": {
     "en": {
       "title": "Luxury Villas in Finland. Lapland Glass Cabins and Suites",
-      "description": "Private stays in Finnish Lapland, from glass-roof aurora cabins to designer suites and an apartment at the foot of the Ylläs slopes."
+      "description": "Hand-picked private stays in Finnish Lapland, from glass-roof aurora cabins to designer suites and an apartment at the foot of the Ylläs slopes."
     },
     "fi": {
       "title": "Luksushuvilat ja lasimökit Suomessa. Kohteet Lapissa",
-      "description": "Yksityishuviloita Suomen Lapissa. Mukana on lasikattoisia revontulimökkejä, design-sviittejä ja huoneisto Ylläksen rinteiden juurella."
+      "description": "Käsin valittuja yksityishuviloita Suomen Lapissa. Mukana on lasikattoisia revontulimökkejä, design-sviittejä ja huoneisto Ylläksen rinteiden juurella."
     },
     "de": {
       "title": "Luxusvillen in Finnland. Suiten und Hütten mit Glasdach",
-      "description": "Private Unterkünfte in Finnisch-Lappland, von Hütten mit Glasdach über Designer-Suiten bis zum Apartment am Fuß der Ylläs-Pisten."
+      "description": "Ausgewählte private Unterkünfte in Finnisch-Lappland, von Hütten mit Glasdach über Designer-Suiten bis zum Apartment am Fuß der Ylläs-Pisten."
     },
     "ja": {
       "title": "フィンランドの高級ヴィラ｜ガラス天井のキャビンとスイート",
-      "description": "フィンランド・ラップランドの宿を紹介します。ガラス天井のオーロラキャビン、デザイナーズスイート、ユッラスのゲレンデ下のアパートメントがあります。"
+      "description": "フィンランド・ラップランドの宿を一軒ずつ厳選。ガラス天井のオーロラキャビン、デザイナーズスイート、ユッラスのゲレンデ下のアパートメントを紹介します。"
     },
     "es": {
       "title": "Villas de lujo en Finlandia. Cabañas de cristal y suites",
-      "description": "Alojamientos privados en la Laponia finlandesa, de cabañas de cristal a suites de diseño y un apartamento al pie de las pistas de Ylläs."
+      "description": "Alojamientos privados elegidos uno a uno en la Laponia finlandesa, de cabañas de cristal a suites de diseño y un apartamento al pie de las pistas de Ylläs."
     },
     "pt-BR": {
       "title": "Villas de luxo na Finlândia. Cabanas de vidro e suítes",
-      "description": "Hospedagens privadas na Lapônia finlandesa, de cabanas de vidro a suítes de design e um apartamento ao pé das pistas de Ylläs."
+      "description": "Hospedagens privadas escolhidas uma a uma na Lapônia finlandesa, de cabanas de vidro a suítes de design e um apartamento ao pé das pistas de Ylläs."
     },
     "zh-CN": {
       "title": "芬兰奢华别墅，玻璃屋顶木屋与套房",
-      "description": "芬兰拉普兰的私人住宿，包括玻璃屋顶极光木屋、设计师套房，以及于拉斯雪道脚下的公寓。您直接向住宿方预订。"
+      "description": "逐一挑选的芬兰拉普兰私人住宿，包括玻璃屋顶极光木屋、设计师套房，以及于拉斯雪道脚下的公寓。您直接向住宿方预订。"
     },
     "ko": {
       "title": "핀란드 럭셔리 빌라, 유리 지붕 캐빈과 스위트",
-      "description": "핀란드 라플란드의 프라이빗 숙소입니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다."
+      "description": "핀란드 라플란드의 프라이빗 숙소를 하나씩 골랐습니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다."
     },
     "fr": {
       "title": "Villas de luxe en Finlande. Suites et cabanes à toit de verre",
-      "description": "Des adresses privées en Laponie finlandaise, des cabanes à toit de verre aux suites design, avec un appartement au pied des pistes d’Ylläs."
+      "description": "Des adresses privées choisies une à une en Laponie finlandaise, des cabanes à toit de verre aux suites design, avec un appartement au pied des pistes d’Ylläs."
     },
     "it": {
       "title": "Ville di lusso in Finlandia. Suite e chalet con tetto di vetro",
-      "description": "Alloggi privati nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste."
+      "description": "Alloggi privati scelti uno a uno nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste."
     },
     "nl": {
       "title": "Luxe villa’s in Finland. Suites en cabins met glazen dak",
-      "description": "Privéverblijven in Fins Lapland, van cabins met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs."
+      "description": "Met zorg gekozen privéverblijven in Fins Lapland, van cabins met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs."
     },
     "sv": {
       "title": "Lyxvillor i Finland. Sviter och stugor med glastak",
-      "description": "Privata boenden i finska Lappland, från stugor med glastak till designsviter och en lägenhet vid foten av Ylläs backar."
+      "description": "Handplockade privata boenden i finska Lappland, från stugor med glastak till designsviter och en lägenhet vid foten av Ylläs backar."
     }
   },
   "/villas/apukka-resort-aurora-cabin": {

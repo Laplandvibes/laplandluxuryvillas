@@ -34,7 +34,7 @@ const VIIKOT: readonly { avain: string; huvila: string; iata: string; ilta: Ilta
   { avain: 'christmas', huvila: 'arctic-treehouse-suite', iata: 'RVN', ilta: { laji: 'kysely' }, kuva: '/images/villas/arcticTreeHouse-sembo-3.webp' },
   {
     avain: 'summer',
-    huvila: 'kakslauttanen-glass-igloo-suite',
+    huvila: 'aurora-village-glass-cabin',
     iata: 'IVL',
     ilta: { laji: 'kumppani', fi: 'https://visitinari.fi/fi/inarijarven-risteily/', muut: 'https://visitinari.fi/lake-inari-cruise/', kampanja: 'visit-inari-2026' },
     // Keskiyön aurinko Inarissa. Kesällä sama kuva on etusivun yläosassa, joten silloin tässä on oma kuva Kemijärveltä.

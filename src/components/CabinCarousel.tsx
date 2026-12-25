@@ -41,8 +41,8 @@ interface CabinsPayload {
 }
 
 const TEKSTIT: Record<Lang, { h3: string; cta: string; from: string; perWeek: string; sourceNote: (d: string) => string }> = {
-  fi: { h3: 'Kolme tilavaa mökkiä Lapista', cta: 'Katso mökki', from: 'alkaen', perWeek: '/ viikko', sourceNote: (d) => `Tiedot on haettu Lomarenkaalta ${d}. Katso omien päiviesi hinta Lomarenkaan sivulta.` },
-  en: { h3: 'Three large cabins in Lapland', cta: 'See the cabin', from: 'from', perWeek: '/ week', sourceNote: (d) => `Details from Lomarengas, updated ${d}. See the price for your dates on the Lomarengas site.` },
+  fi: { h3: "Kolme tilavaa mökkiä Lapista", cta: "Katso mökki", from: 'alkaen', perWeek: '/ viikko', sourceNote: (d) => `Tiedot on haettu Lomarenkaalta ${d}. Katso omien päiviesi hinta Lomarenkaan sivulta.` },
+  en: { h3: "Three large cabins in Lapland", cta: "See the cabin", from: 'from', perWeek: '/ week', sourceNote: (d) => `Details from Lomarengas, updated ${d}. See the price for your dates on the Lomarengas site.` },
   de: { h3: 'Drei große Hütten in Lappland', cta: 'Hütte ansehen', from: 'ab', perWeek: '/ Woche', sourceNote: (d) => `Angaben von Lomarengas, aktualisiert am ${d}. Den Preis für Ihre Reisedaten sehen Sie auf der Seite von Lomarengas.` },
   ja: { h3: 'ラップランドの広いコテージ3棟', cta: 'コテージを見る', from: '', perWeek: '／週', sourceNote: (d) => `Lomarengasの情報、${d}更新。ご希望の日程の料金はLomarengasのサイトでご確認ください。` },
   es: { h3: 'Tres cabañas amplias en Laponia', cta: 'Ver la cabaña', from: 'desde', perWeek: '/ semana', sourceNote: (d) => `Datos de Lomarengas, actualizados el ${d}. Vea el precio para sus fechas en la página de Lomarengas.` },
