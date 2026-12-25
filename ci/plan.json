@@ -1,0 +1,148 @@
+[
+ {
+  "before": "https://laplandluxuryvillas.com/fi/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI",
+  "name": "etusivu"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/villas/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/",
+  "locale": "fi-FI",
+  "name": "huvilat"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/villas/star-arctic-suite/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/star-arctic-suite/",
+  "locale": "fi-FI",
+  "name": "huvila-star"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/villas/wilderness-hotel-nellim-aurora-bubble/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/wilderness-hotel-nellim-aurora-bubble/",
+  "locale": "fi-FI",
+  "name": "huvila-nellim"
+ },
+ {
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/villas/levin-iglut-golden-crown/",
+  "locale": "fi-FI",
+  "name": "huvila-levi"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/suites/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/suites/",
+  "locale": "fi-FI",
+  "name": "sviitit"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/destinations/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/destinations/",
+  "locale": "fi-FI",
+  "name": "kohteet"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/destinations/levi/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/destinations/levi/",
+  "locale": "fi-FI",
+  "name": "kohde-levi"
+ },
+ {
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/destinations/yllas/",
+  "locale": "fi-FI",
+  "name": "kohde-yllas"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/experiences/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/experiences/",
+  "locale": "fi-FI",
+  "name": "retket"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/midnight-sun/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/midnight-sun/",
+  "locale": "fi-FI",
+  "name": "yoton-yo"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/private-inquiry/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/private-inquiry/",
+  "locale": "fi-FI",
+  "name": "lomake"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/about/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/about/",
+  "locale": "fi-FI",
+  "name": "tietoa"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/contact/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/contact/",
+  "locale": "fi-FI",
+  "name": "yhteys"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/news/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/news/",
+  "locale": "fi-FI",
+  "name": "uutiset"
+ },
+ {
+  "name": "uutinen",
+  "before": "https://laplandluxuryvillas.com/fi/news/arcora-torassieppi-muonio-opening/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/news/arcora-torassieppi-muonio-opening/",
+  "locale": "fi-FI"
+ },
+ {
+  "name": "juttu",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/news/olleronvaara-rovaniemi-glass-igloos/",
+  "locale": "fi-FI"
+ },
+ {
+  "before": "https://laplandluxuryvillas.com/fi/privacy/",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/privacy/",
+  "locale": "fi-FI",
+  "name": "tietosuoja"
+ },
+ {
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/ei-ole/",
+  "locale": "fi-FI",
+  "name": "404"
+ },
+ {
+  "name": "etusivu-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "etusivu-ja",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/ja/",
+  "locale": "ja-JP"
+ },
+ {
+  "name": "etusivu-cn",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/cn/",
+  "locale": "zh-CN"
+ },
+ {
+  "name": "etusivu-kesa",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fi/",
+  "locale": "fi-FI",
+  "nowClock": "2027-06-20T10:00:00Z"
+ },
+ {
+  "name": "huvilat-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/villas/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "lomake-de",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/de/private-inquiry/",
+  "locale": "de-DE"
+ },
+ {
+  "name": "kohde-levi-fr",
+  "now": "https://uusi-ilme.laplandluxuryvillas-com.pages.dev/fr/destinations/levi/",
+  "locale": "fr-FR"
+ }
+]
