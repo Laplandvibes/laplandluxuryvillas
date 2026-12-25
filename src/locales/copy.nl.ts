@@ -29,7 +29,7 @@ const nl: SiteCopy = {
     "cropped": "bijgesneden",
     "nellimLake": "Het noorderlicht boven het Inarimeer, niet het hotel zelf",
     "heroSummer": 'De middernachtzon boven een meer in Inari, met een beboste heuvel aan de overkant',
-    "heroWinter": "Suites met glazen gevel van het Arctic TreeHouse Hotel op palen tussen besneeuwde dennen in Rovaniemi",
+    "heroWinter": 'Noorderlicht boven de huisjes met glazen dak van Aurora Village in Ivalo, warm licht schijnt door de daken',
     "heroAlt": {
       "aboutWinter": "Een verlicht houten chalet in Levi in de schemering, na de eerste sneeuw",
       "aboutSummer": "Berken in blad boven het meer Kilpisjärvi, met nog sneeuwplekken op de fjälls aan de overkant",
@@ -46,7 +46,7 @@ const nl: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Een rustigere manier om een reis naar Lapland te plannen',
+    defaultTitle: 'Vertel ons wat u zoekt, wij stellen verblijven voor',
     defaultBody: 'Vertel ons uw data, met hoeveel personen u bent en wat u van de reis verwacht. Een mens leest uw bericht en stelt binnen één werkdag passende verblijven voor. U hebt geen account nodig.',
     inquireBtn: 'Vraag suggesties',
     emailLabel: 'private@laplandvibes.com',
@@ -105,7 +105,7 @@ const nl: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Drie weken Lapland, tot de laatste avond uitgewerkt',
+      "h2": 'Drie voorbeeldweken in Lapland',
       "lede": "Elke week heeft een verblijf, een huurauto en één excursie die u het best voor de reis boekt. U boekt ze apart op de eigen pagina van elk bedrijf. De autoprijzen ziet u als u uw data invult.",
       "stay": "Waar u slaapt",
       "car": "Hoe u zich verplaatst",
@@ -148,7 +148,7 @@ const nl: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: 'Wij controleren en stellen voor. U boekt rechtstreeks bij het huis.',
+      h2: 'Wij doen voorstellen, u boekt bij de accommodatie',
       items: [
         { title: 'Informatie van de eigen site van het verblijf', body: 'Op de lijst staan {n} verblijven. We hebben de gegevens op hun eigen websites gelezen. Als er iets verandert, passen we het aan.' },
         { title: 'Suggesties binnen één werkdag', body: 'Vertel ons uw data, het aantal personen en uw wensen. We stellen verblijven voor die bij u passen. Het kost niets en u hoeft niet te boeken.' },
@@ -156,8 +156,8 @@ const nl: SiteCopy = {
       ],
     },
     signature: {
-      h2: 'De villa’s in Lapland die wij het vaakst aanbevelen',
-      lede: 'Begin hier als u nog niet weet naar welk deel van Lapland u wilt. Op elke pagina staat voor hoeveel personen het verblijf geschikt is en wat er is.',
+      h2: 'Villa’s en suites in Lapland, begin hier',
+      lede: 'Op elke pagina staat voor hoeveel personen het verblijf geschikt is en wat er is.',
     },
     destinations: {
       h2: 'Waar in Lapland u het best verblijft',

@@ -29,7 +29,7 @@ const sv: SiteCopy = {
     "cropped": "beskuren",
     "nellimLake": "Norrskenet över Enare träsk, inte hotellet självt",
     "heroSummer": 'Midnattssolen över en sjö i Enare, med en skogklädd kulle på andra stranden',
-    "heroWinter": "Arctic TreeHouse Hotels sviter med glasfasad på pålar bland snöiga tallar i Rovaniemi",
+    "heroWinter": 'Norrsken över stugorna med glastak på Aurora Village i Ivalo, varmt ljus lyser genom taken',
     "heroAlt": {
       "aboutWinter": "En upplyst trävilla i Levi i skymningen efter den första snön",
       "aboutSummer": "Lövade björkar ovanför Kilpisjärvi, med snöfläckar kvar på fjällen på andra sidan sjön",
@@ -46,7 +46,7 @@ const sv: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Ett lugnare sätt att planera en resa till Lappland',
+    defaultTitle: 'Berätta vad du önskar, vi föreslår boenden',
     defaultBody: 'Berätta om datum, antal personer och vad du hoppas på av resan. En människa läser ditt meddelande och föreslår boenden som passar inom en arbetsdag. Du behöver inget konto.',
     inquireBtn: 'Be om förslag',
     emailLabel: 'private@laplandvibes.com',
@@ -105,7 +105,7 @@ const sv: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Tre veckor i Lappland, planerade in i sista kvällen',
+      "h2": 'Tre exempelveckor i Lappland',
       "lede": "Varje vecka har ett boende, en hyrbil och en utflykt som är värd att boka före resan. Du bokar dem var för sig på varje företags egen sida. Bilpriserna ser du när du anger dina datum.",
       "stay": "Var du sover",
       "car": "Hur du tar dig fram",
@@ -148,7 +148,7 @@ const sv: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: 'Vi kontrollerar och föreslår. Du bokar direkt hos stället.',
+      h2: 'Vi föreslår, du bokar hos boendet',
       items: [
         { title: 'Uppgifter från boendets egen sida', body: 'På listan finns {n} boenden. Vi har läst uppgifterna på boendenas egna webbplatser. Om något ändras rättar vi det.' },
         { title: 'Förslag inom en arbetsdag', body: 'Berätta om datum, antal personer och önskemål. Vi föreslår boenden som passar er. Det kostar ingenting och du behöver inte boka.' },
@@ -156,8 +156,8 @@ const sv: SiteCopy = {
       ],
     },
     signature: {
-      h2: 'Villorna i Lappland som vi rekommenderar oftast',
-      lede: 'Börja här om du ännu inte vet vart i Lappland du vill resa. På varje sida berättar vi hur många som får plats och vad som finns där.',
+      h2: 'Villor och sviter i Lappland, börja här',
+      lede: 'På varje sida berättar vi hur många som får plats och vad som finns där.',
     },
     destinations: {
       h2: 'Var i Lappland du ska bo',

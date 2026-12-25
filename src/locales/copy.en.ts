@@ -35,7 +35,7 @@ const en: SiteCopy = {
     "cropped": "cropped",
     "nellimLake": "The aurora over Lake Inari, not the hotel itself",
     "heroSummer": 'The midnight sun over a lake in Inari, a forested hill on the far shore',
-    "heroWinter": "Glass-fronted suites of Arctic TreeHouse Hotel on stilts among snowy pines in Rovaniemi",
+    "heroWinter": 'Aurora over the glass-roof cabins of Aurora Village in Ivalo, warm light glowing through the roofs',
     "heroAlt": {
       "aboutWinter": "A timber chalet lit up at dusk in Levi after the first snowfall",
       "aboutSummer": "Birches in leaf above Lake Kilpisjärvi, snow patches still on the fells across the water",
@@ -52,7 +52,7 @@ const en: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'A quieter way to plan your Lapland trip',
+    defaultTitle: 'Tell us what you want, we suggest places to stay',
     defaultBody: 'Tell us your dates, how many of you there are and what you hope for. A person reads your message and suggests places that fit within one working day. You do not need an account.',
     inquireBtn: 'Ask for suggestions',
     emailLabel: 'private@laplandvibes.com',
@@ -111,7 +111,7 @@ const en: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Three Lapland weeks, planned down to the last evening',
+      "h2": 'Three example weeks in Lapland',
       "lede": "Each week has a place to stay, a rental car and one trip worth booking before you travel. You book them separately on each company's own page. Enter your dates to see car prices.",
       "stay": "Where you sleep",
       "car": "How you get around",
@@ -154,7 +154,7 @@ const en: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: 'We vet and suggest. You book directly with the property.',
+      h2: 'We suggest, you book with the property',
       items: [
         { title: 'Facts from the property itself', body: "There are {n} places to stay on the list. We read the details on each property's own website. If something changes, we correct it." },
         { title: 'Suggestions within one working day', body: 'Tell us your dates, group size and wishes. We suggest places that suit you. It costs nothing and you do not have to book.' },
@@ -162,8 +162,8 @@ const en: SiteCopy = {
       ],
     },
     signature: {
-      h2: 'The Lapland villas we recommend most often',
-      lede: 'Start here if you have not decided which part of Lapland to visit. Each page tells you how many people the place suits and what it has.',
+      h2: 'Villas and suites in Lapland, start with these',
+      lede: 'Each page tells you how many people the place suits and what it has.',
     },
     destinations: {
       h2: 'Where in Lapland to stay',

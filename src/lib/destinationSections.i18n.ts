@@ -6,7 +6,7 @@ type L = Record<Lang, string>
 export const SECTION_LABELS = {
   locLede: {
     en: 'The scale shows how far the place is from the Arctic Circle. Further north the polar night and the midnight sun last longer, and the aurora shows more often.',
-    fi: 'Kartan asteikko näyttää, kuinka kaukana napapiiristä paikka on. Pohjoisessa kaamos ja yötön yö kestävät pidempään, ja revontulia näkyy useammin.',
+    fi: 'Asteikko näyttää, kuinka kaukana napapiiristä paikka on. Pohjoisessa kaamos ja yötön yö kestävät pidempään, ja revontulia näkyy useammin.',
     de: 'Die Skala zeigt, wie weit der Ort vom Polarkreis entfernt ist. Weiter nördlich dauern Polarnacht und Mitternachtssonne länger, und Polarlichter sind häufiger zu sehen.',
     ja: '目盛りは、その場所が北極圏の線からどのくらい離れているかを示します。北へ行くほど極夜と白夜は長く続き、オーロラもよく見えます。',
     es: 'La escala muestra a qué distancia del Círculo Polar Ártico está el lugar. Más al norte, la noche polar y el sol de medianoche duran más, y la aurora se ve más a menudo.',

@@ -33,7 +33,7 @@ export default function KohdeKortit() {
                     { nimi: c.nav.villas, arvo: huvilat.filter((v) => v.destination === d.name).length },
                   ]}
                 />
-                <span className="ev-linkki max-sm:hidden">{c.cta.readProfile}<Nuoli /></span>
+                <span className="ev-linkki">{c.cta.readProfile}<Nuoli /></span>
               </div>
             </Link>
           </li>

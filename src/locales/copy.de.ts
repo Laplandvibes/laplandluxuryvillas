@@ -35,7 +35,7 @@ const de: SiteCopy = {
     "cropped": "beschnitten",
     "nellimLake": "Das Nordlicht über dem Inarisee, nicht das Hotel selbst",
     "heroSummer": 'Mitternachtssonne über einem See in Inari, am anderen Ufer ein bewaldeter Hügel',
-    "heroWinter": "Verglaste Suiten des Arctic TreeHouse Hotel auf Stelzen zwischen verschneiten Kiefern in Rovaniemi",
+    "heroWinter": 'Polarlichter über den Glasdach-Hütten von Aurora Village in Ivalo, durch die Dächer scheint warmes Licht',
     "heroAlt": {
       "aboutWinter": "Ein beleuchtetes Holzchalet in Levi in der Dämmerung nach dem ersten Schnee",
       "aboutSummer": "Belaubte Birken über dem Kilpisjärvi, auf den Fjälls am anderen Ufer noch Schneeflecken",
@@ -52,7 +52,7 @@ const de: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Eine ruhigere Art, eine Lappland-Reise zu planen',
+    defaultTitle: 'Sagen Sie uns, was Sie suchen. Wir schlagen Unterkünfte vor',
     defaultBody: 'Nennen Sie uns Reisedaten, Personenzahl und Ihre Wünsche für die Reise. Ein Mensch liest Ihre Nachricht und schlägt innerhalb eines Werktags passende Unterkünfte vor. Sie brauchen kein Konto.',
     inquireBtn: 'Vorschläge anfordern',
     emailLabel: 'private@laplandvibes.com',
@@ -111,7 +111,7 @@ const de: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Drei Wochen in Lappland, geplant bis zum letzten Abend',
+      "h2": 'Drei Beispielwochen in Lappland',
       "lede": "Zu jeder Woche gehören eine Unterkunft, ein Mietwagen und ein Ausflug, den Sie besser schon vor der Reise buchen. Sie buchen alles einzeln auf der Seite des jeweiligen Anbieters. Die Mietwagenpreise sehen Sie, sobald Sie Ihre Reisedaten eingeben.",
       "stay": "Wo Sie schlafen",
       "car": "Wie Sie unterwegs sind",
@@ -154,7 +154,7 @@ const de: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: 'Wir prüfen und schlagen vor. Sie buchen direkt beim Haus.',
+      h2: 'Wir machen Vorschläge, Sie buchen bei der Unterkunft',
       items: [
         { title: 'Angaben von der Seite der Unterkunft', body: 'Auf der Liste stehen {n} Unterkünfte. Wir haben die Angaben auf deren eigenen Websites gelesen. Wenn sich etwas ändert, korrigieren wir es.' },
         { title: 'Vorschläge innerhalb eines Werktags', body: 'Nennen Sie uns Reisedaten, Personenzahl und Wünsche. Wir schlagen Unterkünfte vor, die zu Ihnen passen. Das kostet nichts, und Sie müssen nicht buchen.' },
@@ -162,8 +162,8 @@ const de: SiteCopy = {
       ],
     },
     signature: {
-      h2: 'Die Villen in Lappland, die wir am häufigsten empfehlen',
-      lede: 'Beginnen Sie hier, wenn Sie noch nicht wissen, wohin in Lappland Sie reisen möchten. Auf jeder Seite steht, für wie viele Personen die Unterkunft passt und was es dort gibt.',
+      h2: 'Villen und Suiten in Lappland, beginnen Sie hier',
+      lede: 'Auf jeder Seite steht, für wie viele Personen die Unterkunft passt und was es dort gibt.',
     },
     destinations: {
       h2: 'Wo in Lappland Sie übernachten sollten',

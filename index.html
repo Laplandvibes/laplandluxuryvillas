@@ -105,23 +105,17 @@
     <meta name="twitter:description" content="Private villas and suites in Finnish Lapland. Glass-roof cabins, designer suites under the aurora and an apartment at Ylläs. Book direct with the property." />
 
     <!-- LV-ETUSIVUN-KUVA -->
-    <!-- Etusivun yläkuvan ennakkolataus. Kuva vaihtuu kauden mukaan (src/lib/season.ts), joten lataus noudattaa samaa sääntöä. Samat
-         tiedostot ja sama raja 640 px kuin src/components/Hero.tsx. scripts/viimeistely.mjs poistaa tämän muilta sivuilta. -->
+    <!-- Etusivun yläkuvan ennakkolataus. Kuva vaihtuu kauden mukaan (src/lib/season.ts), ja koot ja leveydet ovat samat kuin
+         src/components/Kuva.tsx antaa kuvalle. scripts/viimeistely.mjs poistaa tämän muilta sivuilta. -->
     <script>
       (function () {
         var m = new Date().getMonth() + 1;
+        var kuva = m >= 5 && m <= 9 ? "/images/hero-summer-inari.webp" : "/images/hero-winter-aurora-village.webp";
+        var osat = kuva.split("?"), alku = osat[0].replace(".webp", ""), loppu = osat[1] ? "?" + osat[1] : "";
         var l = document.createElement("link");
         l.rel = "preload"; l.as = "image"; l.setAttribute("fetchpriority", "high");
-        if (m >= 5 && m <= 9) {
-          l.href = "/images/band-midnight-sun.webp";
-        } else {
-          var iso = window.matchMedia && window.matchMedia("(min-width: 640px)").matches;
-          l.type = "image/avif";
-          l.setAttribute("imagesrcset", iso
-            ? "/images/hero-winter-arctic-treehouse-1920.avif 1920w, /images/hero-winter-arctic-treehouse.avif 2560w"
-            : "/images/hero-winter-arctic-treehouse-mobile.avif 1600w");
-          l.setAttribute("imagesizes", "100vw");
-        }
+        l.setAttribute("imagesrcset", alku + "-480.webp" + loppu + " 480w, " + alku + "-960.webp" + loppu + " 960w, " + alku + "-1600.webp" + loppu + " 1600w, " + kuva + " 2560w");
+        l.setAttribute("imagesizes", "(min-width: 1680px) 84vw, (min-width: 1024px) 78vw, 100vw");
         document.head.appendChild(l);
       })();
     </script>
@@ -144,11 +138,11 @@
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Glass-fronted suites of Arctic TreeHouse Hotel on stilts among snowy pines in Rovaniemi. #LAPLANDLUXURYVILLAS" />
+    <meta property="og:image:alt" content="Aurora over the glass-roof cabins of Aurora Village in Ivalo, warm light glowing through the roofs. #LAPLANDLUXURYVILLAS" />
     <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://laplandluxuryvillas.com/og.jpg?v=6e71b9f3" />
-    <meta name="twitter:image:alt" content="Glass-fronted suites of Arctic TreeHouse Hotel on stilts among snowy pines in Rovaniemi. #LAPLANDLUXURYVILLAS" />
+    <meta name="twitter:image:alt" content="Aurora over the glass-roof cabins of Aurora Village in Ivalo, warm light glowing through the roofs. #LAPLANDLUXURYVILLAS" />
       <!-- Favicon stack (LV ecosystem unified design) -->
     <link rel="icon" href="/favicon.svg?v=20261114" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />

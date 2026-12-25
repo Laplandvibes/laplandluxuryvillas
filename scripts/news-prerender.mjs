@@ -391,15 +391,18 @@ const rel = (p) => p.replace(ROOT, '').replace(/\\/g, '/').replace(/^\//, '');
 
 // ── 2. routes.json ────────────────────────────────────────────────────────────
 const routesPath = resolve(ROOT, 'scripts/routes.json');
-const routes = readJson(routesPath).filter((r) => r.path !== SECTION && !r.path.startsWith(`${SECTION}/`));
+const kaikkiReitit = readJson(routesPath);
+// Jakokortin kuva ja rivit 12 kielellä ovat routes.jsonissa. Rakennus kirjoittaa uutisten reitit uudelleen, joten kortti kopioidaan vanhalta riviltä.
+const kortit = new Map(kaikkiReitit.filter((r) => r.ogCard).map((r) => [r.path, { ogImage: r.ogImage, ogCard: r.ogCard }]));
+const routes = kaikkiReitit.filter((r) => r.path !== SECTION && !r.path.startsWith(`${SECTION}/`));
 const newest = articles[0];
 routes.push({
   path: SECTION,
   fallbackTitle: ui.en.index.seoTitle,
   fallbackDescription: ui.en.index.description,
-  ...(newest ? (newest.meta.ogCard
+  ...(kortit.get(SECTION) ?? (newest ? (newest.meta.ogCard
     ? { ogImage: `/og/news.jpg`, ogCard: { hero: newest.meta.hero.src, line: newest.meta.ogCard.line } }
-    : { ogImage: newest.meta.hero.src }) : {}),
+    : { ogImage: newest.meta.hero.src }) : {})),
   harvestRecord: { file: `${rel(join(CACHE, '_index'))}/{lang}.json`, key: 'news', mode: 'jsonFile' },
 });
 for (const a of articles) {
@@ -407,9 +410,9 @@ for (const a of articles) {
     path: `${SECTION}/${a.slug}`,
     fallbackTitle: a.texts.en.seoTitle || a.texts.en.title,
     fallbackDescription: a.texts.en.description,
-    ...(a.meta.ogCard
+    ...(kortit.get(`${SECTION}/${a.slug}`) ?? (a.meta.ogCard
       ? { ogImage: `/og/news-${a.slug}.jpg`, ogCard: { hero: a.meta.hero.src, line: a.meta.ogCard.line } }
-      : { ogImage: a.meta.hero.src }),
+      : { ogImage: a.meta.hero.src })),
     harvestRecord: { file: `${rel(join(CACHE, a.slug))}/{lang}.json`, key: a.slug, mode: 'jsonFile' },
   });
 }

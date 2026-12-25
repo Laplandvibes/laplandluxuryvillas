@@ -35,7 +35,7 @@ const ptBR: SiteCopy = {
     "cropped": "recortada",
     "nellimLake": "A aurora sobre o lago Inari, não o hotel em si",
     "heroSummer": 'O sol da meia-noite sobre um lago em Inari, com uma colina coberta de floresta na outra margem',
-    "heroWinter": "Suítes envidraçadas do Arctic TreeHouse Hotel sobre pilares, entre pinheiros nevados em Rovaniemi",
+    "heroWinter": 'Aurora sobre as cabanas com teto de vidro da Aurora Village em Ivalo, com luz quente através dos tetos',
     "heroAlt": {
       "aboutWinter": "Um chalé de madeira iluminado ao anoitecer em Levi, depois da primeira neve",
       "aboutSummer": "Bétulas com folhas acima do lago Kilpisjärvi, ainda com manchas de neve nos fells da outra margem",
@@ -52,7 +52,7 @@ const ptBR: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Um jeito mais tranquilo de planejar uma viagem à Lapônia',
+    defaultTitle: 'Conte o que procura e sugerimos hospedagens',
     defaultBody: 'Conte as datas, quantas pessoas são e o que você espera da viagem. Uma pessoa lê a sua mensagem e sugere hospedagens adequadas em até um dia útil. Você não precisa criar conta.',
     inquireBtn: 'Peça sugestões',
     emailLabel: 'private@laplandvibes.com',
@@ -111,7 +111,7 @@ const ptBR: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Três semanas na Lapônia, planejadas até a última noite',
+      "h2": 'Três exemplos de semana na Lapônia',
       "lede": "Cada semana tem uma hospedagem, um carro alugado e um passeio que vale reservar antes da viagem. Você reserva cada um na página da própria empresa. Os preços dos carros aparecem quando você informa as datas.",
       "stay": "Onde você dorme",
       "car": "Como você se desloca",
@@ -154,7 +154,7 @@ const ptBR: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: 'Nós verificamos e sugerimos. Você reserva direto com a propriedade.',
+      h2: 'Nós sugerimos, você reserva com a hospedagem',
       items: [
         { title: 'Informações do site da própria hospedagem', body: 'Na lista há {n} hospedagens. Lemos as informações nos sites delas. Se algo mudar, corrigimos.' },
         { title: 'Sugestões em até um dia útil', body: 'Conte as datas, o número de pessoas e os seus desejos. Sugerimos hospedagens que combinam com vocês. Não custa nada e você não é obrigado a reservar.' },
@@ -162,8 +162,8 @@ const ptBR: SiteCopy = {
       ],
     },
     signature: {
-      h2: 'As villas da Lapônia que mais recomendamos',
-      lede: 'Comece por aqui se ainda não sabe para que parte da Lapônia ir. Cada página conta para quantas pessoas a hospedagem serve e o que há nela.',
+      h2: 'Villas e suítes na Lapônia, comece por estas',
+      lede: 'Cada página conta para quantas pessoas a hospedagem serve e o que há nela.',
     },
     destinations: {
       h2: 'Em que parte da Lapônia ficar',

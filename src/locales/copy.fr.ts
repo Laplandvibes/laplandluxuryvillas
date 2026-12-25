@@ -36,7 +36,7 @@ const fr: SiteCopy = {
     "cropped": "recadrée",
     "nellimLake": "L’aurore au-dessus du lac Inari, pas l’hôtel lui-même",
     "heroSummer": 'Le soleil de minuit au-dessus d’un lac à Inari, avec une colline boisée sur l’autre rive',
-    "heroWinter": "Suites vitrées de l’Arctic TreeHouse Hotel sur pilotis, parmi les pins enneigés de Rovaniemi",
+    "heroWinter": 'Aurore au-dessus des chalets à toit de verre d’Aurora Village à Ivalo, une lumière chaude à travers les toits',
     "heroAlt": {
       "aboutWinter": "Un chalet en bois éclairé au crépuscule à Levi, après la première neige",
       "aboutSummer": "Des bouleaux en feuilles au-dessus du lac Kilpisjärvi, quelques plaques de neige encore sur les fjälls d’en face",
@@ -53,7 +53,7 @@ const fr: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Une façon plus discrète de planifier un voyage en Laponie',
+    defaultTitle: 'Dites-nous ce que vous cherchez, nous proposons des hébergements',
     defaultBody: 'Indiquez-nous vos dates, le nombre de voyageurs et ce que vous attendez du voyage. Une personne lit votre message et vous propose des hébergements adaptés sous un jour ouvré. Vous n’avez pas besoin de compte.',
     inquireBtn: 'Demander des suggestions',
     emailLabel: 'private@laplandvibes.com',
@@ -92,7 +92,7 @@ const fr: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Trois semaines en Laponie, planifiées jusqu’à la dernière soirée',
+      "h2": 'Trois exemples de semaine en Laponie',
       "lede": "Chaque semaine comprend un hébergement, une voiture de location et une excursion qu’il vaut mieux réserver avant le départ. Vous réservez chaque élément séparément, sur le site de chaque entreprise. Les prix des voitures s’affichent quand vous saisissez vos dates.",
       "stay": "Où vous dormez",
       "car": "Comment vous circulez",
@@ -134,13 +134,13 @@ const fr: SiteCopy = {
         }
       ]
     },
-    philosophy: { h2: 'Nous vérifions et proposons. Vous réservez directement auprès de la maison.',
+    philosophy: { h2: 'Nous proposons, vous réservez auprès de l’hébergement',
     items: [
       { title: 'Des informations tirées du site de l’hébergement', body: 'La liste compte {n} hébergements. Nous avons lu les informations sur leurs propres sites. Si quelque chose change, nous le corrigeons.' },
       { title: 'Des suggestions sous un jour ouvré', body: 'Indiquez-nous vos dates, le nombre de personnes et vos souhaits. Nous vous proposons des hébergements qui vous conviennent. C’est gratuit et sans obligation de réserver.' },
       { title: 'L’hébergement fixe le prix', body: 'Le lien mène à la page de réservation, où vous voyez le prix pour vos dates. S’il n’y a pas de prix en ligne, demandez-le à l’hébergement. Nous ne prenons ni paiements ni réservations.' },
     ] },
-    signature: { h2: 'Les villas de Laponie que nous recommandons le plus souvent', lede: 'Commencez ici si vous ne savez pas encore dans quelle partie de la Laponie aller. Chaque page indique à combien de personnes l’hébergement convient et ce qu’on y trouve.' },
+    signature: { h2: 'Villas et suites en Laponie, commencez par celles-ci', lede: 'Chaque page indique à combien de personnes l’hébergement convient et ce qu’on y trouve.'},
     destinations: { h2: 'Dans quelle région de Laponie séjourner' },
   },
   villasPage: {

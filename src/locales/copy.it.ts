@@ -36,7 +36,7 @@ const it: SiteCopy = {
     "cropped": "ritagliata",
     "nellimLake": "L’aurora sopra il lago Inari, non l’hotel stesso",
     "heroSummer": 'Il sole di mezzanotte sopra un lago a Inari, con una collina boscosa sull’altra riva',
-    "heroWinter": "Suite vetrate dell’Arctic TreeHouse Hotel su pali, tra i pini innevati di Rovaniemi",
+    "heroWinter": 'Aurora sopra gli chalet con tetto di vetro di Aurora Village a Ivalo, una luce calda attraverso i tetti',
     "heroAlt": {
       "aboutWinter": "Uno chalet in legno illuminato al crepuscolo a Levi, dopo la prima neve",
       "aboutSummer": "Betulle in foglia sopra il lago Kilpisjärvi, con chiazze di neve ancora sui fjäll della sponda opposta",
@@ -53,7 +53,7 @@ const it: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: 'Un modo più discreto di pianificare un viaggio in Lapponia',
+    defaultTitle: 'Ci dica che cosa cerca, Le proponiamo gli alloggi',
     defaultBody: 'Ci dica le date, il numero di persone e che cosa si aspetta dal viaggio. Una persona legge il Suo messaggio e propone alloggi adatti entro un giorno lavorativo. Non serve un account.',
     inquireBtn: 'Chieda suggerimenti',
     emailLabel: 'private@laplandvibes.com',
@@ -92,7 +92,7 @@ const it: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": 'Tre settimane in Lapponia, pianificate fino all’ultima sera',
+      "h2": 'Tre settimane di esempio in Lapponia',
       "lede": "Ogni settimana comprende un alloggio, un’auto a noleggio e un’escursione che conviene prenotare prima di partire. Ogni cosa si prenota a parte, sul sito della rispettiva azienda. I prezzi delle auto compaiono quando inserisce le date.",
       "stay": "Dove dorme",
       "car": "Come si sposta",
@@ -134,13 +134,13 @@ const it: SiteCopy = {
         }
       ]
     },
-    philosophy: { h2: 'Noi verifichiamo e proponiamo. Lei prenota direttamente presso la struttura.',
+    philosophy: { h2: 'Noi proponiamo, Lei prenota con la struttura',
     items: [
       { title: 'Informazioni dal sito della struttura', body: 'Nell’elenco ci sono {n} alloggi. Abbiamo letto le informazioni sui siti delle strutture stesse. Se qualcosa cambia, lo correggiamo.' },
       { title: 'Suggerimenti entro un giorno lavorativo', body: 'Ci dica le date, il numero di persone e i Suoi desideri. Proponiamo alloggi adatti a voi. Non costa nulla e non obbliga a prenotare.' },
       { title: 'Il prezzo lo decide la struttura', body: 'Il link porta alla pagina di prenotazione, dove vede il prezzo per le Sue date. Se online non c’è un prezzo, lo chieda alla struttura. Noi non accettiamo né pagamenti né prenotazioni.' },
     ] },
-    signature: { h2: 'Le ville in Lapponia che consigliamo più spesso', lede: 'Cominci da qui se non sa ancora in quale parte della Lapponia andare. Ogni pagina dice per quante persone è adatto l’alloggio e che cosa offre.' },
+    signature: { h2: 'Ville e suite in Lapponia, cominci da queste', lede: 'Ogni pagina dice per quante persone è adatto l’alloggio e che cosa offre.'},
     destinations: { h2: 'In quale zona della Lapponia soggiornare' },
   },
   villasPage: {

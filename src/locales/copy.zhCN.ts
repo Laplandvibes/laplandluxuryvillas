@@ -35,7 +35,7 @@ const zhCN: SiteCopy = {
     "cropped": "已裁剪",
     "nellimLake": "伊纳里湖上空的极光，并非酒店本身",
     "heroSummer": '伊纳里湖面上空的午夜太阳，对岸是长满森林的山丘',
-    "heroWinter": "罗瓦涅米积雪的松林里，Arctic TreeHouse Hotel架在立柱上的玻璃幕墙套房",
+    "heroWinter": '伊瓦洛 Aurora Village 玻璃屋顶小屋上空的极光，屋顶透出温暖的灯光',
     "heroAlt": {
       "aboutWinter": "初雪过后，黄昏时分莱维一座亮着灯的木结构小屋",
       "aboutSummer": "基尔皮斯耶尔维湖上方枝叶繁茂的白桦，对岸山丘上仍有残雪",
@@ -52,7 +52,7 @@ const zhCN: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: '一种更从容的拉普兰行程规划方式',
+    defaultTitle: '说说您的需求，我们推荐住宿',
     defaultBody: '告诉我们您的日期、人数以及对旅行的期待。我们有专人阅读您的留言，并在一个工作日内推荐合适的住宿。无需注册账号。',
     inquireBtn: '获取推荐',
     emailLabel: 'private@laplandvibes.com',
@@ -111,7 +111,7 @@ const zhCN: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": '三个拉普兰的一周，连最后一晚都排好了',
+      "h2": '拉普兰一周行程，三个示例',
       "lede": "每一周都包含一处住宿、一辆租车和一项值得在出发前订好的行程。您需要在各家公司的页面上分别预订。输入日期后即可看到租车价格。",
       "stay": "住在哪里",
       "car": "怎么出行",
@@ -154,7 +154,7 @@ const zhCN: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: '我们核实并推荐，您直接向房源预订',
+      h2: '我们提供建议，您向住宿预订',
       items: [
         { title: '信息来自住宿官网', body: '名单上有 {n} 处住宿。我们阅读了它们各自官网上的信息。如有变化，我们会更正。' },
         { title: '一个工作日内给出推荐', body: '告诉我们日期、人数和愿望。我们会推荐适合您的住宿。不收费用，也不要求您一定预订。' },
@@ -162,8 +162,8 @@ const zhCN: SiteCopy = {
       ],
     },
     signature: {
-      h2: '我们最常推荐的拉普兰别墅',
-      lede: '如果还没决定去拉普兰的哪个地区，就从这里开始。每个页面都会告诉您这处住宿适合几个人、有些什么。',
+      h2: '拉普兰别墅与套房，从这里开始',
+      lede: '每个页面都会告诉您这处住宿适合几个人、有些什么。',
     },
     destinations: {
       h2: '在拉普兰住哪一带',

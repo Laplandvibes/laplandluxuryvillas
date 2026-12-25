@@ -144,7 +144,7 @@ export default function RelatedSites({ yla, ala }: { yla: Vari; ala: Vari }) {
             <div className="ev-kortti-teksti">
               <h3>{card.label}</h3>
               <p>{card.body}</p>
-              <span className="ev-linkki max-sm:hidden">{SIVU[lang].cta.readProfile}<Nuoli suunta="ulos" /></span>
+              <span className="ev-linkki">{SIVU[lang].cta.readProfile}<Nuoli suunta="ulos" /></span>
             </div>
           </a>
         ))}

@@ -15,118 +15,293 @@
     "copyKey": "villasPage",
     "harvestKeys": [
       "pageHero.villas"
-    ]
+    ],
+    "ogImage": "/og/villas.jpg",
+    "ogCard": {
+      "hero": "/images/villas/auroraVillage-sembo-5.webp",
+      "focus": "50% 40%",
+      "line": "Luxury Villas in Finland\nLapland Glass Cabins and Suites",
+      "lineFi": "Luksushuvilat ja lasimökit Suomessa\nKohteet Lapissa",
+      "lines": {
+        "de": "Luxusvillen in Finnland\nSuiten und Hütten mit Glasdach",
+        "ja": "フィンランドの高級ヴィラ\nガラス天井のキャビンとスイート",
+        "es": "Villas de lujo en Finlandia\nCabañas de cristal y suites",
+        "pt-BR": "Villas de luxo na Finlândia\nCabanas de vidro e suítes",
+        "zh-CN": "芬兰奢华别墅\n玻璃屋顶木屋与套房",
+        "ko": "핀란드 럭셔리 빌라\n유리 지붕 캐빈과 스위트",
+        "fr": "Villas de luxe en Finlande\nSuites et cabanes à toit de verre",
+        "it": "Ville di lusso in Finlandia\nSuite e chalet con tetto di vetro",
+        "nl": "Luxe villa’s in Finland\nSuites en cabins met glazen dak",
+        "sv": "Lyxvillor i Finland\nSviter och stugor med glastak"
+      }
+    }
   },
   {
     "path": "/suites",
     "fallbackTitle": "Designer Suites in Lapland with a Glass Roof and Aurora Views",
     "copyKey": "suitesPage",
-    "ogImage": "/og/suites.jpg",
-    "ogCard": {
-      "heroKesa": "/images/commons/hero-suites-summer.webp",
-      "heroTalvi": "/images/commons/hero-suites-winter.webp",
-      "line": "Glass-roof and designer suites"
-    },
     "harvestKeys": [
       "pageHero.suites"
-    ]
+    ],
+    "ogImage": "/og/suites.jpg",
+    "ogCard": {
+      "hero": "/images/villas/apukka-sembo-5.webp",
+      "focus": "50% 42%",
+      "line": "Designer suites in Lapland",
+      "lineFi": "Design-sviitit Lapissa\nLasikatto ja revontulet",
+      "lines": {
+        "de": "Designer-Suiten in Lappland\nGlasdach und Polarlicht",
+        "ja": "ラップランドのデザイナーズスイート\nガラス天井とオーロラ",
+        "es": "Suites de diseño en Laponia\nTecho de cristal y auroras",
+        "pt-BR": "Suítes de design na Lapônia\nTeto de vidro e aurora",
+        "zh-CN": "拉普兰设计师套房\n玻璃屋顶与极光",
+        "ko": "라플란드 디자이너 스위트\n유리 지붕과 오로라",
+        "fr": "Suites design en Laponie\nToit de verre et aurores",
+        "it": "Suite di design in Lapponia\nTetto di vetro e aurora",
+        "nl": "Designsuites in Lapland\nGlazen dak en noorderlicht",
+        "sv": "Designsviter i Lappland\nGlastak och norrsken"
+      }
+    }
   },
   {
     "path": "/destinations",
     "fallbackTitle": "Where to Stay in Lapland. Saariselkä, Inari, Rovaniemi, Levi",
     "copyKey": "destinationsPage",
+    "harvestKeys": [
+      "pageHero.destinations",
+      "inquiry"
+    ],
     "ogImage": "/og/destinations.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-destinations-summer.webp",
       "heroTalvi": "/images/commons/hero-destinations-winter.webp",
-      "line": "Five Lapland bases, and who each suits"
-    },
-    "harvestKeys": [
-      "pageHero.destinations",
-      "inquiry"
-    ]
+      "line": "Where to stay in Lapland",
+      "lineFi": "Missä yöpyä Lapissa\nSaariselkä, Inari, Rovaniemi ja Levi",
+      "lines": {
+        "de": "Wo übernachten in Lappland\nSaariselkä, Inari, Rovaniemi, Levi",
+        "ja": "ラップランドのどこに泊まる\nサーリセルカ、イナリ、レヴィほか",
+        "es": "Dónde alojarse en Laponia\nSaariselkä, Inari, Rovaniemi, Levi",
+        "pt-BR": "Onde ficar na Lapônia\nSaariselkä, Inari, Rovaniemi e Levi",
+        "zh-CN": "拉普兰住哪里\n萨利色尔卡、伊纳里、罗瓦涅米与莱维",
+        "ko": "라플란드 어디서 묵을까\n사리셀카·이나리·로바니에미·레비",
+        "fr": "Où loger en Laponie\nSaariselkä, Inari, Rovaniemi, Levi",
+        "it": "Dove dormire in Lapponia\nSaariselkä, Inari, Rovaniemi, Levi",
+        "nl": "Waar overnachten in Lapland\nSaariselkä, Inari, Rovaniemi, Levi",
+        "sv": "Var ska man bo i Lappland\nSaariselkä, Inari, Rovaniemi, Levi"
+      }
+    }
   },
   {
     "path": "/experiences",
     "fallbackTitle": "Private Lapland Tours. Aurora, Snowmobile and Reindeer",
     "copyKey": "experiencesPage",
-    "ogImage": "/og/experiences.jpg",
-    "ogCard": {
-      "hero": "/images/hero-experiences-poster.webp",
-      "line": "Aurora and wilderness tours you can book"
-    },
     "harvestKeys": [
       "pageHero.experiences",
       "inquiry"
-    ]
+    ],
+    "ogImage": "/og/experiences.jpg",
+    "ogCard": {
+      "hero": "/images/hero-experiences-poster.webp",
+      "focus": "50% 60%",
+      "line": "Private Lapland tours",
+      "lineFi": "Yksityiset retket Lapissa\nRevontulet, moottorikelkat, porot",
+      "lines": {
+        "de": "Private Touren in Lappland\nPolarlicht, Schneemobil, Rentiere",
+        "ja": "ラップランドのプライベートツアー\nオーロラ、スノーモービル",
+        "es": "Tours privados en Laponia\nAuroras, motos de nieve y renos",
+        "pt-BR": "Passeios privativos na Lapônia\nAurora, moto de neve e renas",
+        "zh-CN": "拉普兰私人行程\n极光、雪地摩托与驯鹿",
+        "ko": "라플란드 프라이빗 투어\n오로라·스노모빌·순록",
+        "fr": "Excursions privées en Laponie\nAurores, motoneige et rennes",
+        "it": "Tour privati in Lapponia\nAurora, motoslitta e renne",
+        "nl": "Privétours in Lapland\nNoorderlicht, sneeuwscooter, rendieren",
+        "sv": "Privata turer i Lappland\nNorrsken, snöskoter och renar"
+      }
+    }
   },
   {
     "path": "/midnight-sun",
     "fallbackTitle": "Midnight Sun in Lapland. Luxury Villas in Summer",
     "copyKey": "midnightSunPage",
+    "harvestKeys": [
+      "pageHero.midnightSun"
+    ],
     "ogImage": "/og/midnight-sun.jpg",
     "ogCard": {
       "hero": "/images/hero-midnight-sun-tana.webp",
-      "line": "Summer villas under the midnight sun"
-    },
-    "harvestKeys": [
-      "pageHero.midnightSun"
-    ]
+      "focus": "50% 40%",
+      "line": "Midnight Sun in Lapland\nLuxury Villas in Summer",
+      "lineFi": "Yötön yö Lapissa\nLuksushuvilat kesällä",
+      "lines": {
+        "de": "Mitternachtssonne in Lappland\nLuxusvillen im Sommer",
+        "ja": "ラップランドの白夜\n夏の高級ヴィラ",
+        "es": "Sol de medianoche en Laponia\nVillas de lujo en verano",
+        "pt-BR": "Sol da meia-noite na Lapônia\nVillas de luxo no verão",
+        "zh-CN": "拉普兰午夜阳光\n夏季奢华别墅",
+        "ko": "라플란드 백야\n여름의 럭셔리 빌라",
+        "fr": "Soleil de minuit en Laponie\nVillas de luxe en été",
+        "it": "Sole di mezzanotte in Lapponia\nVille di lusso in estate",
+        "nl": "Middernachtzon in Lapland\nLuxe villa’s in de zomer",
+        "sv": "Midnattssol i Lappland\nLyxvillor på sommaren"
+      }
+    }
   },
   {
     "path": "/private-inquiry",
     "fallbackTitle": "Private Inquiry. Lapland Villas and Suites",
     "copyKey": "inquiryPage",
+    "harvestKeys": [
+      "pageHero.inquiry"
+    ],
     "ogImage": "/og/private-inquiry.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-inquiry-summer.webp",
       "heroTalvi": "/images/commons/hero-inquiry-winter.webp",
-      "line": "Send a private villa request"
-    },
-    "harvestKeys": [
-      "pageHero.inquiry"
-    ]
+      "line": "Private Inquiry\nLapland Villas and Suites",
+      "lineFi": "Yksityinen tiedustelu\nLapin huvilat ja sviitit",
+      "lines": {
+        "de": "Private Anfrage\nVillen und Suiten in Lappland",
+        "ja": "プライベートなお問い合わせ",
+        "es": "Consulta privada\nVillas y suites en Laponia",
+        "pt-BR": "Consulta privada\nVillas e suítes na Lapônia",
+        "zh-CN": "私人咨询\n拉普兰别墅与套房",
+        "ko": "비공개 문의\n라플란드 빌라와 스위트",
+        "fr": "Demande privée\nVillas et suites en Laponie",
+        "it": "Richiesta privata\nVille e suite in Lapponia",
+        "nl": "Privéaanvraag\nVilla’s en suites in Lapland",
+        "sv": "Privat förfrågan\nVillor och sviter i Lappland"
+      }
+    }
   },
   {
     "path": "/about",
     "fallbackTitle": "About Us. LaPeso Oy, Finnish Lapland",
     "copyKey": "aboutPage",
+    "harvestKeys": [
+      "pageHero.about",
+      "inquiry"
+    ],
     "ogImage": "/og/about.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-about-summer.webp",
       "heroTalvi": "/images/hero-about-levi-chalet.webp",
-      "line": "Who picks these villas, and how we earn"
-    },
-    "harvestKeys": [
-      "pageHero.about",
-      "inquiry"
-    ]
+      "line": "Who is behind this, and what we do not do",
+      "lineFi": "Kuka tämän takana on, ja mitä emme tee",
+      "lines": {
+        "de": "Wer dahintersteht und was wir nicht tun",
+        "ja": "誰が運営し、何をしないか",
+        "es": "Quién está detrás y qué no hacemos",
+        "pt-BR": "Quem está por trás e o que não fazemos",
+        "zh-CN": "谁在运营，以及我们不做什么",
+        "ko": "누가 운영하고, 무엇을 하지 않는지",
+        "fr": "Qui est derrière ce site, et ce que nous ne faisons pas",
+        "it": "Chi c’è dietro e che cosa non facciamo",
+        "nl": "Wie hierachter zit en wat wij niet doen",
+        "sv": "Vilka vi är och vad vi inte gör"
+      }
+    }
   },
   {
     "path": "/contact",
     "copyKey": "contactPage",
-    "fallbackTitle": "Contact"
+    "fallbackTitle": "Contact",
+    "ogImage": "/og/contact.jpg",
+    "ogCard": {
+      "heroKesa": "/images/commons/hero-suites-summer.webp",
+      "heroTalvi": "/images/commons/hero-suites-winter.webp",
+      "line": "Contact",
+      "lineFi": "Yhteystiedot",
+      "lines": {
+        "de": "Kontakt",
+        "ja": "お問い合わせ",
+        "es": "Contacto",
+        "pt-BR": "Contato",
+        "zh-CN": "联系我们",
+        "ko": "문의",
+        "fr": "Contactez-nous",
+        "it": "Contatti",
+        "nl": "Neem contact op",
+        "sv": "Kontakta oss"
+      }
+    }
   },
   {
     "path": "/privacy",
     "fallbackTitle": "Privacy Policy",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/privacy.jpg",
+    "ogCard": {
+      "heroKesa": "/images/commons/hero-destinations-summer.webp",
+      "heroTalvi": "/images/commons/hero-destinations-winter.webp",
+      "line": "Privacy Policy",
+      "lineFi": "Tietosuojaseloste",
+      "lines": {
+        "de": "Datenschutzerklärung",
+        "ja": "プライバシーポリシー",
+        "es": "Política de privacidad",
+        "pt-BR": "Política de privacidade",
+        "zh-CN": "隐私政策",
+        "ko": "개인정보 처리방침",
+        "fr": "Politique de confidentialité",
+        "it": "Informativa sulla privacy",
+        "nl": "Privacybeleid",
+        "sv": "Integritetspolicy"
+      }
+    }
   },
   {
     "path": "/terms",
     "fallbackTitle": "Terms of Service",
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/terms.jpg",
+    "ogCard": {
+      "heroKesa": "/images/commons/hero-destinations-summer.webp",
+      "heroTalvi": "/images/commons/hero-destinations-winter.webp",
+      "line": "Terms of Service",
+      "lineFi": "Käyttöehdot",
+      "lines": {
+        "de": "Nutzungsbedingungen",
+        "ja": "利用規約",
+        "es": "Términos de servicio",
+        "pt-BR": "Termos de serviço",
+        "zh-CN": "服务条款",
+        "ko": "이용약관",
+        "fr": "Conditions d'utilisation",
+        "it": "Termini di servizio",
+        "nl": "Gebruiksvoorwaarden",
+        "sv": "Användarvillkor"
+      }
+    }
   },
   {
     "path": "/cookie-policy",
     "fallbackTitle": "Cookie Policy",
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/cookie-policy.jpg",
+    "ogCard": {
+      "heroKesa": "/images/commons/hero-destinations-summer.webp",
+      "heroTalvi": "/images/commons/hero-destinations-winter.webp",
+      "line": "Cookie Policy",
+      "lineFi": "Evästekäytäntö",
+      "lines": {
+        "de": "Cookie-Richtlinie",
+        "ja": "クッキーポリシー",
+        "es": "Política de cookies y consentimiento",
+        "pt-BR": "Política de cookies",
+        "zh-CN": "Cookie 政策",
+        "ko": "쿠키 정책",
+        "fr": "Politique de cookies",
+        "it": "Informativa sui cookie",
+        "nl": "Cookiebeleid",
+        "sv": "Cookiepolicy"
+      }
+    }
   },
   {
     "path": "/villas/kakslauttanen-glass-igloo-suite",
@@ -135,7 +310,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "kakslauttanen-glass-igloo-suite"
     },
-    "fallbackTitle": "Kakslauttanen Kelo-Glass Igloo, glass-roof cabin in Saariselkä"
+    "fallbackTitle": "Kakslauttanen Kelo-Glass Igloo, glass-roof cabin in Saariselkä",
+    "ogImage": "/og/villa-kakslauttanen-glass-igloo-suite.jpg",
+    "ogCard": {
+      "hero": "/images/villas/kakslauttanen-sembo-4.webp",
+      "line": "Kakslauttanen Kelo-Glass Igloo\nGlass-roof cabin in Saariselkä",
+      "lineFi": "Kakslauttanen Kelo-Glass Igloo\nLasi-iglu Saariselällä",
+      "lines": {
+        "de": "Kakslauttanen Kelo-Glass Igloo\nGlasiglu in Saariselkä",
+        "ja": "Kakslauttanen Kelo-Glass Igloo\nサーリセルカのガラスイグルー",
+        "es": "Kakslauttanen Kelo-Glass Igloo\nIglú de cristal en Saariselkä",
+        "pt-BR": "Kakslauttanen Kelo-Glass Igloo\nIglu de vidro em Saariselkä",
+        "zh-CN": "Kakslauttanen Kelo-Glass Igloo\n萨利色尔卡玻璃屋",
+        "ko": "Kakslauttanen Kelo-Glass Igloo\n사리셀카 유리 이글루",
+        "fr": "Kakslauttanen Kelo-Glass Igloo\nIgloo de verre à Saariselkä",
+        "it": "Kakslauttanen Kelo-Glass Igloo\nIgloo di vetro a Saariselkä",
+        "nl": "Kakslauttanen Kelo-Glass Igloo\nGlazen iglo in Saariselkä",
+        "sv": "Kakslauttanen Kelo-Glass Igloo\nGlasigloo i Saariselkä"
+      }
+    }
   },
   {
     "path": "/villas/arctic-treehouse-suite",
@@ -144,7 +337,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "arctic-treehouse-suite"
     },
-    "fallbackTitle": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi"
+    "fallbackTitle": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+    "ogImage": "/og/villa-arctic-treehouse-suite.jpg",
+    "ogCard": {
+      "hero": "/images/villas/arcticTreeHouse-sembo-1.webp",
+      "line": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+      "lineFi": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+      "lines": {
+        "de": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "ja": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "es": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "pt-BR": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "zh-CN": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "ko": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "fr": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "it": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "nl": "ArcticScene Executive Suite\nArctic TreeHouse Hotel",
+        "sv": "ArcticScene Executive Suite\nArctic TreeHouse Hotel"
+      }
+    }
   },
   {
     "path": "/villas/aurora-village-glass-cabin",
@@ -153,7 +364,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "aurora-village-glass-cabin"
     },
-    "fallbackTitle": "Aurora Village Ivalo, glass cabin in Inari"
+    "fallbackTitle": "Aurora Village Ivalo, glass cabin in Inari",
+    "ogImage": "/og/villa-aurora-village-glass-cabin.jpg",
+    "ogCard": {
+      "hero": "/images/villas/auroraVillage-sembo-1.webp",
+      "line": "Aurora Village Glass Cabin",
+      "lineFi": "Aurora Village Glass Cabin",
+      "lines": {
+        "de": "Aurora Village Glass Cabin",
+        "ja": "Aurora Village Glass Cabin",
+        "es": "Aurora Village Glass Cabin",
+        "pt-BR": "Aurora Village Glass Cabin",
+        "zh-CN": "Aurora Village Glass Cabin",
+        "ko": "Aurora Village Glass Cabin",
+        "fr": "Aurora Village Glass Cabin",
+        "it": "Aurora Village Glass Cabin",
+        "nl": "Aurora Village Glass Cabin",
+        "sv": "Aurora Village Glass Cabin"
+      }
+    }
   },
   {
     "path": "/villas/levin-iglut-golden-crown",
@@ -162,7 +391,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "levin-iglut-golden-crown"
     },
-    "fallbackTitle": "Levin Iglut Golden Crown, glass igloo in Levi"
+    "fallbackTitle": "Levin Iglut Golden Crown, glass igloo in Levi",
+    "ogImage": "/og/villa-levin-iglut-golden-crown.jpg",
+    "ogCard": {
+      "hero": "/images/levi-revontulet.webp",
+      "line": "Levin Iglut Golden Crown\nGlass igloo in Levi",
+      "lineFi": "Levin Iglut Golden Crown\nLasi-iglu Levillä",
+      "lines": {
+        "de": "Levin Iglut Golden Crown\nGlasiglu in Levi",
+        "ja": "Levin Iglut Golden Crown\nレヴィのガラスイグルー",
+        "es": "Levin Iglut Golden Crown\nIglú de cristal en Levi",
+        "pt-BR": "Levin Iglut Golden Crown\nIglu de vidro em Levi",
+        "zh-CN": "Levin Iglut Golden Crown\n莱维玻璃屋",
+        "ko": "Levin Iglut Golden Crown\n레비 유리 이글루",
+        "fr": "Levin Iglut Golden Crown\nIgloo de verre à Levi",
+        "it": "Levin Iglut Golden Crown\nIgloo di vetro a Levi",
+        "nl": "Levin Iglut Golden Crown\nGlazen iglo in Levi",
+        "sv": "Levin Iglut Golden Crown\nGlasigloo i Levi"
+      }
+    }
   },
   {
     "path": "/villas/wilderness-hotel-nellim-aurora-bubble",
@@ -171,7 +418,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "wilderness-hotel-nellim-aurora-bubble"
     },
-    "fallbackTitle": "Wilderness Hotel Nellim Aurora Cabin, glass-roof cabin in Inari"
+    "fallbackTitle": "Wilderness Hotel Nellim Aurora Cabin, glass-roof cabin in Inari",
+    "ogImage": "/og/villa-wilderness-hotel-nellim-aurora-bubble.jpg",
+    "ogCard": {
+      "hero": "/images/commons/hero-suites-winter.webp",
+      "line": "Nellim Aurora Cabin",
+      "lineFi": "Nellim Aurora Cabin",
+      "lines": {
+        "de": "Nellim Aurora Cabin",
+        "ja": "Nellim Aurora Cabin",
+        "es": "Nellim Aurora Cabin",
+        "pt-BR": "Nellim Aurora Cabin",
+        "zh-CN": "Nellim Aurora Cabin",
+        "ko": "Nellim Aurora Cabin",
+        "fr": "Nellim Aurora Cabin",
+        "it": "Nellim Aurora Cabin\nChalet con tetto di vetro a Inari",
+        "nl": "Nellim Aurora Cabin",
+        "sv": "Nellim Aurora Cabin"
+      }
+    }
   },
   {
     "path": "/villas/star-arctic-suite",
@@ -180,7 +445,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "star-arctic-suite"
     },
-    "fallbackTitle": "Star Arctic Hotel Scenic View Suite, Saariselkä"
+    "fallbackTitle": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+    "ogImage": "/og/villa-star-arctic-suite.jpg",
+    "ogCard": {
+      "hero": "/images/villas/starArctic-sembo-1.webp",
+      "line": "Star Arctic Scenic View Suite",
+      "lineFi": "Star Arctic Scenic View Suite",
+      "lines": {
+        "de": "Star Arctic Scenic View Suite",
+        "ja": "Star Arctic Scenic View Suite",
+        "es": "Star Arctic Scenic View Suite",
+        "pt-BR": "Star Arctic Scenic View Suite",
+        "zh-CN": "Star Arctic Scenic View Suite",
+        "ko": "Star Arctic Scenic View Suite",
+        "fr": "Star Arctic Scenic View Suite",
+        "it": "Star Arctic Scenic View Suite",
+        "nl": "Star Arctic Scenic View Suite",
+        "sv": "Star Arctic Scenic View Suite"
+      }
+    }
   },
   {
     "path": "/villas/apukka-resort-aurora-cabin",
@@ -189,7 +472,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "apukka-resort-aurora-cabin"
     },
-    "fallbackTitle": "Apukka Resort Aurora Cabin, glass igloo in Rovaniemi"
+    "fallbackTitle": "Apukka Resort Aurora Cabin, glass igloo in Rovaniemi",
+    "ogImage": "/og/villa-apukka-resort-aurora-cabin.jpg",
+    "ogCard": {
+      "hero": "/images/villas/apukka-sembo-2.webp",
+      "line": "Apukka Aurora Cabin",
+      "lineFi": "Apukka Aurora Cabin",
+      "lines": {
+        "de": "Apukka Aurora Cabin",
+        "ja": "Apukka Aurora Cabin",
+        "es": "Apukka Aurora Cabin",
+        "pt-BR": "Apukka Aurora Cabin",
+        "zh-CN": "Apukka Aurora Cabin",
+        "ko": "Apukka Aurora Cabin",
+        "fr": "Apukka Aurora Cabin",
+        "it": "Apukka Aurora Cabin",
+        "nl": "Apukka Aurora Cabin",
+        "sv": "Apukka Aurora Cabin"
+      }
+    }
   },
   {
     "path": "/villas/lapland-hotels-saaga-apartment",
@@ -198,7 +499,25 @@
       "baseFile": "src/lib/villas.ts",
       "key": "lapland-hotels-saaga-apartment"
     },
-    "fallbackTitle": "Lapland Hotels Saaga, apartment in Ylläs"
+    "fallbackTitle": "Lapland Hotels Saaga, apartment in Ylläs",
+    "ogImage": "/og/villa-lapland-hotels-saaga-apartment.jpg",
+    "ogCard": {
+      "hero": "/images/villas/laplandHotelsSaaga-sembo-2.webp",
+      "line": "Saaga Holiday Apartment",
+      "lineFi": "Saaga Holiday Apartment",
+      "lines": {
+        "de": "Saaga Holiday Apartment",
+        "ja": "Saaga Holiday Apartment",
+        "es": "Saaga Holiday Apartment",
+        "pt-BR": "Saaga Holiday Apartment",
+        "zh-CN": "Saaga Holiday Apartment",
+        "ko": "Saaga Holiday Apartment",
+        "fr": "Saaga Holiday Apartment",
+        "it": "Saaga Holiday Apartment",
+        "nl": "Saaga Holiday Apartment",
+        "sv": "Saaga Holiday Apartment"
+      }
+    }
   },
   {
     "path": "/destinations/saariselka",
@@ -207,7 +526,26 @@
       "baseFile": "src/lib/destinations.ts",
       "key": "saariselka"
     },
-    "fallbackTitle": "Saariselkä Luxury Villas and Suites in Finnish Lapland"
+    "fallbackTitle": "Saariselkä Luxury Villas and Suites in Finnish Lapland",
+    "ogImage": "/og/destination-saariselka.jpg",
+    "ogCard": {
+      "heroKesa": "/images/jako/saariselka-summer.webp",
+      "heroTalvi": "/images/destinations/saariselka-winter.webp",
+      "line": "Saariselkä luxury villas and suites",
+      "lineFi": "Luksusmajoitus Saariselällä\nYksityishuvilat ja sviitit",
+      "lines": {
+        "de": "Saariselkä, Luxusvillen und Suiten",
+        "ja": "サーリセルカの高級ヴィラとスイート\nフィンランド・ラップランド",
+        "es": "Saariselkä, villas de lujo y suites",
+        "pt-BR": "Saariselkä, villas de luxo e suítes",
+        "zh-CN": "萨利色尔卡奢华别墅与套房\n芬兰拉普兰",
+        "ko": "사리셀카 럭셔리 빌라와 스위트\n핀란드 라플란드",
+        "fr": "Saariselkä, villas de luxe et suites",
+        "it": "Saariselkä, ville di lusso e suite",
+        "nl": "Saariselkä, luxe villa’s en suites",
+        "sv": "Saariselkä, lyxvillor och sviter"
+      }
+    }
   },
   {
     "path": "/destinations/inari",
@@ -216,7 +554,26 @@
       "baseFile": "src/lib/destinations.ts",
       "key": "inari"
     },
-    "fallbackTitle": "Inari Luxury Villas and Suites in Finnish Lapland"
+    "fallbackTitle": "Inari Luxury Villas and Suites in Finnish Lapland",
+    "ogImage": "/og/destination-inari.jpg",
+    "ogCard": {
+      "heroKesa": "/images/band-midnight-sun.webp",
+      "heroTalvi": "/images/jako/inari-winter.webp",
+      "line": "Inari luxury villas and suites",
+      "lineFi": "Luksusmajoitus Inarissa\nYksityishuvilat ja sviitit",
+      "lines": {
+        "de": "Inari, Luxusvillen und Suiten",
+        "ja": "イナリの高級ヴィラとスイート\nフィンランド・ラップランド",
+        "es": "Inari, villas de lujo y suites",
+        "pt-BR": "Inari, villas de luxo e suítes",
+        "zh-CN": "伊纳里奢华别墅与套房\n芬兰拉普兰",
+        "ko": "이나리 럭셔리 빌라와 스위트\n핀란드 라플란드",
+        "fr": "Inari, villas de luxe et suites",
+        "it": "Inari, ville di lusso e suite",
+        "nl": "Inari, luxe villa’s en suites",
+        "sv": "Inari, lyxvillor och sviter"
+      }
+    }
   },
   {
     "path": "/destinations/rovaniemi",
@@ -225,7 +582,26 @@
       "baseFile": "src/lib/destinations.ts",
       "key": "rovaniemi"
     },
-    "fallbackTitle": "Rovaniemi Luxury Villas and Suites in Finnish Lapland"
+    "fallbackTitle": "Rovaniemi Luxury Villas and Suites in Finnish Lapland",
+    "ogImage": "/og/destination-rovaniemi.jpg",
+    "ogCard": {
+      "heroKesa": "/images/destinations/rovaniemi-summer.webp",
+      "heroTalvi": "/images/destinations/rovaniemi-winter.webp",
+      "line": "Rovaniemi luxury villas and suites",
+      "lineFi": "Luksusmajoitus Rovaniemellä\nYksityishuvilat ja sviitit",
+      "lines": {
+        "de": "Rovaniemi, Luxusvillen und Suiten",
+        "ja": "ロヴァニエミの高級ヴィラとスイート\nフィンランド・ラップランド",
+        "es": "Rovaniemi, villas de lujo y suites",
+        "pt-BR": "Rovaniemi, villas de luxo e suítes",
+        "zh-CN": "罗瓦涅米奢华别墅与套房\n芬兰拉普兰",
+        "ko": "로바니에미 럭셔리 빌라와 스위트\n핀란드 라플란드",
+        "fr": "Rovaniemi, villas de luxe et suites",
+        "it": "Rovaniemi, ville di lusso e suite",
+        "nl": "Rovaniemi, luxe villa’s en suites",
+        "sv": "Rovaniemi, lyxvillor och sviter"
+      }
+    }
   },
   {
     "path": "/destinations/levi",
@@ -234,7 +610,26 @@
       "baseFile": "src/lib/destinations.ts",
       "key": "levi"
     },
-    "fallbackTitle": "Levi Luxury Villas and Suites in Finnish Lapland"
+    "fallbackTitle": "Levi Luxury Villas and Suites in Finnish Lapland",
+    "ogImage": "/og/destination-levi.jpg",
+    "ogCard": {
+      "heroKesa": "/images/destinations/levi-summer.webp",
+      "heroTalvi": "/images/jako/levi-winter.webp",
+      "line": "Levi luxury villas and suites",
+      "lineFi": "Luksusmajoitus Levillä\nYksityishuvilat ja sviitit",
+      "lines": {
+        "de": "Levi, Luxusvillen und Suiten",
+        "ja": "レヴィの高級ヴィラとスイート\nフィンランド・ラップランド",
+        "es": "Levi, villas de lujo y suites",
+        "pt-BR": "Levi, villas de luxo e suítes",
+        "zh-CN": "莱维奢华别墅与套房\n芬兰拉普兰",
+        "ko": "레비 럭셔리 빌라와 스위트\n핀란드 라플란드",
+        "fr": "Levi, villas de luxe et suites",
+        "it": "Levi, ville di lusso e suite",
+        "nl": "Levi, luxe villa’s en suites",
+        "sv": "Levi, lyxvillor och sviter"
+      }
+    }
   },
   {
     "path": "/destinations/yllas",
@@ -243,7 +638,26 @@
       "baseFile": "src/lib/destinations.ts",
       "key": "yllas"
     },
-    "fallbackTitle": "Ylläs Luxury Villas and Suites in Finnish Lapland"
+    "fallbackTitle": "Ylläs Luxury Villas and Suites in Finnish Lapland",
+    "ogImage": "/og/destination-yllas.jpg",
+    "ogCard": {
+      "heroKesa": "/images/jako/yllas-summer.webp",
+      "heroTalvi": "/images/jako/yllas-winter.webp",
+      "line": "Ylläs luxury villas and suites",
+      "lineFi": "Luksusmajoitus Ylläksellä\nYksityishuvilat ja sviitit",
+      "lines": {
+        "de": "Ylläs, Luxusvillen und Suiten",
+        "ja": "ユッラスの高級ヴィラとスイート\nフィンランド・ラップランド",
+        "es": "Ylläs, villas de lujo y suites",
+        "pt-BR": "Ylläs, villas de luxo e suítes",
+        "zh-CN": "于拉斯奢华别墅与套房\n芬兰拉普兰",
+        "ko": "윌래스 럭셔리 빌라와 스위트\n핀란드 라플란드",
+        "fr": "Ylläs, villas de luxe et suites",
+        "it": "Ylläs, ville di lusso e suite",
+        "nl": "Ylläs, luxe villa’s en suites",
+        "sv": "Ylläs, lyxvillor och sviter"
+      }
+    }
   },
   {
     "path": "/news",
@@ -251,8 +665,22 @@
     "fallbackDescription": "News on luxury travel in Finnish Lapland. New hotels and villas, flights and the companies behind them. Every story links its sources.",
     "ogImage": "/og/news.jpg",
     "ogCard": {
-      "hero": "/images/news/muonio-church-winter-1600.webp",
-      "line": "New luxury hotel has opened in Muonio"
+      "hero": "/images/villas/apukka-sembo-1.webp",
+      "focus": "50% 55%",
+      "line": "Lapland Luxury Travel News",
+      "lineFi": "Lapin luksusmatkailun uutiset",
+      "lines": {
+        "de": "Luxusreisen in Lappland, aktuelle Nachrichten",
+        "ja": "ラップランドの高級旅行ニュース",
+        "es": "Noticias de viajes de lujo en Laponia",
+        "pt-BR": "Notícias do turismo de luxo na Lapônia",
+        "zh-CN": "拉普兰高端旅行新闻",
+        "ko": "라플란드 럭셔리 여행 뉴스",
+        "fr": "Voyage de luxe en Laponie, les actualités",
+        "it": "Notizie sui viaggi di lusso in Lapponia",
+        "nl": "Nieuws over luxe reizen in Lapland",
+        "sv": "Nyheter om lyxresor i Lappland"
+      }
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/_index/{lang}.json",
@@ -267,7 +695,21 @@
     "ogImage": "/og/news-arcora-torassieppi-muonio-opening.jpg",
     "ogCard": {
       "hero": "/images/news/muonio-church-winter-1600.webp",
-      "line": "New luxury hotel has opened in Muonio"
+      "focus": "50% 38%",
+      "line": "Arcora opened in Muonio on 14 December",
+      "lineFi": "Arcora avautui Muoniossa 14. joulukuuta",
+      "lines": {
+        "de": "Arcora in Muonio am 14. Dezember eröffnet",
+        "ja": "Arcora、ムオニオで12月14日開業",
+        "es": "Arcora abrió en Muonio el 14 de diciembre",
+        "pt-BR": "Arcora abriu em Muonio no dia 14 de dezembro",
+        "zh-CN": "Arcora于12月14日在穆奥尼奥开业",
+        "ko": "Arcora, 무오니오에서 12월 14일 개장",
+        "fr": "Arcora a ouvert à Muonio le 14 décembre",
+        "it": "Arcora ha aperto a Muonio il 14 dicembre",
+        "nl": "Arcora geopend in Muonio op 14 december",
+        "sv": "Arcora öppnade i Muonio 14 december"
+      }
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/arcora-torassieppi-muonio-opening/{lang}.json",
@@ -282,7 +724,21 @@
     "ogImage": "/og/news-olleronvaara-rovaniemi-glass-igloos.jpg",
     "ogCard": {
       "hero": "/images/news/glass-igloos-saariselka-1600.webp",
-      "line": "Glass igloo prices this winter"
+      "focus": "50% 55%",
+      "line": "New glass igloos in Rovaniemi. Over €2,000 before Christmas",
+      "lineFi": "Rovaniemelle uusia lasi-igluja. Joulun alla yö yli 2 000 euroa",
+      "lines": {
+        "de": "Glasiglus in Rovaniemi. Über 2.000 € pro Nacht vor Weihnachten",
+        "ja": "ロヴァニエミ新ガラスイグルー、年末2,000ユーロ超",
+        "es": "Rovaniemi. Iglús de cristal a más de 2.000 € antes de Navidad",
+        "pt-BR": "Novos iglus em Rovaniemi. Antes do Natal, mais de € 2.000",
+        "zh-CN": "罗瓦涅米近郊新添玻璃屋，临近圣诞一晚逾2,000欧元",
+        "ko": "로바니에미 새 유리이글루, 성탄 전 1박 2,000유로 넘어",
+        "fr": "Igloos de verre à Rovaniemi. Plus de 2 000 € avant Noël",
+        "it": "Nuovi igloo di vetro a Rovaniemi. Sotto Natale oltre 2.000 €",
+        "nl": "Nieuwe glazen iglo’s bij Rovaniemi. Voor kerst ruim € 2.000",
+        "sv": "Nya glasigloor vid Rovaniemi. En natt före jul över 2 000 euro"
+      }
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/olleronvaara-rovaniemi-glass-igloos/{lang}.json",
@@ -297,7 +753,21 @@
     "ogImage": "/og/news-venture-lapland-arctra-majority.jpg",
     "ogCard": {
       "hero": "/images/news/riisitunturi-winter-1600.webp",
-      "line": "Who is building the next Lapland"
+      "focus": "50% 45%",
+      "line": "Venture Lapland takes a majority holding in Arctra",
+      "lineFi": "Venture Lapland osti pääomistuksen Arctrasta",
+      "lines": {
+        "de": "Venture Lapland übernimmt die Mehrheit an Arctra",
+        "ja": "ベンチャー・ラップランドが高級旅行グループArctraの過半数を取得",
+        "es": "Venture Lapland compra la mayoría de Arctra",
+        "pt-BR": "Venture Lapland compra o controle majoritário da Arctra",
+        "zh-CN": "Venture Lapland取得高端旅行集团Arctra的控股权",
+        "ko": "벤처 라플란드가 럭셔리 여행 그룹 Arctra의 경영권을 인수했다",
+        "fr": "Venture Lapland prend la majorité d’Arctra",
+        "it": "Venture Lapland acquista la maggioranza di Arctra",
+        "nl": "Venture Lapland neemt een meerderheid in Arctra",
+        "sv": "Venture Lapland köper majoriteten i Arctra"
+      }
     },
     "harvestRecord": {
       "file": "node_modules/.cache/lv-news/venture-lapland-arctra-majority/{lang}.json",

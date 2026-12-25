@@ -143,6 +143,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio.jpg', sourceId: 'File:Midnight Sun in Inari - panoramio.jpg',
     taken: '2013-06-14', retrieved: '2026-10-09', changes: 'Cropped to 2.4:1 (3888x1620, box 0,180), resized to 2400x1000, WebP.', cropped: true,
   },
+  '/images/hero-summer-inari.webp': {
+    kind: 'commons', author: 'Tevfik Teker', license: 'CC BY 3.0', licenseUrl: 'https://creativecommons.org/licenses/by/3.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Midnight_Sun_in_Inari_-_panoramio.jpg', sourceId: 'File:Midnight Sun in Inari - panoramio.jpg',
+    taken: '2013-06-14', retrieved: '2026-12-25', changes: 'Resized 3888 px -> 2560 px, WebP. Not cropped.', cropped: false,
+  },
   // A second frame of the same three hotels, for the "ready weeks" section:
   // one photograph may appear only once on a page (Vesa 2026-09-20).
   // /villas hero: aurora through the glass roof, seen from the bed.
@@ -157,6 +162,11 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/villas/arcticTreeHouse-sembo-1.webp': sembo('922953', '30000000/29970000/29968600/29968502/d0e31fd7.jpg', '2456x3072'),
   '/images/villas/arcticTreeHouse-sembo-2.webp': sembo('922953', '30000000/29970000/29968600/29968502/9bbd26a3.jpg', '2048x1366'),
   '/images/villas/arcticTreeHouse-sembo-3.webp': sembo('922953', '30000000/29970000/29968600/29968502/20db3d48.jpg', '2048x1366'),
+  // Etusivun yläkuva talvella 25.12.2026: sama kuva kuin Aurora Villagen kortissa, luettu isona ja rajaamatta.
+  '/images/hero-winter-aurora-village.webp': {
+    ...sembo('422560', '18000000/17460000/17452700/17452695/75aadb0f.jpg', '3840x2559'),
+    retrieved: '2026-12-25', changes: 'Read at 3840x2559, resized to 2560x1706, WebP q80. Not cropped.', cropped: false,
+  },
   '/images/villas/auroraVillage-sembo-1.webp': sembo('422560', '18000000/17460000/17452700/17452695/75aadb0f.jpg', '3840x2559'),
   '/images/villas/auroraVillage-sembo-4.webp': sembo('422560', '18000000/17460000/17452700/17452695/75962ad5.jpg', '3840x2560'),
   '/images/villas/auroraVillage-sembo-5.webp': sembo('422560', '18000000/17460000/17452700/17452695/1440678b.jpg', '3840x2305'),
@@ -217,42 +227,6 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     changes: 'Resized 3500x2333 -> 1600x1066, WebP q80. Not cropped.',
     cropped: false,
     inPictureKey: 'nellimLake',
-  },
-  // /images/villas/nellim-commons.webp (File:Nellim.JPG, BishkekRocks, CC BY-SA 3.0) was
-  // deleted 26.9.2026: no page had used it since aeba35a, and the file was a 3:2 crop of a
-  // BY-SA photograph that was still publicly downloadable.
-  // Winter home hero. It is also the source of the site share card og-winter.jpg
-  // (scripts/og/harvest_heroes.mjs takes the live home hero), and a card is an
-  // adaptation, so the source may not be CC BY-SA (lv_permanent_rules §34.2).
-  // Vesa 2026-10-01 picked this frame from five candidates (A-E, comparison sheet
-  // rendered on the live page): two Arctic TreeHouse Hotel suites, nos. 36 and 37,
-  // on their stilts in snowy pine forest, Rovaniemi. The hotel is the collection's
-  // own property (villas.ts `arctic-treehouse-suite`) and the second card under the
-  // hero. Before: Lucien Schreiber's aurora over anonymous cabins (Pexels 31430640,
-  // 26.9.-1.10.), which Vesa read as an aurora picture, not a villa picture; that
-  // file was deleted with the swap. Before that: Nicolas Buffler, CC BY-SA, deleted 26.9.
-  // Place verified from the photographer's own series, not from the Pexels tags
-  // (which say Finland, Sweden, Oslo at once): 37131459, -467 and -469 of the same
-  // upload show the "Arctic TreeHouse Hotel" lettering on the lobby wall. Real
-  // photograph: a 16-frame series from one visit (station, Santa Claus Village
-  // signpost, lobby, suites), no generated detail at 100 %. No person, no logo in
-  // this frame; the suite numbers are building signage. Checked against every image
-  // in the network on 2026-10-01 (64x36 grey, nearest 33.2 > 12; same photographer's
-  // two other network photos are different subjects: transport Jätkänkynttilä
-  // 37143145, weddings bridge).
-  '/images/hero-winter-arctic-treehouse.webp': {
-    kind: 'pexels',
-    author: 'Mingyang LIU',
-    license: 'Pexels',
-    licenseUrl: 'https://www.pexels.com/license/',
-    sourceUrl: 'https://www.pexels.com/photo/modern-cabin-retreat-in-snowy-forest-37131465/',
-    sourceId: 'pexels-photo-37131465',
-    retrieved: '2026-10-01',
-    changes:
-      'Pexels 3840x2560 (uploaded 2026-04-17). Desktop: 16:9 crop (0,360)-(3840,2520), ' +
-      'resized to 2560x1440 and 1920x1080. Phone: crop (270,460)-(3570,2560) resized to ' +
-      '1600x1018. WebP q80 + AVIF q50, no sharpening or softening.',
-    cropped: true,
   },
 
   // ── Page heroes of /suites, /about, /destinations, /private-inquiry, winter + summer ──
@@ -532,6 +506,33 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
     retrieved: '2026-10-01',
     changes: 'Resized 3648x2736 -> 2000x1500, WebP q80. Not cropped (sha1 a557561a).',
     cropped: false,
+  },
+
+  // ── Vain jakokorteissa (scripts/routes.json): sivun omat kuvat ovat CC BY-SA, eikä niistä saa tehdä muunnelmaa. Samat tiedostot ja kuitit kuin laplandvibes.comissa ──
+  '/images/jako/inari-winter.webp': {
+    kind: 'commons', author: 'Tomi Knuutila', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://www.flickr.com/photos/10164012@N00/15225063114', sourceId: 'Flickr 15225063114',
+    taken: '2014-11-21', retrieved: '2026-12-25', changes: 'Resized 2048x1360 -> 1600x1063, WebP.', cropped: false,
+  },
+  '/images/jako/levi-winter.webp': {
+    kind: 'commons', author: 'Clint Budd', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Utterly_peaceful_-_E_X_P_L_O_R_E_D_-_Flickr_-_Clint_Budd.jpg', sourceId: 'File:Utterly peaceful - E X P L O R E D - Flickr - Clint Budd.jpg',
+    taken: '2018-02-07', retrieved: '2026-12-25', changes: 'Cropped 3672x4896 -> 3672x2066, resized to 1800x1012, WebP.', cropped: true,
+  },
+  '/images/jako/saariselka-summer.webp': {
+    kind: 'commons', author: 'Htm', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kaunisp%C3%A4%C3%A4_triangulation_tower_3.jpg', sourceId: 'File:Kaunispää triangulation tower 3.jpg',
+    taken: '2016-07-18', retrieved: '2026-12-25', changes: 'Resized 3990x2660 -> 1800x1200, WebP.', cropped: true,
+  },
+  '/images/jako/yllas-winter.webp': {
+    kind: 'commons', author: 'Antti T. Nissinen', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://www.flickr.com/photos/veisto/414997180', sourceId: 'Flickr 414997180',
+    taken: '2007-03-03', retrieved: '2026-12-25', changes: 'Resized 2592x1944 -> 1800x1350, WebP.', cropped: true,
+  },
+  '/images/jako/yllas-summer.webp': {
+    kind: 'commons', author: 'Ninara', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',
+    sourceUrl: 'https://commons.wikimedia.org/wiki/File:%C3%84k%C3%A4slompolo,_Lapland_(42976402340).jpg', sourceId: 'File:Äkäslompolo, Lapland (42976402340).jpg',
+    taken: '2018-06-02', retrieved: '2026-12-25', changes: 'Cropped 3052x1965 -> 3052x1717, resized to 1800x1012, WebP.', cropped: true,
   },
 
   // ── Retkisivun yläosan video ja sen kuva ──

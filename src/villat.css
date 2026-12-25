@@ -15,7 +15,8 @@
   --lx-teksti: #E1E9F5;
   --lx-sivu: #B9C8DF;
   --lx-linkki: #D5E5FB;
-  --lx-ruusu: #F9A8D4;
+  --lx-ruusu: #F9A8D4;   /* vain nuolet, viivat ja kohdistuskehys */
+  --lx-nimi: #A9CDFB;    /* pienet nimilaput: 8,4:1 kortilla. Pinkki pieni teksti ei riitä tummalla. */
 }
 
 body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--font-body); font-weight: 450; }
@@ -60,6 +61,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx .ev-jako-kuva { background: var(--lx-uoma); }
 .lx .ev-kortti h3 { color: var(--lx-otsikko); }
 .lx .ev-kortti p { color: var(--lx-teksti); }
+.lx .ev-kortti .lx-huvila-paikka { color: var(--lx-nimi); }
 
 /* Osion otsikko puhelimella vasemmassa reunassa kuten teksti sen alla (SAANNOT 94) */
 @media (max-width: 1023.98px) {
@@ -74,13 +76,13 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
   .lx .ev-ots:has(> .ev-ots-oikea):has(.ev-ots-johdanto) h2 { grid-column: 1 / -1; }
 }
 @media (max-width: 639.98px) {
-  :root { --ev-vali: 50px; }
+  :root { --ev-vali: 44px; }
   .lx .ev-ots { margin-bottom: 20px; }
   .lx .ev-ots-oikea { display: none; }
 }
 .lx-puhelimen-nappi { width: 100%; margin-top: 16px; }
 @media (min-width: 640px) { .lx .lx-puhelimen-nappi { display: none; } }
-.lx .ev-ots h2 { text-wrap: pretty; }
+.lx .ev-ots h2 { text-wrap: balance; }
 
 /* ── Alasivun yläosa: puhelimella kuva ylhäällä ja teksti alla, tietokoneella teksti vasemmalla ja kuva oikealla samassa kortissa ── */
 .lx-hero { position: relative; padding-top: 67px; background: var(--lx-yo); font-family: var(--font-body); color: var(--lx-teksti); }
@@ -117,14 +119,15 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 @media (min-width: 1440px) { .lx-levy { padding-inline: 56px; } }
 
 /* ── Etusivun yläosa: kuva koko ruudun levyisenä, teksti sen vasemmassa reunassa (SAANNOT 113, 117, 122) ── */
-.lx-hero--iso .lx-hero-kuva { height: clamp(260px, 43svh, 380px); margin-inline: 0; }
+.lx-hero--iso .lx-hero-kuva { height: clamp(250px, 38svh, 340px); margin-inline: 0; }
 .lx-hero--iso .lx-levy { padding-bottom: 12px; }
 .lx-hero--iso .lx-levy h1 { font-size: clamp(34px, 9.6vw, 48px); }
 @media (min-width: 640px) { .lx-hero--iso .lx-hero-kuva { height: 440px; } .lx-hero--iso .lx-levy h1 { font-size: 56px; } .lx-hero--iso .lx-teko > .ev-nappi { min-width: 210px; } }
 @media (min-width: 1024px) {
   .lx-hero--iso { display: grid; align-items: center; min-height: min(760px, calc(100svh - 60px)); overflow: hidden; background: var(--lx-yo); }
-  .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0; height: auto; order: 0; -webkit-mask-image: linear-gradient(#000 calc(100% - 170px), transparent); mask-image: linear-gradient(#000 calc(100% - 170px), transparent); }
-  .lx-hero--iso .lx-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(6 14 34 / .92) 0%, rgb(6 14 34 / .80) 28%, rgb(6 14 34 / .44) 50%, rgb(6 14 34 / .10) 70%, transparent 100%); }
+  .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0; height: auto; order: 0; background: none; -webkit-mask-image: linear-gradient(#000 calc(100% - 170px), transparent); mask-image: linear-gradient(#000 calc(100% - 170px), transparent); }
+  /* Kuva alkaa tekstin takaa häipyen, jotta sen aihe on tekstin oikealla puolella. */
+  .lx-hero--iso .lx-hero-kuva img { left: auto; right: 0; width: 78%; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .34) 22%, #000 48%); mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .34) 22%, #000 48%); }
   .lx-hero--iso .lx-levy { min-height: 0; max-width: 700px; padding: 48px 0 120px; }
   .lx-hero--iso .lx-levy h1 { font-size: clamp(54px, 5vw, 78px); line-height: 1.03; }
   .lx-hero--iso .lx-johdanto { max-width: 48ch; font-size: 19px; color: #F1F6FC; }
@@ -135,8 +138,9 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 @media (min-width: 1680px) {
   .lx-alku { position: relative; overflow: hidden; background: var(--lx-yo); }
   .lx-alku .lx-hero--iso { position: static; min-height: 830px; background: none; overflow: visible; }
-  .lx-alku .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0 0 auto 0; height: 1120px; -webkit-mask-image: linear-gradient(#000 0, #000 62%, rgb(0 0 0 / .5) 78%, rgb(0 0 0 / .2) 90%, transparent 100%); mask-image: linear-gradient(#000 0, #000 62%, rgb(0 0 0 / .5) 78%, rgb(0 0 0 / .2) 90%, transparent 100%); }
-  .lx-alku .lx-hero--iso .lx-hero-kuva::after { background: linear-gradient(180deg, transparent 58%, rgb(10 22 48 / .72) 82%, rgb(10 22 48 / .9) 100%), linear-gradient(90deg, rgb(6 14 34 / .90) 0%, rgb(6 14 34 / .76) 28%, rgb(6 14 34 / .40) 48%, rgb(6 14 34 / .08) 66%, transparent 100%); }
+  .lx-alku .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0 0 auto 0; height: 1010px; -webkit-mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); }
+  .lx-alku .lx-hero--iso .lx-hero-kuva img { width: 84%; }
+  .lx-alku .lx-hero--iso .lx-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgb(10 22 48 / .62) 87%, rgb(10 22 48 / .9) 100%); }
   .lx-alku .lx-hero--iso .ev-sisus { position: relative; z-index: 1; }
   .lx-alku .lx-hero--iso .lx-levy { gap: 24px; max-width: 880px; padding: 64px 0 96px; }
   .lx-alku .lx-hero--iso .lx-levy h1 { font-size: clamp(76px, 3.6vw, 94px); }
@@ -160,7 +164,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-koko::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: 20px; }
 .lx-koko:focus-visible { outline: none; }
 .lx-koko:focus-visible::after { outline: 3px solid var(--lx-ruusu); outline-offset: -4px; }
-.lx-huvila-paikka { font-size: 15px; font-weight: 650; color: var(--lx-ruusu); }
+.lx-huvila-paikka { font-size: 15px; font-weight: 650; color: var(--lx-nimi); }
 .lx-huvila .ev-kortti-sisus > p:not(.lx-huvila-paikka) { font-size: 16px; line-height: 1.5; }
 .lx-huvila .lx-ruudut { margin-top: auto; }
 .lx-huvila-napit { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin-top: 4px; }
@@ -261,7 +265,8 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 @media (max-width: 639.98px) {
   .lx-kohteet .ev-kortti { display: grid; grid-template-columns: 122px minmax(0, 1fr); border-radius: 18px; }
   .lx-kohteet .ev-kortti-kuva { aspect-ratio: auto; }
-  .lx-kohteet .ev-kortti-sisus { gap: 5px; padding: 11px 14px 7px; }
+  .lx-kohteet .ev-kortti-sisus { gap: 3px; padding: 9px 14px 5px; }
+  .lx-kohteet .lx-ruudut > div { padding: 3px 0 4px; }
   .lx-kohteet .ev-kortti-sisus > :is(p, .ev-linkki) { display: none; }
 }
 @media (min-width: 640px) and (max-width: 1279.98px) {
@@ -278,8 +283,9 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-viikot { display: grid; grid-auto-flow: column; grid-auto-columns: min(86vw, 420px); gap: var(--ev-rako); margin: 0 calc(-1 * var(--ev-reuna)); padding: 4px var(--ev-reuna) 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--ev-reuna); list-style: none; scrollbar-width: thin; scrollbar-color: var(--lx-viiva-valo) transparent; }
 .lx-viikot > li { scroll-snap-align: start; }
 .lx-viikot .ev-kortti-sisus { gap: 11px; }
+@media (max-width: 1023.98px) { .lx-viikot .ev-kortti-kuva { aspect-ratio: 16 / 9; } }
 .lx-viikot h3 { font-size: 21px; line-height: 1.2; }
-.lx-viikko-kausi { font-size: 15px !important; font-weight: 650; color: var(--lx-ruusu) !important; }
+.lx-viikko-kausi { font-size: 15px !important; font-weight: 650; color: var(--lx-nimi) !important; }
 .lx-viikko-rivit { margin: auto 0 0; padding: 0; list-style: none; border-top: 1px solid var(--lx-viiva); }
 .lx-viikko-rivit > li { border-bottom: 1px solid var(--lx-viiva); }
 .lx-viikko-rivit > li:last-child { border-bottom: 0; }
@@ -327,7 +333,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-rivit > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; padding: 13px 0; border-top: 1px solid var(--lx-viiva); }
 .lx-rivit > div:first-child { border-top: 0; padding-top: 0; }
 .lx-rivit > div:last-child { padding-bottom: 0; }
-.lx-rivit dt { font-size: 15px; font-weight: 700; line-height: 1.35; color: var(--lx-ruusu); }
+.lx-rivit dt { font-size: 15px; font-weight: 700; line-height: 1.35; color: var(--lx-nimi); }
 .lx-rivit dd { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--lx-teksti); }
 .lx-rivit small { display: block; margin-top: 3px; font-size: 14px; line-height: 1.45; color: var(--lx-sivu); }
 
@@ -336,7 +342,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-valotaulu th, .lx-valotaulu td { padding: 11px 4px; text-align: center; }
 .lx-valotaulu :is(th, td):first-child { padding-left: 0; text-align: left; }
 .lx-valotaulu :is(th, td):last-child { padding-right: 0; }
-.lx-valotaulu thead th { padding-top: 0; font-size: 14.5px; font-weight: 700; line-height: 1.3; color: var(--lx-ruusu); }
+.lx-valotaulu thead th { padding-top: 0; font-size: 14.5px; font-weight: 700; line-height: 1.3; color: var(--lx-nimi); }
 .lx-valotaulu tbody tr { border-top: 1px solid var(--lx-viiva); }
 .lx-valotaulu tbody th { font-size: 16.5px; font-weight: 740; line-height: 1.25; }
 .lx-valotaulu tbody th a { display: inline-flex; align-items: center; min-height: 32px; color: #fff; text-decoration: underline; text-decoration-color: var(--lx-viiva-valo); text-underline-offset: 4px; }
@@ -471,14 +477,13 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-mainospaikka > p { margin-bottom: 8px; font-size: 14.5px; line-height: 1.4; color: var(--lx-sivu); }
 .lx-mainospaikka b { margin-right: 6px; color: #fff; }
 .lx .lvap { margin: 0; }
-/* Arctic Housen neljä tietoa kahdessa palstassa, joiden leveys tulee tekstistä: puhelimella tasalevyiset palstat menivät päällekkäin. */
-@media (max-width: 639.98px) { .lx-arctic section ul { grid-template-columns: auto auto; justify-content: space-between; } }
-@media (max-width: 379.98px) { .lx-arctic section ul { grid-template-columns: minmax(0, 1fr); } }
+/* Arctic Housen neljä tietoa allekkain puhelimella: kahdessa palstassa ne menivät päällekkäin (Isäntä myös valokuvaaja, Koko loma hoidettuna). */
+@media (max-width: 479.98px) { .lx-arctic section ul { grid-template-columns: minmax(0, 1fr); } }
 .lx-mokit { display: grid; gap: var(--ev-rako); }
 .lx-mokit > * { min-width: 0; }
 .lx-mokkimainos { gap: 11px; padding: 18px 18px 20px; }
 .lx-mokkimainos-yla { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-.lx-mokkimainos-yla p { font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--lx-ruusu); }
+.lx .lx-mokkimainos-yla p { font-size: 14px; font-weight: 700; line-height: 1.35; color: var(--lx-nimi); }
 .lx-mokkimainos-yla img { flex: none; width: 132px; height: auto; padding: 8px 12px; border-radius: 12px; background: #fff; }
 .lx .lx-mokkimainos h3 { font-size: 23px; font-weight: 740; line-height: 1.18; letter-spacing: -.02em; text-wrap: balance; }
 .lx-mokkimainos > .ev-nappi { margin-top: 5px; }
@@ -499,7 +504,8 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 }
 
 /* ── Verkoston kortit ── */
-@media (max-width: 639.98px) { .lx-verkosto .ev-kortti-teksti { padding: 11px 12px 13px; } .lx-verkosto .ev-kortti p { font-size: 15px; } }
+/* Puhelimella pienissä laatoissa on kuva ja nimi, kuten verkoston etusivulla. */
+@media (max-width: 639.98px) { .lx-verkosto .ev-kortti-teksti { justify-content: center; padding: 10px 12px; } .lx-verkosto .ev-kortti-teksti > :is(p, .ev-linkki) { display: none; } }
 
 /* ── Kuvien tekijät ja kumppanilinkkien lause sivun lopussa (SAANNOT 63, 121) ── */
 .lx-loppu { padding-block: 8px 30px; background: var(--lx-loppu-pohja, var(--lx-yo)); }

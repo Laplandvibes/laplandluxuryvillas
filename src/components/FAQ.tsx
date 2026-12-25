@@ -337,18 +337,18 @@ export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
 }
 
 const OTSIKKO: Record<Lang, string> = {
-  en: 'Questions before you stay',
-  fi: 'Kysymyksiä ennen oleskelua',
-  de: 'Fragen vor Ihrem Aufenthalt',
-  ja: 'ご滞在前のよくある質問',
-  es: 'Preguntas antes de su estancia',
-  'pt-BR': 'Perguntas antes da sua estadia',
-  'zh-CN': '入住前的常见问题',
-  ko: '머무시기 전 자주 묻는 질문',
-  fr: 'Questions avant votre séjour',
-  it: 'Domande prima del soggiorno',
-  nl: 'Vragen voor uw verblijf',
-  sv: 'Frågor inför din vistelse',
+  en: 'Common questions before you book',
+  fi: 'Usein kysyttyä ennen varausta',
+  de: 'Häufige Fragen vor der Buchung',
+  ja: 'ご予約前によくあるご質問',
+  es: 'Preguntas frecuentes antes de reservar',
+  'pt-BR': 'Perguntas frequentes antes de reservar',
+  'zh-CN': '预订前的常见问题',
+  ko: '예약 전에 자주 묻는 질문',
+  fr: 'Questions fréquentes avant de réserver',
+  it: 'Domande frequenti prima di prenotare',
+  nl: 'Veelgestelde vragen voordat u boekt',
+  sv: 'Vanliga frågor före bokningen',
 }
 
 export default function FAQ({ yla, ala }: { yla: Vari; ala: Vari }) {

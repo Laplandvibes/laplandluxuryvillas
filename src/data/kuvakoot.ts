@@ -1,4 +1,4 @@
-/** Kuvan alkuperäinen leveys. Näistä on myös 480 ja 960 px:n versiot. Tiedoston tekee scripts/kuvakoot.py, älä muokkaa käsin. */
+/** Kuvan alkuperäinen leveys. Näistä on myös 480, 960 ja 1600 px:n versiot, jos kuva on leveämpi. Tiedoston tekee scripts/kuvakoot.py, älä muokkaa käsin. */
 export const LEVEYDET: Record<string, number> = {
   'band-midnight-sun': 2400,
   'commons/hero-about-summer': 1600,
@@ -21,6 +21,8 @@ export const LEVEYDET: Record<string, number> = {
   'hero-about-levi-chalet': 2560,
   'hero-experiences-poster': 1920,
   'hero-midnight-sun-tana': 2000,
+  'hero-summer-inari': 2400,
+  'hero-winter-aurora-village': 2560,
   'levi-revontulet': 1920,
   'midnight-sun/fell': 1200,
   'midnight-sun/glass': 1200,
