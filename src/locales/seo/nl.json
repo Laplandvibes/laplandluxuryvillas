@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Luxe villa's in Lapland, privéverblijven met noorderlicht",
-    "description": "Privévilla’s en suites in Lapland. Cabins met glazen dak, designsuites onder het noorderlicht en een appartement in Ylläs. U boekt direct bij het verblijf.",
+    "description": "Privévilla’s en suites in Lapland. Hutten met glazen dak, designsuites onder het noorderlicht en een appartement in Ylläs. U boekt direct bij het verblijf.",
     "h1": "Luxe villa's in Lapland"
   },
   "/about": {
@@ -26,7 +26,7 @@
   },
   "/destinations/inari": {
     "title": "Inari, luxe villa’s en suites in Fins Lapland",
-    "description": "Onze noordelijkste bestemming. De cabins met glazen dak op onze lijst staan in Ivalo en Nellim. Hier vindt u ook het Inarimeer en de Samische cultuur.",
+    "description": "Onze noordelijkste bestemming. De hutten met glazen dak op onze lijst staan in Ivalo en Nellim. Hier vindt u ook het Inarimeer en de Samische cultuur.",
     "h1": "Inari, luxe villa’s en suites",
     "h2": {
       "sijainti": "Hoe ver noordelijk, en hoe u er komt",
@@ -62,7 +62,7 @@
   },
   "/destinations/saariselka": {
     "title": "Saariselkä, luxe villa’s en suites in Fins Lapland",
-    "description": "Suites en cabins met glazen dak naast nationaal park Urho Kekkonen. Star Arctic ligt op de berg Kaunispää en Kakslauttanen ten zuiden van het dorp.",
+    "description": "Suites en hutten met glazen dak naast nationaal park Urho Kekkonen. Star Arctic ligt op de berg Kaunispää en Kakslauttanen ten zuiden van het dorp.",
     "h1": "Saariselkä, luxe villa’s en suites",
     "h2": {
       "sijainti": "Hoe ver noordelijk, en hoe u er komt",
@@ -126,7 +126,7 @@
   },
   "/suites": {
     "title": "Designsuites in Lapland. Glazen dak en noorderlicht",
-    "description": "Suites en cabins met glazen dak in Lapland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut en Aurora Village. U boekt direct bij het verblijf.",
+    "description": "Suites en hutten met glazen dak in Lapland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut en Aurora Village. U boekt direct bij het verblijf.",
     "h1": "Designsuites in Lapland"
   },
   "/terms": {
@@ -135,14 +135,14 @@
     "h1": "Gebruiksvoorwaarden"
   },
   "/villas": {
-    "title": "Luxe villa’s in Finland. Suites en cabins met glazen dak",
-    "description": "Privéverblijven in Fins Lapland, van cabins met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs.",
+    "title": "Luxe villa’s in Finland. Suites en hutten met glazen dak",
+    "description": "Privéverblijven in Fins Lapland, van hutten met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs.",
     "h1": "Luxe villa’s in Finland"
   },
   "/villas/apukka-resort-aurora-cabin": {
-    "title": "Apukka Resort Aurora Cabin, glazen iglo in Rovaniemi",
+    "title": "Apukka Resort Aurora Cabins, glazen iglo in Rovaniemi",
     "description": "Apukka Resort, Rovaniemi. Een glazen iglo met eigen badkamer en verwarmd glazen dak. De husky’s en rendieren zijn op hetzelfde terrein.",
-    "h1": "Apukka Aurora Cabin",
+    "h1": "Apukka Aurora Cabins",
     "h2": {
       "tiedot": "Belangrijkste gegevens",
       "kysy": "Vraag naar villa’s in Rovaniemi",
@@ -160,9 +160,9 @@
     }
   },
   "/villas/aurora-village-glass-cabin": {
-    "title": "Aurora Village Ivalo, glazen cabin in Inari",
-    "description": "Aurora Village Ivalo, Inari. Een cabin met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven. Het ontbijt is inbegrepen.",
-    "h1": "Aurora Village Glass Cabin",
+    "title": "Aurora Village Ivalo, hut met glazen dak in Inari",
+    "description": "Aurora Village Ivalo, Inari. Een hut met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven. Het ontbijt is inbegrepen.",
+    "h1": "Aurora Village Glass Cabins",
     "h2": {
       "tiedot": "Belangrijkste gegevens",
       "kysy": "Vraag naar villa’s in Inari",
@@ -210,9 +210,9 @@
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
-    "title": "Wilderness Hotel Nellim Aurora Cabin, glazen cabin in Inari",
-    "description": "Wilderness Hotel Nellim, Inari. Een cabin met glazen dak in het dorp Nellim, bij het Inarimeer. Het winterseizoen loopt van eind november tot begin april.",
-    "h1": "Nellim Aurora Cabin",
+    "title": "Nellim Aurora Cabins, hut met glazen dak in Inari",
+    "description": "Wilderness Hotel Nellim, Inari. Een hut met glazen dak in het dorp Nellim, bij het Inarimeer. Het winterseizoen loopt van eind november tot begin april.",
+    "h1": "Nellim Aurora Cabins",
     "h2": {
       "tiedot": "Belangrijkste gegevens",
       "kysy": "Vraag naar villa’s in Inari",

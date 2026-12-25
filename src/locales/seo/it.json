@@ -140,9 +140,9 @@
     "h1": "Ville di lusso in Finlandia"
   },
   "/villas/apukka-resort-aurora-cabin": {
-    "title": "Apukka Resort Aurora Cabin, igloo di vetro a Rovaniemi",
+    "title": "Apukka Resort Aurora Cabins, igloo di vetro a Rovaniemi",
     "description": "Apukka Resort, Rovaniemi. Un igloo di vetro con bagno privato e tetto di vetro riscaldato. Gli husky e le renne sono nello stesso resort.",
-    "h1": "Apukka Aurora Cabin",
+    "h1": "Apukka Aurora Cabins",
     "h2": {
       "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Rovaniemi",
@@ -162,7 +162,7 @@
   "/villas/aurora-village-glass-cabin": {
     "title": "Aurora Village Ivalo, chalet con tetto di vetro a Inari",
     "description": "Aurora Village Ivalo, Inari. Uno chalet con tetto di vetro a Ivalo, a circa 15 minuti d’auto dall’aeroporto. La colazione è inclusa.",
-    "h1": "Aurora Village Glass Cabin",
+    "h1": "Aurora Village Glass Cabins",
     "h2": {
       "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Inari",
@@ -210,9 +210,9 @@
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
-    "title": "Nellim Aurora Cabin, chalet con tetto di vetro a Inari",
+    "title": "Nellim Aurora Cabins, chalet con tetto di vetro a Inari",
     "description": "Wilderness Hotel Nellim, Inari. Chalet con tetto di vetro a Nellim, vicino al lago Inari. La stagione invernale va da fine novembre a inizio aprile.",
-    "h1": "Nellim Aurora Cabin",
+    "h1": "Nellim Aurora Cabins",
     "h2": {
       "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Inari",

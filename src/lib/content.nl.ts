@@ -37,9 +37,9 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       ],
     },
     'aurora-village-glass-cabin': {
-      tagline: 'Een cabin met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven.',
+      tagline: 'Een hut met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven.',
       copy: [
-        'De cabin is 28 vierkante meter. Hij is bedoeld voor twee, maar er kunnen maximaal vier personen in. Het glazen dak wordt verwarmd, dus er blijft geen sneeuw op liggen. Er is een eigen badkamer met douche en er zijn verduisteringsgordijnen.',
+        'De hut is 28 vierkante meter. Hij is bedoeld voor twee, maar er kunnen maximaal vier personen in. Het glazen dak wordt verwarmd, dus er blijft geen sneeuw op liggen. Er is een eigen badkamer met douche en er zijn verduisteringsgordijnen.',
         'Het ontbijt is het hele jaar inbegrepen. Van 1 september tot 10 april is ook een driegangendiner inbegrepen. Van december tot maart is de minimumleeftijd 12 jaar. Een app laat weten wanneer het noorderlicht te zien is.',
       ],
       signature: [
@@ -67,7 +67,7 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       ],
     },
     'wilderness-hotel-nellim-aurora-bubble': {
-      tagline: 'Een cabin met glazen dak in het dorp Nellim, bij het Inarimeer.',
+      tagline: 'Een hut met glazen dak in het dorp Nellim, bij het Inarimeer.',
       copy: [
         'In de Aurora Cabin staat het bed onder een glazen dak dat uitkijkt op het noorden. Verwarming houdt het glas sneeuwvrij. Er zijn een tweepersoonsbed, een slaapbank en een eigen badkamer met douche.',
         'Het winterseizoen loopt van eind november tot begin april. Het hotel regelt excursies, waaraan kinderen vanaf vier jaar kunnen meedoen. Parkeren is gratis.',
@@ -150,7 +150,7 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
         'De verblijven op onze lijst liggen buiten het dorp. Aurora Village is in Ivalo en het Wilderness Hotel Nellim in het dorp Nellim. De afstanden zijn groot, dus u hebt een auto of een vooraf geboekte transfer nodig.',
       ],
       highlights: [
-        'De cabins met glazen dak van Aurora Village in Ivalo',
+        'De hutten met glazen dak van Aurora Village in Ivalo',
         'Wilderness Hotel Nellim in het dorp Nellim',
         'Siida, het Samische museum, met openluchtmuseum',
         'Het Inarimeer, meer dan 3.000 eilanden en rondvaarten in de zomer',

@@ -74,11 +74,11 @@ const nl: SiteCopy = {
     },
     villas: {
       title: 'Luxe villa’s in Finland',
-      lede: 'Hier vindt u cabins met glazen dak, suites en een appartement in Ylläs. Filter de lijst op soort verblijf. Weet u niet wat past? Geef uw data en het aantal personen door, dan doen we suggesties.',
+      lede: 'Hier vindt u hutten met glazen dak, suites en een appartement in Ylläs. Filter de lijst op soort verblijf. Weet u niet wat past? Geef uw data en het aantal personen door, dan doen we suggesties.',
     },
     suites: {
       title: 'Designsuites in Lapland',
-      lede: 'Suites en cabins met glazen dak die goed passen bij twee personen. In sommige is ook plaats voor twee kinderen. Controleer het aantal gasten op de pagina van het verblijf voordat u boekt.',
+      lede: 'Suites en hutten met glazen dak die goed passen bij twee personen. In sommige is ook plaats voor twee kinderen. Controleer het aantal gasten op de pagina van het verblijf voordat u boekt.',
     },
     destinations: {
       title: 'Waar overnachten in Lapland',
@@ -176,7 +176,7 @@ const nl: SiteCopy = {
       p1Pre: 'Op deze pagina staan twee soorten kamers. De ene is de ',
       designerSuite: 'designsuite',
       p1Mid: ', waar een groot raam of een glazen wand uitkijkt op bos of fjäll. De andere is de ',
-      glassRoof: 'cabin met glazen dak',
+      glassRoof: 'hut met glazen dak',
       p1Post: ', waar u de hemel direct vanuit bed ziet.',
     },
     inquiryTitle: 'Twee suites samen, of een privéverdieping?',
@@ -221,7 +221,7 @@ const nl: SiteCopy = {
       h2: 'Welke soorten villa’s er in de zomer zijn',
       lede: 'Deze vier voorbeelden helpen u kiezen in wat voor plek u wilt slapen. Vraag ons welke vrij zijn op uw data.',
       cards: [
-        { title: 'Cabin met glazen dak', copy: 'Het bed staat onder het glazen dak, met groen bos eromheen. Past goed bij twee personen.' },
+        { title: 'Hut met glazen dak', copy: 'Het bed staat onder het glazen dak, met groen bos eromheen. Past goed bij twee personen.' },
         { title: 'Blokhutvilla aan een meer', copy: 'U kunt de sauna stoken en zwemmen vanaf uw eigen oever. Geschikt voor een gezin of een groep vrienden.' },
         { title: 'Appartement aan de voet van een fjäll', copy: 'Wandelpaden beginnen in de buurt, en met een eigen keuken bespaart u geld. Een goede keuze als u elke dag naar buiten wilt.' },
         { title: 'Suite in het bos', copy: 'Een groot raam kijkt uit op het bos, en de hotelservice is dichtbij. Geschikt als u niet zelf wilt koken.' },
