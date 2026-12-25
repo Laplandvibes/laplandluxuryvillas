@@ -25,325 +25,325 @@ export interface VillaFaq {
 export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
   en: [
     {
-      q: 'What is a private aurora villa in Lapland?',
-      a: 'A private aurora villa is a stand-alone luxury residence in Finnish Lapland, built so you can watch the Northern Lights from your own space, usually through a glass roof, glass walls or large panoramic windows. Unlike a hotel room, the villa is yours alone for the stay, and it is often set away from light pollution so the aurora is easier to see on a clear night.',
+      q: 'What is an aurora villa?',
+      a: 'It is a cabin or suite where you can see the sky from indoors. Some have a glass roof above the bed, others a large window or glass wall. Some are separate cabins and some are hotel suites, so check before you book.',
     },
     {
-      q: 'What is included in a luxury Lapland villa?',
-      a: 'It varies by property, but our collection typically features a private sauna, a hot tub or outdoor jacuzzi, a fully equipped kitchen and a fireplace or wood stove. Several villas can arrange a private chef, daily housekeeping, firewood and grocery pre-stocking. Aurora wake-up alerts, where offered, notify you when the lights appear. Exact inclusions are set by each property, so check its own page or ask it directly.',
+      q: 'What is included in the price?',
+      a: 'It varies. Breakfast is included at Arctic TreeHouse, Aurora Village and Levin Iglut, for example. Only some of the rooms have their own sauna. Airport transfers often cost extra, so ask about them.',
     },
     {
-      q: 'How many guests do Lapland luxury villas sleep?',
-      a: 'Capacity ranges across the collection. Glass igloos and design suites usually suit two guests, while lakeside log estates and larger chalets sleep a family or a small group. Each villa page lists its sleeping capacity and bedroom layout, and if you tell us how many of you there are we will suggest which ones fit.',
+      q: 'How many people can stay in one villa?',
+      a: 'Glass-roof cabins usually take two to four people. The Kelo-Glass Igloo takes six and the largest apartments at Saaga take eight. Each page shows the number of guests.',
     },
     {
-      q: 'When is the best season for a luxury aurora villa stay?',
-      a: 'The aurora season in Lapland runs from roughly late August to early April, when the nights are dark enough. Activity is strongest and snow most reliable from December to March. For the Midnight Sun and bright, mild nights instead of the aurora, visit from June to July. The right window depends on whether you are travelling for the Northern Lights, snow activities or the polar summer.',
+      q: 'When is the best time to see the aurora?',
+      a: 'The aurora season runs from late August to early April, when the nights are dark. In Lapland the aurora peaks at around 11.30 pm. The sky has to be clear. You cannot see it in summer, because the nights are light.',
     },
     {
-      q: 'Do luxury villas offer private guides and transfers?',
-      a: 'Many do. Several of the properties arrange private airport transfers from Rovaniemi, Kittilä or Ivalo, and private guides for aurora hunting, husky and reindeer experiences and snowmobiling, through their own operators. We do not arrange or confirm any of it ourselves. Ask the property directly, or ask us and we will tell you who runs it.',
+      q: 'Can the property arrange transfers and trips?',
+      a: 'Often, yes. Apukka, Star Arctic and the Nellim hotel run their own trips. Arctic TreeHouse arranges airport transfers for an extra charge. Book them when you book your room, because places fill up around Christmas and the winter holidays.',
     },
     {
-      q: 'How do I book, and how are rates quoted?',
-      a: 'You book with the property, never with us. Where a villa has a public booking page we link straight to it and the rate is shown there. Where no rate is published, you contact the property and it quotes you itself. We are not a booking agency: we take no payments, hold no availability and confirm nothing on your behalf.',
+      q: 'How do I book?',
+      a: 'You book directly with the property or on its booking page. The link is on each page. We do not take payments and cannot confirm a booking. We are happy to help you choose.',
     },
   ],
 
   fi: [
     {
-      q: 'Mikä on yksityinen revontulihuvila Lapissa?',
-      a: 'Yksityinen revontulihuvila on erillinen luksusasunto Suomen Lapissa, rakennettu niin että revontulia voi katsella omasta rauhasta, yleensä lasikaton, lasiseinien tai suurten panoraamaikkunoiden läpi. Toisin kuin hotellihuone, huvila on vain sinun käytössäsi koko oleskelun ajan, ja se sijaitsee usein kaukana valosaasteesta, joten revontulet erottuvat kirkkaana yönä helpommin.',
+      q: 'Mikä revontulihuvila on?',
+      a: 'Se on mökki tai sviitti, josta näet taivaan sisältä. Osassa on lasikatto sängyn yllä, osassa iso ikkuna tai lasiseinä. Osa on erillisiä mökkejä ja osa hotellin sviittejä, joten tarkista se ennen varaamista.',
     },
     {
-      q: 'Mitä luksushuvilaan Lapissa kuuluu?',
-      a: 'Sisältö vaihtelee kohteittain, mutta kokoelmassamme on tyypillisesti oma sauna, palju tai ulkoporeallas, täysin varusteltu keittiö sekä takka tai puuhella. Useat huvilat voivat järjestää yksityiskokin, päivittäisen siivouksen, polttopuut sekä ruokaostokset valmiiksi. Revontuliherätys, kun se on tarjolla, ilmoittaa kun revontulet ilmestyvät. Tarkat sisällöt määrittelee kukin kohde itse, joten tarkista ne kohteen omilta sivuilta tai kysy suoraan siltä.',
+      q: 'Mitä hintaan kuuluu?',
+      a: 'Se vaihtelee paikoittain. Aamiainen kuuluu hintaan esimerkiksi Arctic TreeHousessa, Aurora Villagessa ja Levin Igluissa. Oma sauna on vain osassa huoneita. Lentokenttäkuljetus maksetaan usein erikseen, joten kysy siitä.',
     },
     {
-      q: 'Kuinka monelle vieraalle Lapin luksushuvilat on mitoitettu?',
-      a: 'Majoituskapasiteetti vaihtelee kokoelmassa. Lasi-iglut ja design-sviitit sopivat yleensä kahdelle, kun taas järvenrantaiset hirsikartanot ja suuremmat huvilat majoittavat perheen tai pienen ryhmän. Jokaisen huvilan sivulla on majoituskapasiteetti ja makuuhuonejärjestely, ja kerro montako teitä on, niin ehdotamme mitkä sopivat.',
+      q: 'Montako henkilöä huvilaan mahtuu?',
+      a: 'Lasikattoisiin mökkeihin mahtuu yleensä kahdesta neljään. Kelo-Glass Iglooseen mahtuu kuusi ja Saagan suurimpiin huoneistoihin kahdeksan. Henkilömäärä näkyy jokaisen majoituksen sivulla.',
     },
     {
-      q: 'Mikä on paras vuodenaika luksusrevontulihuvilan vierailulle?',
-      a: 'Revontulikausi Lapissa kestää suunnilleen elokuun lopusta huhtikuun alkuun, kun yöt ovat riittävän pimeitä. Aktiivisuus on voimakkainta ja lumitilanne varmin joulukuusta maaliskuuhun. Keskiyön aurinkoa ja vaaleita, leutoja öitä revontulien sijaan voi kokea kesä–heinäkuussa. Sopiva ajankohta riippuu siitä, matkustatteko revontulien, lumiaktiviteettien vai napakesän vuoksi.',
+      q: 'Milloin revontulia näkee parhaiten?',
+      a: 'Revontulikausi kestää elokuun lopusta huhtikuun alkuun, kun yöt ovat pimeitä. Lapissa revontulia näkyy eniten kello 23.30 aikaan. Taivaan pitää olla selkeä. Kesällä revontulia ei näe, koska yöt ovat valoisia.',
     },
     {
-      q: 'Tarjoavatko luksushuvilat yksityisoppaita ja kuljetuksia?',
-      a: 'Monet tarjoavat. Useat kohteet järjestävät yksityiset lentokenttäkuljetukset Rovaniemeltä, Kittilästä tai Ivalosta sekä yksityisoppaat revontuliretkille, husky- ja poroelämyksiin ja moottorikelkkailuun oman operaattorinsa kautta. Me emme järjestä emmekä vahvista näitä. Kysy suoraan kohteelta, tai kysy meiltä, niin kerromme kuka ne hoitaa.',
+      q: 'Saako majoituksesta kuljetuksen ja retkiä?',
+      a: 'Usein saa. Apukalla, Star Arcticilla ja Nellimin hotellilla on omia retkiä. Arctic TreeHouse järjestää lentokenttäkuljetuksia lisämaksusta. Varaa ne samalla kun varaat huoneen, sillä joulun ja talvilomien aikaan paikat täyttyvät.',
     },
     {
-      q: 'Miten varaan, ja miten hinnat ilmoitetaan?',
-      a: 'Varaus tehdään aina kohteen kanssa, ei meidän kanssamme. Kun huvilalla on julkinen varaussivu, linkitämme suoraan sinne ja hinta näkyy siellä. Kun julkista hintaa ei ole, otat yhteyttä kohteeseen ja se hinnoittelee itse. Emme ole varaustoimisto: emme ota maksuja, emme pidä saatavuutta emmekä vahvista mitään puolestasi.',
+      q: 'Miten varaan?',
+      a: 'Varaat suoraan majoituspaikasta tai sen varaussivulta. Linkki on jokaisen majoituksen sivulla. Me emme ota maksuja emmekä voi vahvistaa varausta. Autamme mielellämme valinnassa.',
     },
   ],
 
   de: [
     {
-      q: 'Was ist eine private Polarlicht-Villa in Lappland?',
-      a: 'Eine private Polarlicht-Villa ist eine eigenständige Luxusresidenz in Finnisch-Lappland, die darauf ausgelegt ist, die Nordlichter aus dem eigenen Rückzugsort zu beobachten, meist durch ein Glasdach, Glaswände oder große Panoramafenster. Anders als ein Hotelzimmer gehört die Villa während des Aufenthalts allein Ihnen und liegt oft abseits von Lichtverschmutzung, sodass das Polarlicht in einer klaren Nacht leichter zu sehen ist.',
+      q: 'Was ist eine Polarlicht-Villa?',
+      a: 'Eine Hütte oder Suite, aus der Sie den Himmel von innen sehen. Manche haben ein Glasdach über dem Bett, andere ein großes Fenster oder eine Glaswand. Manche sind freistehende Hütten, andere Hotelsuiten, prüfen Sie das also vor der Buchung.',
     },
     {
-      q: 'Was ist in einer Luxusvilla in Lappland enthalten?',
-      a: 'Das hängt vom Objekt ab, doch unsere Sammlung bietet in der Regel eine private Sauna, einen Hot Tub oder Außen-Whirlpool, eine voll ausgestattete Küche sowie einen Kamin oder Holzofen. Mehrere Villen können einen Privatkoch, tägliche Reinigung, Brennholz und einen vorab gefüllten Lebensmittelvorrat arrangieren. Eine Polarlicht-Weckfunktion benachrichtigt Sie, sofern angeboten, wenn die Lichter erscheinen. Die genauen Leistungen legt jedes Haus selbst fest, prüfen Sie also dessen eigene Seite oder fragen Sie dort direkt nach.',
+      q: 'Was ist im Preis enthalten?',
+      a: 'Das ist unterschiedlich. Das Frühstück ist zum Beispiel im Arctic TreeHouse, im Aurora Village und bei Levin Iglut inklusive. Eine eigene Sauna haben nur manche Zimmer. Der Flughafentransfer kostet oft extra, fragen Sie danach.',
     },
     {
-      q: 'Für wie viele Gäste sind die Luxusvillen in Lappland ausgelegt?',
-      a: 'Die Kapazität variiert innerhalb der Sammlung. Glas-Iglus und Design-Suiten eignen sich meist für zwei Gäste, während Blockhaus-Anwesen am See und größere Chalets eine Familie oder kleine Gruppe beherbergen. Auf jeder Villenseite sind Belegung und Schlafzimmeraufteilung angegeben, und wenn Sie uns Ihre Gruppengröße nennen, schlagen wir passende Häuser vor.',
+      q: 'Für wie viele Personen ist eine Villa gedacht?',
+      a: 'In Hütten mit Glasdach passen meist zwei bis vier Personen. Das Kelo-Glass Igloo bietet Platz für sechs, die größten Apartments im Saaga für acht. Die Personenzahl steht auf der Seite jeder Unterkunft.',
     },
     {
-      q: 'Wann ist die beste Saison für einen Aufenthalt in einer Luxus-Polarlicht-Villa?',
-      a: 'Die Polarlichtsaison in Lappland reicht etwa von Ende August bis Anfang April, wenn die Nächte dunkel genug sind. Am stärksten ist die Aktivität und am verlässlichsten der Schnee von Dezember bis März. Für die Mitternachtssonne und helle, milde Nächte statt des Polarlichts reisen Sie von Juni bis Juli. Der passende Zeitraum hängt davon ab, ob Sie für die Nordlichter, Schneeaktivitäten oder den Polarsommer kommen.',
+      q: 'Wann sieht man Polarlichter am besten?',
+      a: 'Die Polarlichtsaison dauert von Ende August bis Anfang April, wenn die Nächte dunkel sind. In Lappland sind Polarlichter am häufigsten gegen 23.30 Uhr zu sehen. Der Himmel muss klar sein. Im Sommer sieht man sie nicht, weil die Nächte hell sind.',
     },
     {
-      q: 'Bieten die Luxusvillen private Guides und Transfers?',
-      a: 'Viele tun das. Mehrere Häuser organisieren über ihre eigenen Anbieter private Flughafentransfers ab Rovaniemi, Kittilä oder Ivalo sowie private Guides für die Polarlichtjagd, Husky- und Rentier-Erlebnisse und Schneemobiltouren. Wir organisieren und bestätigen davon nichts selbst. Fragen Sie direkt beim Haus, oder fragen Sie uns, und wir sagen Ihnen, wer es durchführt.',
+      q: 'Organisiert die Unterkunft Transfers und Ausflüge?',
+      a: 'Oft ja. Apukka, Star Arctic und das Hotel in Nellim bieten eigene Ausflüge an. Arctic TreeHouse organisiert Flughafentransfers gegen Aufpreis. Buchen Sie alles zusammen mit dem Zimmer, denn um Weihnachten und in den Winterferien sind die Plätze schnell weg.',
     },
     {
-      q: 'Wie buche ich, und wie werden die Preise angegeben?',
-      a: 'Gebucht wird immer beim Haus, nie bei uns. Hat eine Villa eine öffentliche Buchungsseite, verlinken wir direkt dorthin, und der Preis steht dort. Ist kein Preis veröffentlicht, wenden Sie sich an das Haus, und es nennt Ihnen den Preis selbst. Wir sind keine Buchungsagentur: Wir nehmen keine Zahlungen entgegen, halten keine Verfügbarkeiten und bestätigen nichts in Ihrem Namen.',
+      q: 'Wie buche ich?',
+      a: 'Sie buchen direkt bei der Unterkunft oder auf ihrer Buchungsseite. Der Link steht auf der Seite jeder Unterkunft. Wir nehmen keine Zahlungen an und können keine Buchung bestätigen. Bei der Auswahl helfen wir gern.',
     },
   ],
 
   ja: [
     {
-      q: 'ラップランドのプライベート・オーロラ・ヴィラとは何ですか？',
-      a: 'プライベート・オーロラ・ヴィラとは、フィンランド・ラップランドにある独立した高級邸宅で、自分だけの空間からオーロラを眺められるように設計されています。多くはガラス屋根、ガラス壁、または大きなパノラマ窓を備えています。ホテルの客室とは異なり、滞在中はヴィラを一棟まるごとご利用いただけ、光害の少ない場所に建つことが多いため、晴れた夜にはオーロラが見えやすくなります。',
+      q: 'オーロラヴィラとは？',
+      a: '室内から空が見えるキャビンやスイートのことです。ベッドの上がガラス天井の宿もあれば、大きな窓やガラス壁の宿もあります。独立したキャビンとホテルのスイートがあるので、予約の前にご確認ください。',
     },
     {
-      q: 'ラップランドの高級ヴィラには何が含まれますか？',
-      a: '施設によって異なりますが、当コレクションには通常、専用サウナ、ホットタブまたは屋外ジャグジー、設備の整ったキッチン、暖炉または薪ストーブが備わっています。複数のヴィラでは、専属シェフ、毎日のハウスキーピング、薪、食料の事前補充を手配できます。オーロラの出現を知らせるウェイクアップアラートは、提供される場合にご利用いただけます。正確な内容は各宿が定めていますので、宿のページをご確認いただくか、宿に直接お尋ねください。',
+      q: '料金には何が含まれますか？',
+      a: '宿によって違います。例えばArctic TreeHouse、Aurora Village、Levin Iglutは朝食付きです。専用サウナがあるのは一部の部屋だけです。空港送迎は別料金のことが多いので、お尋ねください。',
     },
     {
-      q: 'ラップランドの高級ヴィラは何名まで宿泊できますか？',
-      a: '収容人数はコレクションによって異なります。グラスイグルーやデザインスイートは通常2名向けで、湖畔のログハウスや大きめのシャレーは家族や少人数のグループに対応します。各ヴィラのページに宿泊人数と寝室の構成を記載しており、ご一行の人数をお知らせいただければ、合う宿をご提案します。',
+      q: '1棟に何人泊まれますか？',
+      a: 'ガラス天井のキャビンは、たいてい2〜4名です。Kelo-Glass Iglooは6名、Saagaの一番大きなアパートメントは8名まで泊まれます。定員は各宿のページに載せています。',
     },
     {
-      q: '高級オーロラ・ヴィラ滞在に最適な季節はいつですか？',
-      a: 'ラップランドのオーロラのシーズンは、夜が十分に暗くなるおよそ8月下旬から4月上旬までです。活動が最も活発で雪が最も確実なのは12月から3月です。オーロラの代わりに白夜と明るく穏やかな夜を求めるなら、6月から7月にお越しください。最適な時期は、オーロラ、雪のアクティビティ、極地の夏のいずれを目的に旅をなさるかによります。',
+      q: 'オーロラが一番よく見えるのはいつですか？',
+      a: 'オーロラのシーズンは、夜が暗い8月下旬から4月上旬までです。ラップランドで最もよく見えるのは23時30分ごろです。空が晴れている必要があります。夏は夜が明るいので見えません。',
     },
     {
-      q: '高級ヴィラはプライベートガイドや送迎を提供していますか？',
-      a: '多くの施設で提供しています。いくつかの宿は、自社の手配先を通じて、ロヴァニエミ、キッティラ、イヴァロからのプライベート空港送迎や、オーロラ観察、ハスキー・トナカイ体験、スノーモービルのプライベートガイドを用意しています。私たちがそれらを手配することも、確約することもありません。宿に直接お尋ねいただくか、私たちにお尋ねいただければ、どこが運営しているかをお伝えします。',
+      q: '宿で送迎やツアーを手配できますか？',
+      a: 'できることが多いです。Apukka、Star Arctic、ネッリムのホテルには独自のツアーがあります。Arctic TreeHouseは別料金で空港送迎を手配します。クリスマスと冬休みは混み合うので、部屋と一緒に予約しましょう。',
     },
     {
-      q: '予約方法と料金の案内はどのようになりますか？',
-      a: 'ご予約は必ず宿と直接お願いします。私たちが承ることはありません。公開の予約ページがあるヴィラは、そのページへ直接リンクしており、料金もそこに表示されています。料金が公開されていない場合は、宿にご連絡いただければ宿自身がお見積もりします。私たちは予約代理店ではありません。決済も、空室の確保も、お客様に代わっての確約もいたしません。',
+      q: '予約はどうすればいいですか？',
+      a: '宿に直接、または宿の予約ページから予約します。リンクは各宿のページにあります。私たちは支払いをお受けせず、予約の確定もできません。宿選びは喜んでお手伝いします。',
     },
   ],
 
   es: [
     {
-      q: '¿Qué es una villa privada de auroras en Laponia?',
-      a: 'Una villa privada de auroras es una residencia de lujo independiente en la Laponia finlandesa, pensada para contemplar la aurora boreal desde su propio espacio, normalmente a través de un techo de cristal, paredes acristaladas o grandes ventanales panorámicos. A diferencia de una habitación de hotel, la villa es solo para usted durante la estancia y suele situarse lejos de la contaminación lumínica, de modo que la aurora se ve con más facilidad en una noche despejada.',
+      q: '¿Qué es una villa para ver auroras?',
+      a: 'Es una cabaña o suite desde la que se ve el cielo sin salir. Unas tienen techo de cristal sobre la cama, otras una ventana grande o una pared de cristal. Unas son cabañas independientes y otras suites de hotel, así que compruébelo antes de reservar.',
     },
     {
-      q: '¿Qué incluye una villa de lujo en Laponia?',
-      a: 'Depende del alojamiento, pero nuestra colección suele incluir sauna privada, jacuzzi o bañera de hidromasaje exterior, cocina totalmente equipada y chimenea o estufa de leña. Varias villas pueden organizar chef privado, limpieza diaria, leña y la compra de víveres por adelantado. El aviso de auroras, cuando se ofrece, le avisa al aparecer las luces. Las inclusiones exactas las fija cada casa, así que consulte su propia página o pregúntele directamente.',
+      q: '¿Qué incluye el precio?',
+      a: 'Depende del lugar. El desayuno está incluido, por ejemplo, en Arctic TreeHouse, Aurora Village y Levin Iglut. Solo algunas habitaciones tienen sauna propia. El traslado del aeropuerto suele pagarse aparte, así que pregunte.',
     },
     {
-      q: '¿Para cuántos huéspedes son las villas de lujo de Laponia?',
-      a: 'La capacidad varía dentro de la colección. Los iglús de cristal y las suites de diseño suelen ser para dos personas, mientras que las fincas de troncos a orillas del lago y los chalés más grandes alojan a una familia o a un grupo reducido. Cada página de villa indica la capacidad y la distribución de dormitorios, y si nos dice cuántos son, le sugerimos cuáles encajan.',
+      q: '¿Cuántas personas caben en una villa?',
+      a: 'En las cabañas con techo de cristal suelen caber de dos a cuatro personas. En el Kelo-Glass Igloo caben seis y en los apartamentos más grandes del Saaga, ocho. El número de personas está en la página de cada alojamiento.',
     },
     {
-      q: '¿Cuál es la mejor temporada para una estancia en una villa de auroras de lujo?',
-      a: 'La temporada de auroras en Laponia va aproximadamente de finales de agosto a principios de abril, cuando las noches son lo bastante oscuras. La actividad es mayor y la nieve más fiable de diciembre a marzo. Para el sol de medianoche y noches claras y suaves en lugar de la aurora, viaje de junio a julio. La ventana adecuada depende de si viaja por la aurora boreal, las actividades en la nieve o el verano polar.',
+      q: '¿Cuándo se ven mejor las auroras?',
+      a: 'La temporada de auroras va de finales de agosto a principios de abril, cuando las noches son oscuras. En Laponia se ven más hacia las 23.30. El cielo tiene que estar despejado. En verano no se ven, porque las noches son claras.',
     },
     {
-      q: '¿Las villas de lujo ofrecen guías privados y traslados?',
-      a: 'Muchas sí. Varias casas organizan traslados privados desde el aeropuerto de Rovaniemi, Kittilä o Ivalo, y guías privados para la caza de auroras, experiencias con huskies y renos y motos de nieve, a través de sus propios operadores. Nosotros no organizamos ni confirmamos nada de eso. Pregunte directamente a la casa, o pregúntenos y le diremos quién lo opera.',
+      q: '¿Organiza el alojamiento traslados y excursiones?',
+      a: 'A menudo, sí. Apukka, Star Arctic y el hotel de Nellim tienen excursiones propias. Arctic TreeHouse organiza traslados al aeropuerto con coste adicional. Resérvelos junto con la habitación, porque en Navidad y en las vacaciones de invierno se llena todo.',
     },
     {
-      q: '¿Cómo reservo y cómo se indican las tarifas?',
-      a: 'La reserva se hace siempre con la casa, nunca con nosotros. Si una villa tiene página pública de reserva, enlazamos directamente a ella y allí figura la tarifa. Si no hay tarifa publicada, usted contacta con la casa y ella misma se la indica. No somos una agencia de reservas: no cobramos, no retenemos disponibilidad y no confirmamos nada en su nombre.',
+      q: '¿Cómo reservo?',
+      a: 'Reserva directamente con el alojamiento o en su página de reserva. El enlace está en la página de cada alojamiento. Nosotros no aceptamos pagos ni podemos confirmar reservas. Con gusto le ayudamos a elegir.',
     },
   ],
 
   'pt-BR': [
     {
-      q: 'O que é uma vila privativa de auroras na Lapônia?',
-      a: 'Uma vila privativa de auroras é uma residência de luxo independente na Lapônia finlandesa, pensada para observar a aurora boreal a partir do seu próprio espaço, normalmente por um teto de vidro, paredes de vidro ou grandes janelas panorâmicas. Diferente de um quarto de hotel, a vila é só sua durante a estadia e costuma ficar longe da poluição luminosa, de modo que a aurora fica mais fácil de ver numa noite limpa.',
+      q: 'O que é uma villa para ver a aurora?',
+      a: 'É uma cabana ou suíte de onde você vê o céu sem sair. Algumas têm teto de vidro sobre a cama, outras uma janela grande ou uma parede de vidro. Algumas são cabanas separadas e outras são suítes de hotel, então confira antes de reservar.',
     },
     {
-      q: 'O que está incluído em uma vila de luxo na Lapônia?',
-      a: 'Varia conforme a propriedade, mas nossa coleção costuma ter sauna privativa, hot tub ou banheira externa, cozinha totalmente equipada e lareira ou fogão a lenha. Várias vilas podem providenciar chef privativo, arrumação diária, lenha e abastecimento de mantimentos antecipado. O alerta de auroras, quando oferecido, avisa você quando as luzes aparecem. As inclusões exatas são definidas por cada casa, então veja a página dela ou pergunte diretamente.',
+      q: 'O que está incluído no preço?',
+      a: 'Varia de lugar para lugar. O café da manhã está incluído, por exemplo, no Arctic TreeHouse, no Aurora Village e no Levin Iglut. Só alguns quartos têm sauna própria. O traslado do aeroporto costuma ser pago à parte, então pergunte.',
     },
     {
-      q: 'Para quantos hóspedes são as vilas de luxo da Lapônia?',
-      a: 'A capacidade varia dentro da coleção. Iglus de vidro e suítes de design costumam acomodar duas pessoas, enquanto propriedades de madeira à beira do lago e chalés maiores acomodam uma família ou um grupo pequeno. Cada página de vila informa a capacidade e a disposição dos quartos, e, se disser quantas pessoas são, sugerimos quais servem.',
+      q: 'Quantas pessoas cabem em uma villa?',
+      a: 'As cabanas com teto de vidro costumam acomodar de duas a quatro pessoas. O Kelo-Glass Igloo acomoda seis e os maiores apartamentos do Saaga, oito. O número de pessoas está na página de cada hospedagem.',
     },
     {
-      q: 'Qual é a melhor estação para uma estadia em vila de auroras de luxo?',
-      a: 'A temporada de auroras na Lapônia vai mais ou menos do fim de agosto ao início de abril, quando as noites são escuras o suficiente. A atividade é mais forte e a neve mais garantida de dezembro a março. Para o sol da meia-noite e noites claras e amenas no lugar da aurora, viaje de junho a julho. A janela ideal depende de você viajar pela aurora boreal, pelas atividades na neve ou pelo verão polar.',
+      q: 'Qual é a melhor época para ver a aurora?',
+      a: 'A temporada da aurora vai do fim de agosto ao início de abril, quando as noites são escuras. Na Lapônia, ela aparece mais por volta das 23h30. O céu precisa estar limpo. No verão não dá para vê-la, porque as noites são claras.',
     },
     {
-      q: 'As vilas de luxo oferecem guias privativos e traslados?',
-      a: 'Muitas oferecem. Várias casas organizam, por meio de seus próprios operadores, traslados privativos do aeroporto de Rovaniemi, Kittilä ou Ivalo e guias privativos para caça às auroras, experiências com huskies e renas e snowmobile. Nós não organizamos nem confirmamos nada disso. Fale direto com a casa, ou pergunte a nós e diremos quem opera.',
+      q: 'A hospedagem organiza traslados e passeios?',
+      a: 'Muitas vezes, sim. Apukka, Star Arctic e o hotel de Nellim têm passeios próprios. O Arctic TreeHouse organiza traslados do aeroporto, pagos à parte. Reserve junto com o quarto, porque tudo lota no Natal e nas férias de inverno.',
     },
     {
-      q: 'Como faço a reserva e como as tarifas são informadas?',
-      a: 'A reserva é sempre feita com a casa, nunca conosco. Quando uma vila tem página pública de reserva, levamos direto até ela e a tarifa aparece lá. Quando não há tarifa publicada, você fala com a casa e ela mesma cota. Não somos agência de reservas: não recebemos pagamentos, não seguramos disponibilidade e não confirmamos nada em seu nome.',
+      q: 'Como faço a reserva?',
+      a: 'Você reserva direto com a hospedagem ou na página de reserva dela. O link está na página de cada hospedagem. Nós não recebemos pagamentos e não podemos confirmar reservas. Ajudamos com prazer na escolha.',
     },
   ],
 
   'zh-CN': [
     {
-      q: '拉普兰的私人极光别墅是什么？',
-      a: '私人极光别墅是位于芬兰拉普兰的独立豪华居所，专为让您在自己的空间里观赏北极光而设计，通常配有玻璃屋顶、玻璃幕墙或大型全景窗。与酒店客房不同，入住期间整栋别墅仅供您专享，且多设在光污染较少的地方，因此在晴朗的夜晚更易看到极光。',
+      q: '什么是极光别墅？',
+      a: '就是在室内能看到天空的木屋或套房。有的床上方是玻璃屋顶，有的是大窗或玻璃墙。有的是独立木屋，有的是酒店套房，请在预订前确认。',
     },
     {
-      q: '拉普兰的豪华别墅包含哪些设施？',
-      a: '具体因物业而异，但我们的精选别墅通常配有私人桑拿、热水浴缸或户外按摩浴池、设备齐全的厨房，以及壁炉或柴火炉。多处别墅可安排私人厨师、每日清洁、柴火以及提前备好食材。如提供极光唤醒提醒，会在极光出现时通知您。具体包含内容由各家住宿自行规定，请查看其自己的页面，或直接向其询问。',
+      q: '价格包含什么？',
+      a: '每处住宿不同。例如 Arctic TreeHouse、Aurora Village 和 Levin Iglut 都含早餐。只有部分客房有私人桑拿。机场接送常常另外收费，请咨询。',
     },
     {
-      q: '拉普兰的豪华别墅可容纳多少位客人？',
-      a: '容纳人数因别墅而异。玻璃冰屋和设计套房通常适合两位客人，而湖畔木屋庄园和较大的木屋可容纳一家人或小型团体。每个别墅页面都列出可住人数和卧室布局，若告诉我们你们几位，我们会建议哪几栋合适。',
+      q: '一栋别墅能住几个人？',
+      a: '玻璃屋顶木屋一般可住两到四人。Kelo-Glass Igloo 可住六人，Saaga 最大的公寓可住八人。可住人数写在每处住宿的页面上。',
     },
     {
-      q: '入住豪华极光别墅的最佳季节是什么时候？',
-      a: '拉普兰的极光季大致从八月底持续到四月初，此时夜晚足够黑暗。十二月至三月极光活动最强，积雪也最有保障。若想体验午夜阳光以及明亮温和的夜晚而非极光，可在六月至七月前来。合适的时段取决于您此行是为了北极光、雪上活动，还是极地夏季。',
+      q: '什么时候最容易看到极光？',
+      a: '极光季从8月下旬持续到次年4月上旬，那时夜晚够黑。在拉普兰，23 点 30 分左右极光最多。天空必须晴朗。夏天夜晚太亮，看不到极光。',
     },
     {
-      q: '豪华别墅是否提供私人向导和接送？',
-      a: '许多别墅都提供。数家住宿会通过自己的运营方，安排从罗瓦涅米、基蒂莱或伊瓦洛机场出发的私人接送，以及追极光、哈士奇与驯鹿体验、雪地摩托的私人向导。这些我们既不安排也不确认。请直接询问该住宿，或问我们，我们会告诉你由谁运营。',
+      q: '住宿方能安排接送和行程吗？',
+      a: '通常可以。Apukka、Star Arctic 和内利姆的酒店都有自己的行程。Arctic TreeHouse 可安排机场接送，另外收费。请和客房一起预订，因为圣诞节和寒假期间很快就会订满。',
     },
     {
-      q: '我该如何预订？价格又是如何报出的？',
-      a: '预订始终与住宿方进行，而非与我们。若别墅设有公开预订页面，我们会直接链接过去，价格就写在那里。若未公开价格，请联系该住宿，由其自行报价。我们不是订房代理：不收款、不占用房位，也不代你确认任何事项。',
+      q: '怎么预订？',
+      a: '直接向住宿方预订，或在其预订页面上预订。链接在每处住宿的页面上。我们不收款，也无法确认预订。我们很乐意帮您挑选。',
     },
   ],
 
   ko: [
     {
-      q: '라플란드의 프라이빗 오로라 빌라란 무엇인가요?',
-      a: '프라이빗 오로라 빌라는 핀란드 라플란드에 있는 독립형 럭셔리 레지던스로, 자신만의 공간에서 오로라를 감상하도록 설계되었습니다. 보통 유리 지붕, 유리 벽, 또는 큰 파노라마 창을 갖추고 있습니다. 호텔 객실과 달리 머무는 동안 빌라 전체가 오롯이 손님의 공간이며, 빛 공해가 적은 곳에 자리해 맑은 밤에는 오로라를 보기가 더 쉽습니다.',
+      q: '오로라 빌라란 무엇인가요?',
+      a: '실내에서 하늘을 볼 수 있는 캐빈이나 스위트입니다. 침대 위에 유리 지붕이 있는 곳도 있고 큰 창이나 유리벽이 있는 곳도 있습니다. 독립된 캐빈도 있고 호텔 스위트도 있으니 예약하기 전에 확인하세요.',
     },
     {
-      q: '라플란드 럭셔리 빌라에는 무엇이 포함되나요?',
-      a: '숙소마다 다르지만, 저희 컬렉션에는 보통 전용 사우나, 핫텁이나 야외 자쿠지, 풀옵션 주방, 벽난로 또는 장작 난로가 갖춰져 있습니다. 여러 빌라에서 전속 셰프, 매일 하우스키핑, 장작, 식료품 사전 준비를 마련해 드릴 수 있습니다. 제공되는 경우 오로라 알림이 오로라가 나타날 때 알려 드립니다. 정확한 포함 사항은 각 숙소가 정하므로, 숙소의 페이지를 보시거나 직접 문의해 주세요.',
+      q: '요금에는 무엇이 포함되나요?',
+      a: '숙소마다 다릅니다. 예를 들어 Arctic TreeHouse, Aurora Village, Levin Iglut은 조식이 포함됩니다. 전용 사우나는 일부 객실에만 있습니다. 공항 교통편은 따로 요금을 내는 경우가 많으니 문의하세요.',
     },
     {
-      q: '라플란드 럭셔리 빌라는 몇 명까지 묵을 수 있나요?',
-      a: '수용 인원은 컬렉션마다 다릅니다. 글래스 이글루와 디자인 스위트는 보통 2인에 적합하고, 호숫가 통나무 저택과 더 큰 샬레는 가족이나 소규모 일행이 묵을 수 있습니다. 각 빌라 페이지에 수용 인원과 침실 구성이 안내되어 있으며, 일행이 몇 분인지 알려 주시면 어울리는 곳을 제안해 드립니다.',
+      q: '빌라 한 채에 몇 명이 묵을 수 있나요?',
+      a: '유리 지붕 캐빈에는 보통 두 명에서 네 명이 묵습니다. Kelo-Glass Igloo는 여섯 명, Saaga의 가장 큰 아파트는 여덟 명까지 가능합니다. 인원은 각 숙소 페이지에 나와 있습니다.',
     },
     {
-      q: '럭셔리 오로라 빌라 숙박에 가장 좋은 시기는 언제인가요?',
-      a: '라플란드의 오로라 시즌은 밤이 충분히 어두워지는 대략 8월 말부터 4월 초까지입니다. 활동이 가장 활발하고 눈이 가장 확실한 시기는 12월부터 3월까지입니다. 오로라 대신 백야와 밝고 온화한 밤을 원하신다면 6월부터 7월 사이에 방문하세요. 적절한 시기는 오로라, 설상 액티비티, 극지의 여름 중 무엇을 위해 여행하시는지에 따라 달라집니다.',
+      q: '오로라는 언제 가장 잘 보이나요?',
+      a: '오로라 시즌은 밤이 어두운 8월 말부터 4월 초까지입니다. 라플란드에서는 밤 11시 30분 무렵에 가장 많이 나타납니다. 하늘이 맑아야 합니다. 여름에는 밤이 환해서 보이지 않습니다.',
     },
     {
-      q: '럭셔리 빌라는 프라이빗 가이드와 차량 이동을 제공하나요?',
-      a: '많은 빌라가 제공합니다. 여러 숙소가 자체 운영사를 통해 로바니에미, 키틸래, 이발로 공항에서의 프라이빗 차량 이동과 오로라 헌팅, 허스키·순록 체험, 스노모빌 프라이빗 가이드를 마련합니다. 저희가 이를 대신 준비하거나 확정하지는 않습니다. 숙소에 직접 문의하시거나, 저희에게 물어보시면 어디가 운영하는지 알려 드립니다.',
+      q: '숙소에서 교통편과 투어를 마련해 주나요?',
+      a: '그런 곳이 많습니다. Apukka, Star Arctic, 넬림의 호텔은 자체 투어를 운영합니다. Arctic TreeHouse는 추가 요금을 받고 공항 교통편을 마련해 줍니다. 크리스마스와 겨울 방학에는 자리가 금세 차니 객실과 함께 예약하세요.',
     },
     {
-      q: '예약은 어떻게 하며, 요금은 어떻게 안내되나요?',
-      a: '예약은 언제나 숙소와 직접 하시게 되며, 저희를 통하지 않습니다. 공개 예약 페이지가 있는 빌라는 그 페이지로 바로 연결되고 요금도 거기에 표시됩니다. 공개된 요금이 없으면 숙소에 연락하시면 숙소가 직접 견적을 냅니다. 저희는 예약 대행사가 아닙니다. 결제를 받지 않고, 객실을 잡아 두지 않으며, 손님을 대신해 무엇도 확정하지 않습니다.',
+      q: '예약은 어떻게 하나요?',
+      a: '숙소에 직접 예약하거나 숙소의 예약 페이지에서 예약합니다. 링크는 각 숙소 페이지에 있습니다. 저희는 결제를 받지 않으며 예약을 확정해 드릴 수 없습니다. 고르는 일은 기꺼이 도와드립니다.',
     },
   ],
 
   fr: [
     {
-      q: 'Qu’est-ce qu’une villa privée aux aurores en Laponie ?',
-      a: 'Une villa privée aux aurores est une résidence de luxe indépendante en Laponie finlandaise, conçue pour observer les aurores boréales depuis votre propre espace, généralement par un toit vitré, des murs de verre ou de grandes baies panoramiques. Contrairement à une chambre d’hôtel, la villa est à vous seul pour tout le séjour et se situe souvent à l’écart de la pollution lumineuse, ce qui rend l’aurore plus facile à voir par nuit claire.',
+      q: 'Qu’est-ce qu’une villa à aurores ?',
+      a: 'C’est une cabane ou une suite d’où l’on voit le ciel de l’intérieur. Certaines ont un toit de verre au-dessus du lit, d’autres une grande fenêtre ou une paroi de verre. Il y a des cabanes indépendantes et des suites d’hôtel, vérifiez donc avant de réserver.',
     },
     {
-      q: 'Qu’est-ce qui est inclus dans une villa de luxe en Laponie ?',
-      a: 'Cela dépend du bien, mais notre collection comprend en général un sauna privé, un bain nordique ou un jacuzzi extérieur, une cuisine entièrement équipée et une cheminée ou un poêle à bois. Plusieurs villas peuvent organiser un chef privé, un ménage quotidien, le bois de chauffage et un approvisionnement en courses à l’avance. L’alerte aux aurores, lorsqu’elle est proposée, vous prévient à l’apparition des lumières. Les prestations exactes sont fixées par chaque maison : consultez sa propre page ou renseignez-vous directement auprès d’elle.',
+      q: 'Que comprend le prix ?',
+      a: 'Cela varie. Le petit-déjeuner est compris à l’Arctic TreeHouse, à Aurora Village et à Levin Iglut, par exemple. Seules certaines chambres ont leur propre sauna. Le transfert depuis l’aéroport est souvent payant, renseignez-vous.',
     },
     {
-      q: 'Combien de personnes peuvent loger dans les villas de luxe de Laponie ?',
-      a: 'La capacité varie au sein de la collection. Les igloos de verre et les suites design conviennent généralement à deux personnes, tandis que les domaines en rondins au bord du lac et les chalets plus grands accueillent une famille ou un petit groupe. Chaque page de villa indique la capacité et la répartition des chambres, et si vous nous indiquez votre nombre, nous vous suggérons celles qui conviennent.',
+      q: 'Combien de personnes peuvent loger dans une villa ?',
+      a: 'Les cabanes à toit de verre accueillent en général deux à quatre personnes. Le Kelo-Glass Igloo en accueille six et les plus grands appartements du Saaga huit. Chaque page indique le nombre de personnes.',
     },
     {
-      q: 'Quelle est la meilleure saison pour un séjour en villa de luxe aux aurores ?',
-      a: 'La saison des aurores en Laponie s’étend environ de fin août à début avril, lorsque les nuits sont assez sombres. L’activité est la plus forte et la neige la plus sûre de décembre à mars. Pour le soleil de minuit et des nuits claires et douces plutôt que l’aurore, voyagez de juin à juillet. La bonne période dépend de votre objectif : les aurores boréales, les activités sur neige ou l’été polaire.',
+      q: 'Quel est le meilleur moment pour voir les aurores ?',
+      a: 'La saison des aurores va de fin août à début avril, quand les nuits sont sombres. En Laponie, c’est vers 23 h 30 qu’on en voit le plus. Le ciel doit être dégagé. En été, on ne les voit pas, car les nuits sont claires.',
     },
     {
-      q: 'Les villas de luxe proposent-elles des guides privés et des transferts ?',
-      a: 'Beaucoup le font. Plusieurs maisons organisent, via leurs propres prestataires, des transferts privés depuis l’aéroport de Rovaniemi, Kittilä ou Ivalo, ainsi que des guides privés pour la chasse aux aurores, les expériences avec huskies et rennes et la motoneige. Nous n’organisons ni ne confirmons rien de tout cela. Adressez-vous directement à la maison, ou demandez-nous et nous vous dirons qui s’en charge.',
+      q: 'L’hébergement peut-il organiser des transferts et des excursions ?',
+      a: 'Souvent, oui. Apukka, le Star Arctic et l’hôtel de Nellim ont leurs propres excursions. L’Arctic TreeHouse organise des transferts depuis l’aéroport en supplément. Réservez-les en même temps que la chambre, car tout se remplit à Noël et pendant les vacances d’hiver.',
     },
     {
-      q: 'Comment réserver, et comment les tarifs sont-ils communiqués ?',
-      a: 'La réservation se fait toujours auprès de la maison, jamais auprès de nous. Lorsqu’une villa dispose d’une page de réservation publique, nous y renvoyons directement et le tarif y est affiché. Lorsqu’aucun tarif n’est publié, vous contactez la maison et c’est elle qui vous le communique. Nous ne sommes pas une agence de réservation : nous n’encaissons rien, ne bloquons aucune disponibilité et ne confirmons rien en votre nom.',
+      q: 'Comment réserver ?',
+      a: 'Vous réservez directement auprès de l’hébergement ou sur sa page de réservation. Le lien figure sur chaque page. Nous ne prenons pas de paiements et ne pouvons pas confirmer de réservation. Nous vous aidons volontiers à choisir.',
     },
   ],
 
   it: [
     {
-      q: 'Che cos’è una villa privata con aurora in Lapponia?',
-      a: 'Una villa privata con aurora è una residenza di lusso indipendente nella Lapponia finlandese, pensata per osservare l’aurora boreale dal proprio spazio, di solito attraverso un tetto di vetro, pareti vetrate o ampie vetrate panoramiche. A differenza di una camera d’albergo, la villa è solo Sua per tutto il soggiorno e spesso si trova lontano dall’inquinamento luminoso, così l’aurora è più facile da vedere in una notte limpida.',
+      q: 'Che cos’è una villa per l’aurora?',
+      a: 'È uno chalet o una suite da cui si vede il cielo stando all’interno. Alcuni hanno un tetto di vetro sopra il letto, altri una grande finestra o una parete di vetro. Alcuni sono chalet indipendenti e altri suite d’hotel, quindi controlli prima di prenotare.',
     },
     {
-      q: 'Che cosa è incluso in una villa di lusso in Lapponia?',
-      a: 'Dipende dalla struttura, ma la nostra collezione prevede in genere sauna privata, hot tub o vasca idromassaggio esterna, cucina completamente attrezzata e camino o stufa a legna. Diverse ville possono organizzare uno chef privato, pulizie giornaliere, legna da ardere e una scorta di generi alimentari predisposta. L’avviso aurora, dove offerto, La avverte quando compaiono le luci. Le inclusioni esatte le stabilisce ogni struttura, quindi consulti la sua pagina o chieda direttamente a lei.',
+      q: 'Che cosa è incluso nel prezzo?',
+      a: 'Dipende. La colazione è inclusa per esempio all’Arctic TreeHouse, ad Aurora Village e a Levin Iglut. Solo alcune camere hanno la propria sauna. Il transfer dall’aeroporto spesso si paga a parte, quindi lo chieda.',
     },
     {
-      q: 'Quanti ospiti possono alloggiare nelle ville di lusso della Lapponia?',
-      a: 'La capacità varia all’interno della collezione. Igloo di vetro e suite di design sono di norma per due persone, mentre le dimore in tronchi sul lago e gli chalet più ampi ospitano una famiglia o un piccolo gruppo. Ogni pagina della villa indica la capacità e la disposizione delle camere, e se ci dice in quanti siete, Le suggeriamo quali sono adatte.',
+      q: 'Quante persone possono stare in una villa?',
+      a: 'Gli chalet con tetto di vetro ospitano di solito da due a quattro persone. Il Kelo-Glass Igloo ne ospita sei e gli appartamenti più grandi del Saaga otto. Il numero di ospiti è sulla pagina di ogni alloggio.',
     },
     {
-      q: 'Qual è la stagione migliore per un soggiorno in una villa di lusso con aurora?',
-      a: 'La stagione dell’aurora in Lapponia va all’incirca da fine agosto a inizio aprile, quando le notti sono abbastanza buie. L’attività è più intensa e la neve più sicura da dicembre a marzo. Per il sole di mezzanotte e notti chiare e miti anziché l’aurora, viaggi da giugno a luglio. Il periodo giusto dipende dal fatto che viaggi per l’aurora boreale, le attività sulla neve o l’estate polare.',
+      q: 'Quando si vede meglio l’aurora?',
+      a: 'La stagione dell’aurora va da fine agosto a inizio aprile, quando le notti sono buie. In Lapponia se ne vedono di più intorno alle 23.30. Il cielo deve essere sereno. D’estate non si vede, perché le notti sono luminose.',
     },
     {
-      q: 'Le ville di lusso offrono guide private e transfer?',
-      a: 'Molte sì. Diverse strutture organizzano, tramite i propri operatori, transfer privati dall’aeroporto di Rovaniemi, Kittilä o Ivalo e guide private per la caccia all’aurora, esperienze con husky e renne e motoslitta. Noi non organizziamo né confermiamo nulla di tutto ciò. Si rivolga direttamente alla struttura, oppure lo chieda a noi e Le diremo chi se ne occupa.',
+      q: 'La struttura può organizzare transfer ed escursioni?',
+      a: 'Spesso sì. Apukka, Star Arctic e l’hotel di Nellim hanno escursioni proprie. L’Arctic TreeHouse organizza transfer dall’aeroporto a pagamento. Li prenoti insieme alla camera, perché a Natale e nelle vacanze invernali i posti finiscono.',
     },
     {
-      q: 'Come prenoto e come vengono indicate le tariffe?',
-      a: 'La prenotazione si fa sempre con la struttura, mai con noi. Se una villa ha una pagina di prenotazione pubblica, rimandiamo direttamente lì e la tariffa è indicata in quella pagina. Se non c’è una tariffa pubblicata, contatta la struttura ed è lei a quotarLe il soggiorno. Non siamo un’agenzia di prenotazioni: non incassiamo, non blocchiamo disponibilità e non confermiamo nulla per Suo conto.',
+      q: 'Come si prenota?',
+      a: 'Si prenota direttamente con la struttura o sulla sua pagina di prenotazione. Il link è sulla pagina di ogni alloggio. Noi non accettiamo pagamenti e non possiamo confermare prenotazioni. La aiutiamo volentieri a scegliere.',
     },
   ],
 
   nl: [
     {
-      q: 'Wat is een privé-auroravilla in Lapland?',
-      a: 'Een privé-auroravilla is een vrijstaande luxeresidentie in Fins Lapland, ontworpen om het noorderlicht vanuit uw eigen ruimte te bekijken, meestal door een glazen dak, glazen wanden of grote panoramaramen. Anders dan een hotelkamer is de villa tijdens uw verblijf helemaal van u, en ligt ze vaak buiten de lichtvervuiling, zodat de aurora op een heldere nacht beter te zien is.',
+      q: 'Wat is een noorderlichtvilla?',
+      a: 'Dat is een cabin of suite waar u de hemel van binnenuit ziet. Sommige hebben een glazen dak boven het bed, andere een groot raam of een glazen wand. Sommige zijn losse cabins en andere hotelsuites, dus controleer dat voor het boeken.',
     },
     {
-      q: 'Wat is inbegrepen bij een luxe villa in Lapland?',
-      a: 'Het verschilt per accommodatie, maar onze collectie biedt doorgaans een privésauna, een hot tub of buitenjacuzzi, een volledig uitgeruste keuken en een open haard of houtkachel. Verschillende villa’s kunnen een privékok, dagelijkse schoonmaak, brandhout en het vooraf inslaan van boodschappen regelen. De aurorawekker waarschuwt u, waar aangeboden, wanneer het licht verschijnt. Wat er precies bij zit bepaalt elk huis zelf, dus raadpleeg de eigen pagina of vraag het daar rechtstreeks.',
+      q: 'Wat is bij de prijs inbegrepen?',
+      a: 'Dat verschilt. Het ontbijt is bijvoorbeeld inbegrepen bij Arctic TreeHouse, Aurora Village en Levin Iglut. Alleen sommige kamers hebben een eigen sauna. Een luchthaventransfer kost vaak extra, dus vraag ernaar.',
     },
     {
-      q: 'Voor hoeveel gasten zijn de luxe villa’s in Lapland geschikt?',
-      a: 'De capaciteit verschilt binnen de collectie. Glazen iglo’s en designsuites zijn meestal geschikt voor twee gasten, terwijl blokhutlandgoederen aan het meer en grotere chalets plaats bieden aan een gezin of een kleine groep. Op elke villapagina staan de capaciteit en de slaapkamerindeling, en als u ons uw groepsgrootte doorgeeft, stellen wij voor welke passen.',
+      q: 'Hoeveel personen kunnen er in een villa?',
+      a: 'In cabins met glazen dak kunnen meestal twee tot vier personen. In de Kelo-Glass Igloo kunnen er zes en in de grootste appartementen van Saaga acht. Het aantal gasten staat op de pagina van elk verblijf.',
     },
     {
-      q: 'Wat is het beste seizoen voor een verblijf in een luxe auroravilla?',
-      a: 'Het auroraseizoen in Lapland loopt ruwweg van eind augustus tot begin april, wanneer de nachten donker genoeg zijn. De activiteit is het sterkst en de sneeuw het meest zeker van december tot maart. Voor de middernachtszon en heldere, milde nachten in plaats van de aurora reist u van juni tot juli. Het juiste venster hangt ervan af of u reist voor het noorderlicht, sneeuwactiviteiten of de poolzomer.',
+      q: 'Wanneer ziet u het noorderlicht het best?',
+      a: 'Het noorderlichtseizoen loopt van eind augustus tot begin april, als de nachten donker zijn. In Lapland is het noorderlicht het vaakst rond 23.30 uur te zien. De hemel moet helder zijn. In de zomer ziet u het niet, omdat de nachten licht zijn.',
     },
     {
-      q: 'Bieden de luxe villa’s privégidsen en transfers?',
-      a: 'Veel wel. Verschillende huizen regelen via hun eigen aanbieders privétransfers vanaf de luchthaven van Rovaniemi, Kittilä of Ivalo, en privégidsen voor het jagen op de aurora, husky- en rendierbelevenissen en sneeuwscootertochten. Wij regelen en bevestigen daar niets van. Vraag het rechtstreeks aan het huis, of vraag het ons en wij vertellen u wie het uitvoert.',
+      q: 'Kan het verblijf transfers en excursies regelen?',
+      a: 'Vaak wel. Apukka, Star Arctic en het hotel in Nellim hebben eigen excursies. Arctic TreeHouse regelt luchthaventransfers tegen betaling. Boek ze samen met de kamer, want rond Kerst en in de wintervakanties raakt alles vol.',
     },
     {
-      q: 'Hoe boek ik, en hoe worden de tarieven opgegeven?',
-      a: 'U boekt altijd bij het huis, nooit bij ons. Heeft een villa een publieke boekingspagina, dan linken wij daar rechtstreeks naartoe en staat het tarief daar vermeld. Is er geen tarief gepubliceerd, dan neemt u contact op met het huis en geeft het huis zelf het tarief op. Wij zijn geen boekingsbureau: wij innen niets, houden geen beschikbaarheid aan en bevestigen niets namens u.',
+      q: 'Hoe boek ik?',
+      a: 'U boekt rechtstreeks bij het verblijf of op de boekingspagina ervan. De link staat op de pagina van elk verblijf. Wij nemen geen betalingen aan en kunnen geen boeking bevestigen. We helpen u graag kiezen.',
     },
   ],
 
   sv: [
     {
-      q: 'Vad är en privat norrskensvilla i Lappland?',
-      a: 'En privat norrskensvilla är en fristående lyxbostad i finska Lappland, byggd så att du kan se norrskenet från ditt eget utrymme, oftast genom ett glastak, glasväggar eller stora panoramafönster. Till skillnad från ett hotellrum är villan bara din under vistelsen, och den ligger ofta borta från ljusföroreningar så att norrskenet syns lättare en klar natt.',
+      q: 'Vad är en norrskensvilla?',
+      a: 'Det är en stuga eller svit där du ser himlen inifrån. En del har glastak över sängen, andra ett stort fönster eller en glasvägg. En del är fristående stugor och en del är hotellsviter, så kontrollera det innan du bokar.',
     },
     {
-      q: 'Vad ingår i en lyxvilla i Lappland?',
-      a: 'Det varierar mellan boenden, men vår kollektion har vanligtvis egen bastu, badtunna eller utomhusjacuzzi, ett fullt utrustat kök och en öppen spis eller vedspis. Flera villor kan ordna privatkock, daglig städning, ved och förhandsfyllt skafferi. Norrskensväckning, där det erbjuds, meddelar dig när ljusen dyker upp. Exakt vad som ingår bestäms av varje hus, så kolla husets egen sida eller fråga det direkt.',
+      q: 'Vad ingår i priset?',
+      a: 'Det varierar. Frukost ingår till exempel på Arctic TreeHouse, Aurora Village och Levin Iglut. Bara en del av rummen har egen bastu. Flygplatstransfer kostar ofta extra, så fråga om den.',
     },
     {
-      q: 'Hur många gäster får plats i Lapplands lyxvillor?',
-      a: 'Kapaciteten varierar inom kollektionen. Glasigloor och designsviter passar oftast två gäster, medan strandnära timmergårdar och större stugor rymmer en familj eller en mindre grupp. Varje villasida anger sängkapacitet och sovrumsindelning, och om du berättar hur många ni är föreslår vi vilka som passar.',
+      q: 'Hur många får plats i en villa?',
+      a: 'Stugor med glastak rymmer oftast två till fyra. Kelo-Glass Igloo rymmer sex och de största lägenheterna på Saaga åtta. Antalet gäster står på varje boendes sida.',
     },
     {
-      q: 'När är bästa säsongen för en vistelse i en lyxig norrskensvilla?',
-      a: 'Norrskenssäsongen i Lappland pågår ungefär från slutet av augusti till början av april, när nätterna är tillräckligt mörka. Aktiviteten är starkast och snön säkrast från december till mars. För midnattssol och ljusa, milda nätter i stället för norrsken reser du i juni–juli. Rätt period beror på om du reser för norrskenet, snöaktiviteterna eller den arktiska sommaren.',
+      q: 'När ser man norrsken bäst?',
+      a: 'Norrskenssäsongen varar från slutet av augusti till början av april, när nätterna är mörka. I Lappland syns norrskenet mest runt klockan 23.30. Himlen måste vara klar. På sommaren syns det inte, eftersom nätterna är ljusa.',
     },
     {
-      q: 'Erbjuder lyxvillorna privata guider och transfer?',
-      a: 'Många gör det. Flera av husen ordnar privat flygplatstransfer från Rovaniemi, Kittilä eller Ivalo, och privata guider för norrskensjakt, hundspanns- och renupplevelser och snöskoteråkning, via sina egna arrangörer. Vi ordnar och bekräftar ingenting av det själva. Fråga huset direkt, eller fråga oss så säger vi vem som kör det.',
+      q: 'Kan boendet ordna transfer och utflykter?',
+      a: 'Ofta, ja. Apukka, Star Arctic och hotellet i Nellim har egna utflykter. Arctic TreeHouse ordnar flygplatstransfer mot extra avgift. Boka dem samtidigt som rummet, för det blir fullt runt jul och sportloven.',
     },
     {
-      q: 'Hur bokar jag, och hur anges priserna?',
-      a: 'Du bokar alltid hos huset, aldrig hos oss. Har en villa en offentlig bokningssida länkar vi rakt dit, och priset står där. Finns inget pris publicerat kontaktar du huset och det offererar dig självt. Vi är ingen bokningsbyrå: vi tar inte emot betalningar, håller ingen tillgänglighet och bekräftar ingenting åt dig.',
+      q: 'Hur bokar jag?',
+      a: 'Du bokar direkt hos boendet eller på dess bokningssida. Länken finns på varje boendes sida. Vi tar inte emot betalningar och kan inte bekräfta en bokning. Vi hjälper dig gärna att välja.',
     },
   ],
 }
@@ -351,18 +351,18 @@ export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
 // Contextual links under the FAQ — the natural next step after reading the
 // answers (premium_design_standard: FAQ/big blocks get contextual links).
 const FAQ_LINKS: Record<Lang, { prompt: string; collection: string; inquiry: string }> = {
-  en: { prompt: 'Still wondering about something?', collection: 'See the villas', inquiry: 'Ask for suggestions' },
-  fi: { prompt: 'Jäikö jokin mietityttämään?', collection: 'Katso huvilat', inquiry: 'Pyydä ehdotus' },
-  de: { prompt: 'Noch eine Frage offen?', collection: 'Zu den Villen', inquiry: 'Vorschläge anfragen' },
-  ja: { prompt: 'まだ気になることがありますか？', collection: 'ヴィラを見る', inquiry: '提案を頼む' },
-  es: { prompt: '¿Le queda alguna duda?', collection: 'Ver las villas', inquiry: 'Pedir sugerencias' },
-  'pt-BR': { prompt: 'Ainda ficou com alguma dúvida?', collection: 'Ver as vilas', inquiry: 'Pedir sugestões' },
-  'zh-CN': { prompt: '还有想了解的吗？', collection: '查看别墅', inquiry: '请求推荐' },
-  ko: { prompt: '아직 궁금한 점이 있으신가요?', collection: '빌라 보기', inquiry: '추천 요청' },
-  fr: { prompt: 'Une question vous reste ?', collection: 'Voir les villas', inquiry: 'Demander des suggestions' },
-  it: { prompt: 'Resta qualche dubbio?', collection: 'Vedi le ville', inquiry: 'Chiedi una proposta' },
-  nl: { prompt: 'Zit u nog met een vraag?', collection: "Bekijk de villa's", inquiry: 'Vraag om suggesties' },
-  sv: { prompt: 'Undrar du fortfarande över något?', collection: 'Se villorna', inquiry: 'Be om förslag' },
+  en: { prompt: 'Did not find your answer?', collection: 'See the villas', inquiry: 'Ask for suggestions' },
+  fi: { prompt: 'Etkö löytänyt vastausta?', collection: 'Katso huvilat', inquiry: 'Pyydä ehdotus' },
+  de: { prompt: 'Keine Antwort gefunden?', collection: 'Zu den Villen', inquiry: 'Vorschläge anfragen' },
+  ja: { prompt: '答えが見つかりませんでしたか？', collection: 'ヴィラを見る', inquiry: '提案を頼む' },
+  es: { prompt: '¿No ha encontrado la respuesta?', collection: 'Ver las villas', inquiry: 'Pedir sugerencias' },
+  'pt-BR': { prompt: 'Não encontrou a resposta?', collection: 'Ver as vilas', inquiry: 'Pedir sugestões' },
+  'zh-CN': { prompt: '没有找到答案？', collection: '查看别墅', inquiry: '请求推荐' },
+  ko: { prompt: '답을 찾지 못하셨나요?', collection: '빌라 보기', inquiry: '추천 요청' },
+  fr: { prompt: 'Vous n’avez pas trouvé la réponse ?', collection: 'Voir les villas', inquiry: 'Demander des suggestions' },
+  it: { prompt: 'Non ha trovato la risposta?', collection: 'Vedi le ville', inquiry: 'Chiedi una proposta' },
+  nl: { prompt: 'Geen antwoord gevonden?', collection: "Bekijk de villa's", inquiry: 'Vraag om suggesties' },
+  sv: { prompt: 'Hittade du inte svaret?', collection: 'Se villorna', inquiry: 'Be om förslag' },
 }
 
 const HEADINGS: Record<Lang, { eyebrow: string; h2: string }> = {

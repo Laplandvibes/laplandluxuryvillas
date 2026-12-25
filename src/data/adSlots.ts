@@ -78,11 +78,11 @@ export type FeaturedPlacement =
  * kuulu 12-kielisiin copy-tiedostoihin eivätkä voi vuotaa muille kielille.
  */
 export const FEATURED_CONTEXT: Record<FeaturedPlacement, { fi: string; en: string; sv: string }> = {
-  home_signature: { fi: 'Signature-villat', en: 'Signature villas', sv: 'Signaturvillor' },
-  villas_collection: { fi: 'Koko kokoelma', en: 'The full collection', sv: 'Hela kollektionen' },
+  home_signature: { fi: 'Suositellut huvilat', en: 'Recommended villas', sv: 'Rekommenderade villor' },
+  villas_collection: { fi: 'Kaikki huvilat', en: 'All villas', sv: 'Alla villor' },
   suites: { fi: 'Sviitit', en: 'Suites', sv: 'Sviter' },
-  villa_detail: { fi: 'Villaesittely', en: 'Villa profile', sv: 'Villapresentation' },
-  destination_villas: { fi: 'Kohteen villat', en: 'Villas in this destination', sv: 'Villor i destinationen' },
+  villa_detail: { fi: 'Huvilan sivu', en: 'Villa page', sv: 'Villans sida' },
+  destination_villas: { fi: 'Kohteen huvilat', en: 'Villas in this destination', sv: 'Villor på resmålet' },
 }
 
 /** Myydyt Esittelykumppani-paikat. null = house-ad (paikka vapaana). */

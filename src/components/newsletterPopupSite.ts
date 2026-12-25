@@ -21,39 +21,39 @@ export const POPUP_THEME: NewsletterPopupTheme = {
 
 export const POPUP_COPY: NewsletterPopupCopy = {
   en: {
-    description: 'Founder of LaplandVibes. Glass-roofed villas, private saunas and fell views. I tell you which villas truly live up to their price and what to book early.',
+    description: "Founder of LaplandVibes. I tell you what Lapland's villas really have inside and what to book early.",
   },
   fi: {
-    description: 'LaplandVibesin perustaja. Lasikattoiset huvilat, yksityiset saunat ja tunturimaisemat. Kerron, mitkä huvilat oikeasti lunastavat hintansa ja mitä kannattaa varata ajoissa.',
+    description: 'LaplandVibesin perustaja. Kerron, mitä Lapin huviloissa on oikeasti sisällä ja mitä kannattaa varata ajoissa.',
   },
   de: {
-    description: 'Gründer von LaplandVibes. Villen mit Glasdach, private Saunen und Fjällblick. Ich verrate Ihnen, welche Villen ihren Preis wirklich wert sind und was Sie frühzeitig buchen sollten.',
+    description: 'Gründer von LaplandVibes. Ich erzähle Ihnen, was in Lapplands Villen wirklich drin ist und was Sie rechtzeitig buchen sollten.',
   },
   ja: {
-    description: 'LaplandVibes創業者。ガラス天井のヴィラ、専用サウナ、フェルの眺め。その価格に本当に見合うヴィラはどれか、何を早めに予約しておくべきかをお話しします。',
+    description: 'LaplandVibesの創業者です。ラップランドのヴィラの中に本当は何があるのか、早めに予約したいものは何かをお伝えします。',
   },
   es: {
-    description: 'Fundador de LaplandVibes. Villas con techo de cristal, saunas privadas y vistas a la montaña. Le digo qué villas están de verdad a la altura de su precio y qué conviene reservar con anticipación.',
+    description: 'Fundador de LaplandVibes. Le cuento qué hay de verdad dentro de las villas de Laponia y qué conviene reservar con tiempo.',
   },
   'pt-BR': {
-    description: 'Fundador do LaplandVibes. Vilas com teto de vidro, saunas privativas e vista para os fells. Mostro quais vilas realmente fazem jus ao preço e o que convém reservar com antecedência.',
+    description: 'Fundador do LaplandVibes. Conto o que há de verdade dentro das villas da Lapônia e o que vale reservar com antecedência.',
   },
   'zh-CN': {
-    description: 'LaplandVibes创始人。玻璃屋顶别墅、私人桑拿和山丘风光。我会告诉你哪些别墅真正物有所值，以及该趁早预订什么。',
+    description: 'LaplandVibes 创始人。我来告诉您拉普兰的别墅里到底有什么，哪些需要提早预订。',
   },
   ko: {
-    description: 'LaplandVibes 창립자. 유리 지붕 빌라와 전용 사우나, 그리고 펠 전망. 정말 제값을 하는 빌라는 어디인지, 무엇을 미리 예약해 두면 좋은지 짚어드립니다.',
+    description: 'LaplandVibes의 창립자입니다. 라플란드 빌라 안에 실제로 무엇이 있는지, 무엇을 일찍 예약해야 하는지 알려 드립니다.',
   },
   fr: {
-    description: 'Fondateur de LaplandVibes. Villas à toit de verre, saunas privés et vues sur les fjälls. Je vous dis quelles villas justifient vraiment leur prix et ce qu\'il vaut mieux réserver à l\'avance.',
+    description: 'Fondateur de LaplandVibes. Je vous dis ce qu’il y a vraiment dans les villas de Laponie et ce qu’il vaut mieux réserver tôt.',
   },
   it: {
-    description: 'Fondatore di LaplandVibes. Ville con tetto in vetro, saune private e vista sui fjäll. Le dico quali ville valgono davvero quello che costano e cosa conviene prenotare con anticipo.',
+    description: 'Fondatore di LaplandVibes. Racconto che cosa c’è davvero nelle ville della Lapponia e che cosa conviene prenotare per tempo.',
   },
   nl: {
-    description: 'Oprichter van LaplandVibes. Villa\'s met een glazen dak, privésauna\'s en uitzicht op de fjälls. Ik laat u zien welke villa\'s hun prijs echt waarmaken en wat u beter vroeg boekt.',
+    description: 'Oprichter van LaplandVibes. Ik vertel wat er echt in de villa’s van Lapland is en wat u op tijd moet boeken.',
   },
   sv: {
-    description: 'Grundare av LaplandVibes. Villor med glastak, privata bastur och utsikt över fjällen. Jag berättar vilka villor som verkligen lever upp till priset och vad det är klokt att boka i god tid.',
+    description: 'Grundare av LaplandVibes. Jag berättar vad som verkligen finns i Lapplands villor och vad som är bra att boka i god tid.',
   },
 };
