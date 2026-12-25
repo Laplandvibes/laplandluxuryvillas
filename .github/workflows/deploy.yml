@@ -1,4 +1,4 @@
-name: Deploy to Cloudflare Pages
+name: Esikatselu (ei julkaise)
 
 # =============================================================================
 # Self-contained build: this repo vendors everything it needs from the private
@@ -29,7 +29,8 @@ name: Deploy to Cloudflare Pages
 
 on:
   push:
-    branches: [main]
+    branches: [esikatselu-yhteiset]
+
   workflow_dispatch:
 
 # One deploy at a time per branch. A push that arrives while a deploy is
@@ -88,6 +89,7 @@ jobs:
           node-version: "24"
 
       - name: LV-portit — dist
+        continue-on-error: true
         if: ${{ vars.LV_PORTIT_POIS != '1' && steps.lvops.outcome == 'success' }}
         env:
           SIVUSTO_DIR: laplandluxuryvillas-new
@@ -116,4 +118,4 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandluxuryvillas-com --branch=main
+          command: pages deploy dist --project-name=laplandluxuryvillas-com --branch=yhteiset
