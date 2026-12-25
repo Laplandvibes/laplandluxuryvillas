@@ -232,11 +232,12 @@ export function destinationFaqItems(slug: string, lang: Lang): FaqItem[] {
   const f: DestinationFacts | undefined = destinationFacts(slug)
   if (!f) return []
   const t = L[lang] ?? L.en
-  const band = AURORA_BANDS[f.auroraBand]
+  // Inarille Ilmatieteen laitos ei anna omaa lukua, joten kysymys jää silloin pois.
+  const band = f.auroraBand ? AURORA_BANDS[f.auroraBand] : undefined
   const p = f.name
   const items: FaqItem[] = [
     { q: `${p}: ${t.qArrive}`, a: t.aArrive(f.airport.name, f.airport.iata, f.airport.distanceKm.value, factText(f.airport.distanceKm.note, lang) ?? '') },
-    { q: `${p}: ${t.qAurora}`, a: t.aAurora(band.nightsIn[0], band.nightsIn[1], band.reference) },
+    ...(band ? [{ q: `${p}: ${t.qAurora}`, a: t.aAurora(band.nightsIn[0], band.nightsIn[1], band.reference) }] : []),
     {
       q: `${p}: ${t.qWhen}`,
       a: [t.aWhenAurora, f.ski ? t.aWhenSki : '', t.aWhenSummer].filter(Boolean).join(' '),
