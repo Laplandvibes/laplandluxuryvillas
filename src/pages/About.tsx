@@ -7,6 +7,7 @@ import Page from '../components/Page'
 import InquiryBand from '../components/InquiryBand'
 import NewsletterSection from '../components/NewsletterSection'
 import { useLang } from '../i18n/useLang'
+import { sisterHref } from '../lib/sisterHref'
 import { COPY } from '../locales/copy'
 import { getPageSeo } from '../lib/pageSeo'
 import { withCounts } from '../lib/copyCounts'
@@ -70,7 +71,7 @@ export default function About() {
                   <p key={i}>
                     {p.pre}
                     <a
-                      href={p.href}
+                      href={sisterHref(p.href, lang)}
                       className="text-[color:var(--color-brass)] hover:text-[color:var(--color-brass-bright)] underline underline-offset-4"
                     >
                       {p.label}
