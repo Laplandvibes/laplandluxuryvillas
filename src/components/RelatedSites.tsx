@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
+import { sisterHref } from '../lib/sisterHref'
 import PhotoCredit from './PhotoCredit'
 import { creditFor } from '../data/photoCredits'
 import { COPY as SITE_COPY } from '../locales/copy'
@@ -185,7 +186,7 @@ export default function RelatedSites() {
             return (
               <a
                 key={card.href}
-                href={card.href}
+                href={sisterHref(card.href, lang)}
                 target="_blank"
                 rel="noopener"
                 className="group card-onyx p-5 sm:p-7 flex flex-col"
