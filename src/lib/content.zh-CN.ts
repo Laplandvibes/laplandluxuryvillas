@@ -1,12 +1,10 @@
 import type { Villa } from './villas';
 import type { Destination } from './destinations';
-import type { Experience } from './experiences';
 
 type VillaOv = Partial<Pick<Villa, 'tagline' | 'copy' | 'signature'>>;
 type DestOv = Partial<Pick<Destination, 'position' | 'copy' | 'highlights' | 'arrival' | 'auroraNote'>>;
-type ExpOv = Partial<Pick<Experience, 'hook' | 'copy' | 'available'>>;
 
-const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; experiences: Record<string, ExpOv> } = {
+const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; } = {
   villas: {
     'kakslauttanen-glass-igloo-suite': {
       tagline: '用 kelo 古松原木建成的木屋，卧室上方是玻璃屋顶。屋内还有私人桑拿和壁炉。',
@@ -204,8 +202,6 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       arrival: '从基蒂莱机场（KTT）到于拉斯耶尔维 35 公里，到阿卡斯隆波洛 50 公里。开车到阿卡斯隆波洛约 50 分钟。',
       auroraNote: '村子很小，附近就有黑暗的地方。天晴时，沿着滑雪道走一走，或走到湖边。在索丹屈莱的纬度，天黑又晴朗的夜晚，平均每两晚就有一晚能看到极光。',
     },
-  },
-  experiences: {
   },
 };
 

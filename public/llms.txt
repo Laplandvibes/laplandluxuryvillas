@@ -1,24 +1,36 @@
 # LaplandLuxuryVillas
 
-> A private collection of villas and suites in Finnish Lapland: glass-roof aurora cabins, designer suites and a lakeside retreat across five destinations.
+> Eight villas and suites in five places in Finnish Lapland: glass-roof cabins and igloos, hotel suites and a holiday apartment. Each page tells how many people fit, what the room has and how to get there. The facts come from the properties' own websites. You book directly with the property or on its booking page. LaplandLuxuryVillas does not own the villas or take payments.
 
 ## Main pages
 
-- [Home](https://laplandluxuryvillas.com/): Private villas, glass igloos and aurora lodges in Finnish Lapland
-- [Villas](https://laplandluxuryvillas.com/villas/): The villa collection
-- [Suites](https://laplandluxuryvillas.com/suites/): Designer suites
-- [Destinations](https://laplandluxuryvillas.com/destinations/): Rovaniemi, Levi, Ylläs, Saariselkä and Inari
-- [Experiences](https://laplandluxuryvillas.com/experiences/): Experiences around the stays
-- [Midnight sun](https://laplandluxuryvillas.com/midnight-sun/): Summer and midnight sun stays
-- [About](https://laplandluxuryvillas.com/about/): About the collection
-- [Private inquiry](https://laplandluxuryvillas.com/private-inquiry/): Send dates and headcount, get a shortlist by reply
+- [Home](https://laplandluxuryvillas.com/): Pick the number of guests and the place, and see which villas fit
+- [Villas](https://laplandluxuryvillas.com/villas/): All eight side by side, with a filter for guests, place and type
+- [Suites](https://laplandluxuryvillas.com/suites/): Hotel suites and glass-roof rooms
+- [Destinations](https://laplandluxuryvillas.com/destinations/): Saariselkä, Inari, Rovaniemi, Levi and Ylläs compared by airport distance, aurora, skiing and national park
+- [Private trips](https://laplandluxuryvillas.com/experiences/): Private aurora, snowmobile and reindeer trips, each with its own booking page
+- [Midnight sun](https://laplandluxuryvillas.com/midnight-sun/): What summer is like and which places are open
+- [Private inquiry](https://laplandluxuryvillas.com/private-inquiry/): Send dates and the number of guests, and a person replies within one working day
+- [News](https://laplandluxuryvillas.com/news/): New hotels and villas in Lapland, with sources
+- [About](https://laplandluxuryvillas.com/about/): Who runs the site and how it is funded
+
+## Villas and suites
+
+- [Kakslauttanen Kelo-Glass Igloo](https://laplandluxuryvillas.com/villas/kakslauttanen-glass-igloo-suite/): Saariselkä, up to 6 guests
+- [ArcticScene Executive Suite](https://laplandluxuryvillas.com/villas/arctic-treehouse-suite/): Arctic TreeHouse Hotel, Rovaniemi, up to 5 guests
+- [Aurora Village Glass Cabin](https://laplandluxuryvillas.com/villas/aurora-village-glass-cabin/): Ivalo in Inari, up to 4 guests
+- [Levin Iglut Golden Crown](https://laplandluxuryvillas.com/villas/levin-iglut-golden-crown/): Levi, up to 4 guests
+- [Nellim Aurora Cabin](https://laplandluxuryvillas.com/villas/wilderness-hotel-nellim-aurora-bubble/): Wilderness Hotel Nellim, Inari, up to 4 guests
+- [Star Arctic Scenic View Suite](https://laplandluxuryvillas.com/villas/star-arctic-suite/): Star Arctic Hotel, Saariselkä, up to 4 guests
+- [Apukka Aurora Cabin](https://laplandluxuryvillas.com/villas/apukka-resort-aurora-cabin/): Apukka Resort, Rovaniemi, up to 4 guests
+- [Saaga Holiday Apartment](https://laplandluxuryvillas.com/villas/lapland-hotels-saaga-apartment/): Lapland Hotels Saaga, Ylläs, up to 8 guests
 
 ## Languages
 
-English (default), Finnish (/fi/), Swedish (/sv/), German (/de/), French (/fr/), Spanish (/es/), Italian (/it/), Dutch (/nl/), Japanese (/ja/), Brazilian Portuguese (/br/), Chinese (/cn/), Korean (/kr/)
+English (default, no prefix), Finnish (/fi), German (/de), Japanese (/ja), Spanish (/es), Brazilian Portuguese (/br), Simplified Chinese (/cn), Korean (/kr), French (/fr), Italian (/it), Dutch (/nl), Swedish (/sv)
 
 ## Network
 
-- [LaplandVibes hub](https://laplandvibes.com/)
-- [Sitemap](https://laplandluxuryvillas.com/sitemap.xml)
-- Contact: info@laplandvibes.com
+- Hub: https://laplandvibes.com/
+- Sitemap: https://laplandluxuryvillas.com/sitemap.xml
+- Contact: private@laplandvibes.com

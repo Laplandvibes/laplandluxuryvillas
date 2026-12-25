@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "ラップランドの高級ヴィラ、オーロラを望むプライベート邸宅",
+    "description": "ラップランドのプライベートヴィラとスイート。ガラス天井のキャビン、オーロラを望むデザイナーズスイート、ユッラスのアパートメント。予約は宿と直接行えます。",
+    "h1": "ラップランドの高級ヴィラ"
+  },
+  "/about": {
+    "title": "私たちについて｜LaPeso Oy、フィンランド・ラップランド",
+    "description": "ラップランドのヴィラとスイートを集めた小さなコレクション。フィンランド・ラップランドのLaPeso Oyが、LaplandVibesネットワークの一員として運営しています。",
+    "h1": "誰が運営し、何をしないか"
+  },
+  "/contact": {
+    "title": "お問い合わせ",
+    "description": "お問い合わせはprivate@laplandvibes.comへ。フィンランド・ラップランドのLaPeso Oyが運営しています。報道・提携の窓口も掲載しています。",
+    "h1": "お問い合わせ"
+  },
+  "/cookie-policy": {
+    "title": "クッキーポリシー",
+    "description": "laplandluxuryvillas.comのクッキー使用について。分析は初期状態で無効、フィンランド国旗のバナーから同意した場合のみ有効になります。運営はLaPeso Oy。",
+    "h1": "クッキーポリシー"
+  },
+  "/destinations": {
+    "title": "ラップランドのどこに泊まる｜サーリセルカ、イナリ、レヴィほか",
+    "description": "サーリセルカ、イナリ、ロヴァニエミ、レヴィ、ユッラスを贅沢な旅の視点で比較。オーロラの見える頻度、行き方、各地のヴィラがわかります。",
+    "h1": "ラップランドのどこに泊まる"
+  },
+  "/destinations/inari": {
+    "title": "イナリの高級ヴィラとスイート｜フィンランド・ラップランド",
+    "description": "ご紹介する中で最も北の地域。ガラス天井のキャビンはイヴァロとネッリム村にあります。イナリ湖とサーミ文化、冬の暗い夜空も魅力です。",
+    "h1": "イナリの高級ヴィラとスイート",
+    "h2": {
+      "sijainti": "どれほど北か、そしてどう着くか",
+      "valo": "イナリのオーロラと日照、月ごとの目安",
+      "huvilat": "イナリのヴィラとスイート",
+      "retket": "イナリのプライベートツアー",
+      "kysy": "プライベートなInariの旅を計画する"
+    }
+  },
+  "/destinations/levi": {
+    "title": "レヴィの高級ヴィラとスイート｜フィンランド・ラップランド",
+    "description": "レヴィはゲレンデ、レストラン、ホテルが一つの村に集まるスキーリゾート。ご紹介するガラスイグルーは、村から10キロのウツヴァーラの斜面にあります。",
+    "h1": "レヴィの高級ヴィラとスイート",
+    "h2": {
+      "sijainti": "どれほど北か、そしてどう着くか",
+      "valo": "レヴィのオーロラと日照、月ごとの目安",
+      "huvilat": "レヴィのヴィラとスイート",
+      "retket": "レヴィのプライベートツアー",
+      "kysy": "プライベートなLeviの旅を計画する"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "ロヴァニエミの高級ヴィラとスイート｜フィンランド・ラップランド",
+    "description": "飛行機で行きやすいラップランドの中心都市。街の外の森にあるスイートとガラスイグルーをご紹介します。空港から中心部までは車で10〜15分です。",
+    "h1": "ロヴァニエミの高級ヴィラとスイート",
+    "h2": {
+      "sijainti": "どれほど北か、そしてどう着くか",
+      "valo": "ロヴァニエミのオーロラと日照、月ごとの目安",
+      "huvilat": "ロヴァニエミのヴィラとスイート",
+      "retket": "ロヴァニエミのプライベートツアー",
+      "kysy": "プライベートなRovaniemiの旅を計画する"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "サーリセルカの高級ヴィラとスイート｜フィンランド・ラップランド",
+    "description": "国立公園に隣接するサーリセルカのスイートとガラス天井のキャビン。Star Arcticはカウニスパーの丘に、Kakslauttanenは村の南にあります。",
+    "h1": "サーリセルカの高級ヴィラとスイート",
+    "h2": {
+      "sijainti": "どれほど北か、そしてどう着くか",
+      "valo": "サーリセルカのオーロラと日照、月ごとの目安",
+      "huvilat": "サーリセルカのヴィラとスイート",
+      "retket": "サーリセルカのプライベートツアー",
+      "kysy": "プライベートなSaariselkäの旅を計画する"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "ユッラスの高級ヴィラとスイート｜フィンランド・ラップランド",
+    "description": "山の両側に小さな村が一つずつあり、パッラス・ユッラストゥントゥリ国立公園に隣接。ご紹介するアパートメントはユッラスヤルヴィのゴンドラの近くです。",
+    "h1": "ユッラスの高級ヴィラとスイート",
+    "h2": {
+      "sijainti": "どれほど北か、そしてどう着くか",
+      "valo": "ユッラスのオーロラと日照、月ごとの目安",
+      "huvilat": "ユッラスのヴィラとスイート",
+      "retket": "ユッラスのプライベートツアー",
+      "kysy": "プライベートなYlläsの旅を計画する"
+    }
+  },
+  "/experiences": {
+    "title": "ラップランドのプライベートツアー｜オーロラ、スノーモービル",
+    "description": "予約できるラップランドのプライベートツアー。オーロラハンティング、スノーモービルとトナカイのサファリ、スノービレッジ、タラバガニのサファリ。運営は各社です。",
+    "h1": "ラップランドのプライベートツアー"
+  },
+  "/midnight-sun": {
+    "title": "ラップランドの白夜｜夏の高級ヴィラ",
+    "description": "ロヴァニエミでは6月6日から7月7日まで太陽が沈まず、北へ行くほど期間は長くなります。夏に営業しているラップランドのヴィラをご覧ください。",
+    "h1": "ラップランドの白夜"
+  },
+  "/news": {
+    "title": "ラップランドの高級旅行ニュース",
+    "description": "フィンランド・ラップランドの高級旅行に関するニュース。新しいホテルやヴィラ、航空便、運営企業の動きを、出典へのリンクとともに伝えます。",
+    "h1": "ラップランドの高級旅行ニュース"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora、ムオニオのトラッシエッピで開業",
+    "description": "Arcoraが12月14日、ムオニオのトラッシエッピに開業しました。家族経営の企業Harrinivaが3300万ユーロを投じた、ホテルとヴィラの施設です。",
+    "h1": "Arcora、ムオニオで12月14日開業"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "ロヴァニエミ・オッレロンヴァーラ、新しいガラスイグルーと料金",
+    "description": "ロヴァニエミ近郊のオッレロンヴァーラ（Olleronvaara）で、宿泊用の建物300棟超が建築許可を得ました。新しいガラスイグルーの一泊料金の幅も紹介。",
+    "h1": "ロヴァニエミ新ガラスイグルー、年末2,000ユーロ超"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra、ベンチャー・ラップランドが過半数を取得",
+    "description": "投資会社ベンチャー・ラップランドが、ロヴァニエミの高級旅行グループArctraの過半数を取得し、市の近郊に新たな宿泊施設を建てる計画を示しました。",
+    "h1": "ベンチャー・ラップランドが高級旅行グループArctraの過半数を取得"
+  },
+  "/privacy": {
+    "title": "プライバシーポリシー",
+    "description": "LaplandLuxuryVillas（運営はLaPeso Oy）の個人データの取り扱いについて。収集する情報、利用目的、プライベートなお問い合わせの扱いを説明します。",
+    "h1": "プライバシーポリシー"
+  },
+  "/private-inquiry": {
+    "title": "プライベートお問い合わせ｜ラップランドのヴィラ",
+    "description": "人数、日程、ご希望をお知らせください。担当者が読み、1営業日以内にご提案をお返しします。アカウント登録は不要です。",
+    "h1": "プライベートなお問い合わせ"
+  },
+  "/suites": {
+    "title": "ラップランドのデザイナーズスイート｜ガラス天井とオーロラ",
+    "description": "ラップランドのスイートとガラス天井のキャビン。Star Arctic、Arctic TreeHouse、Kakslauttanen、Levin Iglutなど。予約は宿と直接行えます。",
+    "h1": "ラップランドのデザイナーズスイート"
+  },
+  "/terms": {
+    "title": "利用規約",
+    "description": "laplandluxuryvillas.comの利用に適用される規約。フィンランドのLaPeso Oyが運営しています。本ウェブサイトをご利用いただくには、本規約に同意していただく必要があります。",
+    "h1": "利用規約"
+  },
+  "/villas": {
+    "title": "フィンランドの高級ヴィラ｜ガラス天井のキャビンとスイート",
+    "description": "フィンランド・ラップランドの宿を紹介します。ガラス天井のオーロラキャビン、デザイナーズスイート、ユッラスのゲレンデ下のアパートメントがあります。",
+    "h1": "フィンランドの高級ヴィラ"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin｜ロヴァニエミのガラスイグルー",
+    "description": "Apukka Resort, Rovaniemi. 専用バスルームと、暖房付きのガラス天井を備えたガラスイグルー。同じ敷地にハスキーとトナカイがいます。",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "ロヴァニエミのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse ArcticScene Executive Suite｜ロヴァニエミ",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. 森の中の広いスイート。専用サウナと、暖炉のあるガラス張りのテラス付き。サンタクロース村へは歩いて行けます。",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "ロヴァニエミのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo｜イナリのガラスキャビン",
+    "description": "Aurora Village Ivalo, Inari. イヴァロにあるガラス天井のキャビン。空港から車で約15分、料金には朝食が含まれます。",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "イナリのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo｜サーリセルカのガラスイグルー",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. ケロ松の丸太で建てたキャビン。寝室の上はガラス天井で、専用サウナと暖炉があります。",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "サーリセルカのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga｜ユッラスのアパートメント",
+    "description": "Lapland Hotels Saaga, Ylläs. ユッラスヤルヴィの独立したアパートメント。ゴンドラまで300メートル、サウナ付きで朝食も含まれます。",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "ユッラスのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown｜レヴィのガラスイグルー",
+    "description": "Levin Iglut, Levi. ウツヴァーラの斜面に建つガラスイグルー。レヴィの村から10キロです。営業は8月下旬から4月上旬まで。",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "レヴィのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite｜サーリセルカ",
+    "description": "Star Arctic Hotel, Saariselkä. カウニスパーの丘に建つ2階建てのスイート。ロフトのベッドは大きな窓のそばにあります。大人2名と子ども2名まで泊まれます。",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "サーリセルカのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin｜イナリのガラスキャビン",
+    "description": "Wilderness Hotel Nellim, Inari. イナリ湖に近いネッリム村にある、ガラス天井のキャビン。冬のシーズンは11月下旬から4月上旬までです。",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "チェックイン時に実際に確認できる6つのポイント",
+      "kysy": "イナリのヴィラについて問い合わせる",
+      "muut": "ラップランドのほかのヴィラとスイート"
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "Ville di lusso in Lapponia, residenze private sotto l'aurora",
+    "description": "Ville e suite private in Lapponia. Chalet con tetto di vetro, suite di design sotto l’aurora e un appartamento a Ylläs. Prenota direttamente con la struttura.",
+    "h1": "Ville di lusso in Lapponia"
+  },
+  "/about": {
+    "title": "Chi siamo. LaPeso Oy, Lapponia finlandese",
+    "description": "Una piccola selezione di ville e suite in Lapponia. Il sito è gestito da LaPeso Oy nella Lapponia finlandese, parte della rete LaplandVibes.",
+    "h1": "Chi c’è dietro e che cosa non facciamo"
+  },
+  "/contact": {
+    "title": "Contatti",
+    "description": "Scriva a private@laplandvibes.com. Il sito è gestito da LaPeso Oy dalla Lapponia finlandese. Più sotto i contatti per stampa e collaborazioni.",
+    "h1": "Contatti"
+  },
+  "/cookie-policy": {
+    "title": "Informativa sui cookie",
+    "description": "Uso dei cookie su laplandluxuryvillas.com. Analisi negata di default fino al consenso tramite il banner con bandiera finlandese. Gestito da LaPeso Oy.",
+    "h1": "Informativa sui cookie"
+  },
+  "/destinations": {
+    "title": "Dove dormire in Lapponia. Saariselkä, Inari, Rovaniemi, Levi",
+    "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs a confronto per un viaggio di lusso. Quanto spesso si vede l’aurora, come arrivare e quali ville ci sono.",
+    "h1": "Dove dormire in Lapponia"
+  },
+  "/destinations/inari": {
+    "title": "Inari, ville di lusso e suite nella Lapponia finlandese",
+    "description": "La nostra destinazione più a nord. Gli chalet con tetto di vetro del nostro elenco sono a Ivalo e Nellim. Qui ci sono anche il lago Inari e la cultura sami.",
+    "h1": "Inari, ville di lusso e suite",
+    "h2": {
+      "sijainti": "Quanto a nord, e come si arriva",
+      "valo": "Aurora e luce a Inari, mese per mese",
+      "huvilat": "Ville e suite a Inari",
+      "retket": "Tour privati a Inari",
+      "kysy": "Pianifichi un viaggio privato a Inari"
+    }
+  },
+  "/destinations/levi": {
+    "title": "Levi, ville di lusso e suite nella Lapponia finlandese",
+    "description": "A Levi piste, ristoranti e hotel sono nello stesso villaggio. Gli igloo di vetro della nostra selezione sono a Utsuvaara, a dieci chilometri.",
+    "h1": "Levi, ville di lusso e suite",
+    "h2": {
+      "sijainti": "Quanto a nord, e come si arriva",
+      "valo": "Aurora e luce a Levi, mese per mese",
+      "huvilat": "Ville e suite a Levi",
+      "retket": "Tour privati a Levi",
+      "kysy": "Pianifichi un viaggio privato a Levi"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "Rovaniemi, ville di lusso e suite nella Lapponia finlandese",
+    "description": "La capitale della Lapponia, facile da raggiungere in aereo. Suite e igloo di vetro nel bosco, fuori città. L’aeroporto è a 10–15 minuti d’auto dal centro.",
+    "h1": "Rovaniemi, ville di lusso e suite",
+    "h2": {
+      "sijainti": "Quanto a nord, e come si arriva",
+      "valo": "Aurora e luce a Rovaniemi, mese per mese",
+      "huvilat": "Ville e suite a Rovaniemi",
+      "retket": "Tour privati a Rovaniemi",
+      "kysy": "Pianifichi un viaggio privato a Rovaniemi"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "Saariselkä, ville di lusso e suite nella Lapponia finlandese",
+    "description": "Suite e chalet con tetto di vetro accanto al parco nazionale Urho Kekkonen. Star Arctic è sul monte Kaunispää, Kakslauttanen a sud del villaggio.",
+    "h1": "Saariselkä, ville di lusso e suite",
+    "h2": {
+      "sijainti": "Quanto a nord, e come si arriva",
+      "valo": "Aurora e luce a Saariselkä, mese per mese",
+      "huvilat": "Ville e suite a Saariselkä",
+      "retket": "Tour privati a Saariselkä",
+      "kysy": "Pianifichi un viaggio privato a Saariselkä"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "Ylläs, ville di lusso e suite nella Lapponia finlandese",
+    "description": "Due piccoli villaggi ai lati opposti del monte, accanto al parco nazionale Pallas-Yllästunturi. L’appartamento è a Ylläsjärvi, vicino alla cabinovia.",
+    "h1": "Ylläs, ville di lusso e suite",
+    "h2": {
+      "sijainti": "Quanto a nord, e come si arriva",
+      "valo": "Aurora e luce a Ylläs, mese per mese",
+      "huvilat": "Ville e suite a Ylläs",
+      "retket": "Tour privati a Ylläs",
+      "kysy": "Pianifichi un viaggio privato a Ylläs"
+    }
+  },
+  "/experiences": {
+    "title": "Tour privati in Lapponia. Aurora, motoslitta e renne",
+    "description": "Prenoti un tour privato in Lapponia. Caccia all’aurora, safari in motoslitta e con le renne, un villaggio di neve e il safari del granchio reale.",
+    "h1": "Tour privati in Lapponia"
+  },
+  "/midnight-sun": {
+    "title": "Sole di mezzanotte in Lapponia. Ville di lusso in estate",
+    "description": "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio, e più a nord ancora più a lungo. Scopra quali ville in Lapponia sono aperte in estate.",
+    "h1": "Sole di mezzanotte in Lapponia"
+  },
+  "/news": {
+    "title": "Notizie sui viaggi di lusso in Lapponia",
+    "description": "Notizie sui viaggi di lusso nella Lapponia finlandese. Nuovi hotel e ville, voli e le aziende che ci sono dietro. Ogni articolo rimanda alle fonti.",
+    "h1": "Notizie sui viaggi di lusso in Lapponia"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora ha aperto a Torassieppi, nel comune di Muonio",
+    "description": "Arcora Boutique Hotel & Villas ha aperto a Torassieppi, a Muonio, il 14 dicembre con un investimento di 33 milioni di euro dell'azienda familiare Harriniva.",
+    "h1": "Arcora ha aperto a Muonio il 14 dicembre"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "Olleronvaara, Rovaniemi. I nuovi igloo di vetro e i prezzi",
+    "description": "A Olleronvaara, vicino a Rovaniemi, oltre 300 edifici ricettivi hanno il permesso di costruire. Scopra come cambia il prezzo di una notte negli igloo di vetro.",
+    "h1": "Nuovi igloo di vetro a Rovaniemi. Sotto Natale oltre 2.000 €"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra. Venture Lapland entra nel lusso di Rovaniemi",
+    "description": "Venture Lapland ha acquisito la maggioranza del gruppo di viaggi di lusso Arctra, di Rovaniemi, e prevede di costruire nuova capacità vicino alla città.",
+    "h1": "Venture Lapland prende la maggioranza del gruppo di viaggi di lusso Arctra"
+  },
+  "/privacy": {
+    "title": "Informativa sulla privacy",
+    "description": "Come LaplandLuxuryVillas (LaPeso Oy) tratta i Suoi dati. Che cosa raccogliamo, a che cosa serve e che cosa accade alla richiesta privata.",
+    "h1": "Informativa sulla privacy"
+  },
+  "/private-inquiry": {
+    "title": "Richiesta privata. Ville e suite in Lapponia",
+    "description": "Ci dica quanti siete, le date e le preferenze. Una persona legge il messaggio e risponde con proposte entro un giorno lavorativo. Non serve un account.",
+    "h1": "Richiesta privata"
+  },
+  "/suites": {
+    "title": "Suite di design in Lapponia. Tetto di vetro e aurora",
+    "description": "Suite e chalet con tetto di vetro in Lapponia. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut e Aurora Village. Prenota con la struttura.",
+    "h1": "Suite di design in Lapponia"
+  },
+  "/terms": {
+    "title": "Termini di servizio",
+    "description": "Termini che regolano l'uso di laplandluxuryvillas.com. Gestito da LaPeso Oy in Finlandia.",
+    "h1": "Termini di servizio"
+  },
+  "/villas": {
+    "title": "Ville di lusso in Finlandia. Suite e chalet con tetto di vetro",
+    "description": "Alloggi privati nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste.",
+    "h1": "Ville di lusso in Finlandia"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin, igloo di vetro a Rovaniemi",
+    "description": "Apukka Resort, Rovaniemi. Un igloo di vetro con bagno privato e tetto di vetro riscaldato. Gli husky e le renne sono nello stesso resort.",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Rovaniemi",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite spaziosa nel bosco, con sauna privata e terrazza vetrata con camino. Il Villaggio di Babbo Natale si raggiunge a piedi.",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Rovaniemi",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo, chalet con tetto di vetro a Inari",
+    "description": "Aurora Village Ivalo, Inari. Uno chalet con tetto di vetro a Ivalo, a circa 15 minuti d’auto dall’aeroporto. La colazione è inclusa.",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Inari",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo, igloo di vetro a Saariselkä",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. Uno chalet in tronchi di pino kelo con tetto di vetro sopra la camera, sauna privata e camino.",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Saariselkä",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga, appartamento a Ylläs",
+    "description": "Lapland Hotels Saaga, Ylläs. Un appartamento indipendente a Ylläsjärvi, a 300 metri dalla cabinovia. Ha la sauna e la colazione è inclusa.",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Ylläs",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown, igloo di vetro a Levi",
+    "description": "Levin Iglut, Levi. Igloo di vetro sul pendio di Utsuvaara, a dieci chilometri dal villaggio di Levi. Aperto da fine agosto a inizio aprile.",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Levi",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+    "description": "Star Arctic Hotel, Saariselkä. Suite su due livelli sul monte Kaunispää per due adulti e due bambini. Il letto è sul soppalco, accanto a una grande finestra.",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Saariselkä",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Nellim Aurora Cabin, chalet con tetto di vetro a Inari",
+    "description": "Wilderness Hotel Nellim, Inari. Chalet con tetto di vetro a Nellim, vicino al lago Inari. La stagione invernale va da fine novembre a inizio aprile.",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "Sei cose da verificare all'arrivo",
+      "kysy": "Chieda informazioni sulle ville a Inari",
+      "muut": "Altre ville e suite in Lapponia"
+    }
+  }
+}

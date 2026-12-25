@@ -267,7 +267,9 @@ for (const lang of LANGS) {
   if (u.index) {
     if (len(u.index.seoTitle) > 60) err(`i18n/${lang}`, `index.seoTitle ${len(u.index.seoTitle)} > 60`);
     const d = len(u.index.description);
-    if (d < 70 || d > 160) err(`i18n/${lang}`, `index.description ${d} merkkiä (pitää olla 70–160)`);
+    // ja, ko ja zh-CN: merkki on kaksi kertaa leveämpi, joten 40 riittää (SEO-asiantuntija 24.12.2026).
+    const alin = ['ja', 'ko', 'zh-CN'].includes(lang) ? 40 : 70;
+    if (d < alin || d > 160) err(`i18n/${lang}`, `index.description ${d} merkkiä (pitää olla ${alin}–160)`);
     for (const s of Object.values(u.index)) punctuation(`i18n/${lang}`, lang, s);
   }
 }
@@ -318,7 +320,9 @@ for (const slug of existsSync(ART_DIR) ? readdirSync(ART_DIR).sort() : []) {
     const seo = t.seoTitle || t.title || '';
     if (len(seo) > 60) err(w, `hakuotsikko ${len(seo)} > 60 merkkiä: "${seo}"`);
     const d = len(t.description);
-    if (d < 70 || d > 160) err(w, `metakuvaus ${d} merkkiä (pitää olla 70–160)`);
+    // ja, ko ja zh-CN: merkki on kaksi kertaa leveämpi, joten 40 riittää (SEO-asiantuntija 24.12.2026).
+    const alaraja = ['ja', 'ko', 'zh-CN'].includes(lang) ? 40 : 70;
+    if (d < alaraja || d > 160) err(w, `metakuvaus ${d} merkkiä (pitää olla ${alaraja}–160)`);
     const sig = (t.body || []).map(signature).join(' | ');
     if (sig !== enSig) err(w, `rungon rakenne poikkeaa englannista:\n      en: ${enSig}\n      ${lang}: ${sig}`);
 
@@ -360,10 +364,18 @@ if (CHECK) process.exit(0);
 
 // ── 5. Ryömittävän rungon tekstit ─────────────────────────────────────────────
 rmSync(CACHE, { recursive: true, force: true });
+// [LV-KESKUSLINKIT 2026-12-24] Linkkilohko (t: "link") menee HTML:ään oikeana linkkinä, kuten Prose.tsx sen piirtää. Ennen tätä mukaan pääsi vain lause, joten jutusta ei ollut palvelimen HTML:ssä
+// yhtään linkkiä keskuksen sivulle. _prerender_crawlable_body.mjs (escInline) päästää läpi vain tämän <a href> -muodon.
+const linkkirivi = (b, i, body, lang) => {
+  const { prefix } = LOCALES.find((L) => L.lang === lang);
+  const linkki = `<a href="${`${SITE}${prefix}${b.href}`.replace(/\/?$/, '/')}">${b.label}</a>`;
+  // Sama järjestys kuin sivulla: linkki ensin, ja sama lause vain ensimmäisen linkin perässä.
+  return body.slice(0, i).some((x) => x.t === 'link' && x.text === b.text) ? linkki : `${linkki} ${b.text}`;
+};
 for (const a of articles) {
   for (const lang of LANGS) {
     const t = a.texts[lang];
-    const parts = [t.dek, ...(t.body || []).flatMap((b) => (b.t === 'embed' ? [b.title, (b.items || []).join('; '), b.text] : blockStrings(b).filter((s) => !s.startsWith('/')))).filter(Boolean)];
+    const parts = [t.dek, ...(t.body || []).flatMap((b, i, body) => (b.t === 'link' ? [linkkirivi(b, i, body, lang)] : b.t === 'embed' ? [b.title, (b.items || []).join('; '), b.text] : blockStrings(b).filter((s) => !s.startsWith('/')))).filter(Boolean)];
     const dir = join(CACHE, a.slug);
     mkdirSync(dir, { recursive: true });
     writeFileSync(join(dir, `${lang}.json`), JSON.stringify(parts, null, 1), 'utf-8');

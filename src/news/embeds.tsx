@@ -6,10 +6,7 @@
  * Kymmenkertaistaminen on luku, jonka lukija näkee vasta kun molemmat ovat samalla
  * viivalla — neljä erillistä laattaa ei näyttäisi sitä (11-artikkelin-viimeistely §3).
  *
- * §3b: yksi aksenttiväri (messinki) koko objektissa, tavoite merkitään MUODOLLA
- * (ääriviiva + katkoviiva), ei toisella värillä. Selitteet 15 px ja 85 % peitolla,
- * ei liikettä eikä gradienttia. Luvut leipäkirjasimella — otsikkokirjasin on serif
- * eikä sisällä CJK-merkkejä.
+ * Yksi väri koko kuvassa. Tavoite erottuu muodosta (ääriviiva ja katkoviiva), ei toisesta väristä. Tyylit: villat.css, kohta "Uutiset".
  *
  * Luvut tulevat meta.jsonin `embeds`-lohkosta (kieliriippumaton data), kielikohtaiset
  * selitteet artikkelin `items`-listasta, jonka portti vertaa englantiin.

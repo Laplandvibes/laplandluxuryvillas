@@ -1,12 +1,10 @@
 import type { Villa } from './villas';
 import type { Destination } from './destinations';
-import type { Experience } from './experiences';
 
 type VillaOv = Partial<Pick<Villa, 'tagline' | 'copy' | 'signature'>>;
 type DestOv = Partial<Pick<Destination, 'position' | 'copy' | 'highlights' | 'arrival' | 'auroraNote'>>;
-type ExpOv = Partial<Pick<Experience, 'hook' | 'copy' | 'available'>>;
 
-const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; experiences: Record<string, ExpOv> } = {
+const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; } = {
   villas: {
     'kakslauttanen-glass-igloo-suite': {
       tagline: 'Uma cabana de troncos de pinho kelo com teto de vidro sobre o quarto. Tem sauna própria e lareira.',
@@ -204,8 +202,6 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       arrival: 'Do aeroporto de Kittilä (KTT) são 35 quilômetros até Ylläsjärvi e 50 até Äkäslompolo. Até Äkäslompolo são cerca de 50 minutos de carro.',
       auroraNote: 'As vilas são pequenas, então o escuro está sempre perto. Com céu limpo, caminhe ao longo de uma trilha de esqui ou até a beira do lago. Na latitude de Sodankylä, a aurora aparece em média em uma a cada duas noites escuras e de céu limpo.',
     },
-  },
-  experiences: {
   },
 };
 

@@ -1,102 +1,152 @@
 {
   "/": {
     "en": {
-      "title": "Lapland Luxury Villas: Private Aurora Residences & Suites",
-      "description": "A private collection of Lapland's most distinctive villas and suites: glass-roof cabins, designer aurora suites, one lakeside retreat."
+      "title": "Lapland Luxury Villas, Private Aurora Residences and Suites",
+      "description": "Private villas and suites in Finnish Lapland. Glass-roof cabins, designer suites under the aurora and an apartment at Ylläs. Book direct with the property."
     },
     "fi": {
-      "title": "Lapin luksushuvilat: yksityiset revontuli-residenssit",
-      "description": "Yksityinen kokoelma Lapin hienoimpia huviloita ja sviittejä: lasikattomökkejä, design-revontulisviittejä, yksi rantakohde. Hinnat kohteiden sivuilta."
+      "title": "Lapin luksushuvilat ja luksusmökit omaan rauhaan",
+      "description": "Yksityisiä huviloita ja sviittejä Lapissa. Lasikattoisia mökkejä ja design-sviittejä revontulien alla sekä huoneisto Ylläksellä. Varaat suoraan kohteesta."
     },
     "de": {
-      "title": "Luxusvillen in Lappland: private Polarlicht-Residenzen",
-      "description": "Eine private Auswahl der eigenständigsten Villen und Suiten Lapplands: Glasdach-Hütten, Designer-Polarlichtsuiten, ein Seeufer-Refugium."
+      "title": "Luxusvillen in Lappland, private Polarlicht-Residenzen",
+      "description": "Private Villen und Suiten in Lappland. Hütten mit Glasdach, Designer-Suiten unter dem Polarlicht und ein Apartment in Ylläs. Sie buchen direkt beim Haus."
     },
     "ja": {
-      "title": "ラップランド ラグジュアリーヴィラ｜プライベート・オーロラ邸宅",
-      "description": "ラップランド屈指のヴィラとスイートを集めた非公開コレクション。ガラス天井のキャビン、オーロラを望むデザイナーズスイート、湖畔の一軒。料金は各宿の予約ページに。"
+      "title": "ラップランドの高級ヴィラ、オーロラを望むプライベート邸宅",
+      "description": "ラップランドのプライベートヴィラとスイート。ガラス天井のキャビン、オーロラを望むデザイナーズスイート、ユッラスのアパートメント。予約は宿と直接行えます。"
     },
     "es": {
-      "title": "Villas de Lujo en Laponia: residencias y suites con auroras",
-      "description": "Colección privada de las villas y suites más singulares de Laponia: cabañas de cristal, suites de diseño y un refugio junto al lago. Tarifas en cada ficha."
+      "title": "Villas de lujo en Laponia, residencias y suites con auroras",
+      "description": "Villas y suites privadas en Laponia. Cabañas de cristal, suites de diseño bajo la aurora y un apartamento en Ylläs. Reserva directa con el alojamiento."
     },
     "pt-BR": {
-      "title": "Vilas de Luxo na Lapônia: residências e suítes sob a aurora",
-      "description": "Coleção privada das vilas e suítes mais singulares da Lapônia: cabanas de vidro, suítes de design e um refúgio à beira do lago. Tarifas em cada página."
+      "title": "Villas de luxo na Lapônia, residências e suítes sob a aurora",
+      "description": "Villas e suítes privadas na Lapônia. Cabanas de vidro, suítes de design sob a aurora e um apartamento em Ylläs. Você reserva direto com a propriedade."
     },
     "zh-CN": {
-      "title": "拉普兰奢华别墅：私属极光宅邸与套房",
-      "description": "拉普兰最具特色的私人别墅与套房的非公开臻选：玻璃屋顶木屋、可赏极光的设计师套房，以及一处湖畔居所。价格见各家自己的预订页面。"
+      "title": "拉普兰奢华别墅，私属极光宅邸与套房",
+      "description": "拉普兰的私人别墅与套房，包括玻璃屋顶木屋、极光下的设计师套房，以及于拉斯的一处公寓。您直接向住宿方预订。"
     },
     "ko": {
-      "title": "라플란드 럭셔리 빌라: 프라이빗 오로라 레지던스",
-      "description": "라플란드에서 가장 개성 있는 빌라와 스위트를 엄선한 프라이빗 컬렉션: 글라스루프 캐빈, 디자이너 오로라 스위트, 호숫가 한 곳. 요금은 각 숙소의 예약 페이지에서."
+      "title": "라플란드 럭셔리 빌라, 프라이빗 오로라 레지던스",
+      "description": "라플란드의 프라이빗 빌라와 스위트입니다. 유리 지붕 캐빈, 오로라 아래 디자이너 스위트, 윌래스의 아파트가 있습니다. 예약은 숙소에서 직접 하세요."
     },
     "fr": {
-      "title": "Villas de luxe en Laponie : résidences aurore privées",
-      "description": "Collection privée des plus belles villas et suites de Laponie : cabanes à toit de verre, suites design, un refuge au bord du lac. Tarifs sur chaque fiche."
+      "title": "Villas et chalets de luxe en Laponie, sous les aurores",
+      "description": "Villas et suites privées en Laponie. Cabanes à toit de verre, suites design sous les aurores et un appartement à Ylläs. Vous réservez en direct."
     },
     "it": {
-      "title": "Ville di lusso in Lapponia: residenze aurora private",
-      "description": "Collezione privata delle più belle ville e suite della Lapponia: cabine con tetto di vetro, suite di design, un rifugio sul lago. Tariffe su ogni scheda."
+      "title": "Ville di lusso in Lapponia, residenze private sotto l'aurora",
+      "description": "Ville e suite private in Lapponia. Chalet con tetto di vetro, suite di design sotto l’aurora e un appartamento a Ylläs. Prenota direttamente con la struttura."
     },
     "nl": {
-      "title": "Luxe villa's in Lapland: privé noorderlichtresidenties",
-      "description": "Privécollectie van Laplands mooiste villa’s en suites: cabines met glazen dak, designsuites onder noorderlicht, één plek aan het meer. Tarieven per huis."
+      "title": "Luxe villa's in Lapland, privéverblijven met noorderlicht",
+      "description": "Privévilla’s en suites in Lapland. Cabins met glazen dak, designsuites onder het noorderlicht en een appartement in Ylläs. U boekt direct bij het verblijf."
     },
     "sv": {
-      "title": "Lyxvillor i Lappland: privata norrskensresidens",
-      "description": "En privat samling av Lapplands finaste villor och sviter: stugor med glastak, designsviter under norrskenet, ett boende vid sjön. Priser hos varje hus."
+      "title": "Lyxvillor i Lappland, privata boenden under norrskenet",
+      "description": "Privata villor och sviter i Lappland. Stugor med glastak, designsviter under norrskenet och en lägenhet i Ylläs. Du bokar direkt hos boendet."
     }
   },
   "/about": {
     "en": {
-      "title": "About, Lapland Luxury Villas, curated from Finland",
-      "description": "A short, curated private collection of Lapland's most distinctive villas and suites, run from Finnish Lapland by LaPeso Oy, part of the LaplandVibes network."
+      "title": "About Us. LaPeso Oy, Finnish Lapland",
+      "description": "A short list of villas and suites in Lapland, run from Finnish Lapland by LaPeso Oy as part of the LaplandVibes network."
     },
     "fi": {
-      "title": "Tietoa, Lapin luksushuvilat, koottu Suomesta",
-      "description": "Tiivis, käsin valittu yksityiskokoelma Lapin hienoimpia huviloita ja sviittejä, jota LaPeso Oy hoitaa Suomen Lapista käsin, osa LaplandVibes-verkostoa."
+      "title": "Tietoa meistä. LaPeso Oy, Suomen Lappi",
+      "description": "Lyhyt lista Lapin huviloita ja sviittejä. Sivustoa pitää LaPeso Oy Suomen Lapista osana LaplandVibes-verkostoa."
     },
     "de": {
-      "title": "Über uns, Luxusvillen in Lappland, kuratiert aus Finnland",
-      "description": "Eine kuratierte Privatsammlung der eigenständigsten Villen und Suiten Lapplands, von LaPeso Oy aus Finnisch-Lappland geführt, Teil des LaplandVibes-Netzwerks."
+      "title": "Über uns. LaPeso Oy aus Finnisch-Lappland",
+      "description": "Eine kurze Liste von Villen und Suiten in Lappland, betrieben von LaPeso Oy aus Finnisch-Lappland, Teil des LaplandVibes-Netzwerks."
     },
     "ja": {
-      "title": "私たちについて｜フィンランド発、厳選のラップランド・ヴィラ",
-      "description": "ラップランド屈指のヴィラとスイートを集めた、小さな非公開コレクション。フィンランド・ラップランドからLaPeso Oyが運営し、LaplandVibesネットワークの一員です。存在理由、提携先、そして手がけないこと。"
+      "title": "私たちについて｜LaPeso Oy、フィンランド・ラップランド",
+      "description": "ラップランドのヴィラとスイートを集めた小さなコレクション。フィンランド・ラップランドのLaPeso Oyが、LaplandVibesネットワークの一員として運営しています。"
     },
     "es": {
-      "title": "Quiénes somos, Villas de Lujo en Laponia, desde Finlandia",
-      "description": "Colección privada de las villas y suites más singulares de Laponia, gestionada desde la Laponia finlandesa por LaPeso Oy, parte de la red LaplandVibes."
+      "title": "Quiénes somos. LaPeso Oy, Laponia finlandesa",
+      "description": "Una pequeña selección de villas y suites en Laponia, gestionada desde la Laponia finlandesa por LaPeso Oy, parte de la red LaplandVibes."
     },
     "pt-BR": {
-      "title": "Sobre, Vilas de Luxo na Lapônia, selecionadas na Finlândia",
-      "description": "Coleção privada das vilas e suítes mais singulares da Lapônia, conduzida a partir da Lapônia finlandesa pela LaPeso Oy, parte da rede LaplandVibes."
+      "title": "Quem somos. LaPeso Oy, Lapônia finlandesa",
+      "description": "Uma pequena seleção de villas e suítes na Lapônia, administrada a partir da Lapônia finlandesa pela LaPeso Oy, parte da rede LaplandVibes."
     },
     "zh-CN": {
-      "title": "关于我们，源自芬兰的拉普兰别墅臻选",
-      "description": "一份精短的拉普兰最具特色别墅与套房私人臻选，由LaPeso Oy在芬兰拉普兰运营，隶属LaplandVibes网络。我们因何而在、与谁合作、又不做什么。"
+      "title": "关于我们，芬兰拉普兰的LaPeso Oy",
+      "description": "一份拉普兰别墅与套房的小合集，由芬兰拉普兰的LaPeso Oy运营，隶属LaplandVibes网络。本站不收取付款，您直接向住宿方预订。"
     },
     "ko": {
-      "title": "소개, 핀란드에서 엄선한 라플란드 럭셔리 빌라",
-      "description": "핀란드 라플란드에서 LaPeso Oy가 운영하는, 라플란드에서 가장 개성 있는 빌라와 스위트를 엄선한 프라이빗 컬렉션, LaplandVibes 네트워크의 일부. 우리가 존재하는 이유, 함께하는 파트너, 하지 않는 일."
+      "title": "소개, 핀란드 라플란드의 LaPeso Oy",
+      "description": "라플란드의 빌라와 스위트를 모은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 LaPeso Oy가 핀란드 라플란드에서 운영합니다."
     },
     "fr": {
-      "title": "À propos, villas de luxe en Laponie, depuis la Finlande",
-      "description": "Une petite collection privée des plus belles villas et suites de Laponie, gérée depuis la Laponie finlandaise par LaPeso Oy, au sein du réseau LaplandVibes."
+      "title": "À propos. LaPeso Oy, Laponie finlandaise",
+      "description": "Une petite sélection de villas et de suites en Laponie, gérée depuis la Laponie finlandaise par LaPeso Oy, au sein du réseau LaplandVibes."
     },
     "it": {
-      "title": "Chi siamo, ville di lusso in Lapponia, dalla Finlandia",
-      "description": "Una piccola collezione privata delle più belle ville e suite della Lapponia, gestita dalla Lapponia finlandese da LaPeso Oy, parte del network LaplandVibes."
+      "title": "Chi siamo. LaPeso Oy, Lapponia finlandese",
+      "description": "Una piccola selezione di ville e suite in Lapponia. Il sito è gestito da LaPeso Oy nella Lapponia finlandese, parte della rete LaplandVibes."
     },
     "nl": {
-      "title": "Over ons, luxe villa's in Lapland, vanuit Finland",
-      "description": "Een kleine privécollectie van Laplands mooiste villa's en suites, gerund vanuit Fins Lapland door LaPeso Oy, onderdeel van het LaplandVibes-netwerk."
+      "title": "Over ons. LaPeso Oy, Fins Lapland",
+      "description": "Een kleine collectie villa’s en suites in Lapland, beheerd vanuit Fins Lapland door LaPeso Oy, onderdeel van het LaplandVibes-netwerk."
     },
     "sv": {
-      "title": "Om oss, lyxvillor i Lappland, kurerat från Finland",
-      "description": "En liten, handplockad privat samling av Lapplands finaste villor och sviter, driven från finska Lappland av LaPeso Oy, en del av LaplandVibes-nätverket."
+      "title": "Om oss. LaPeso Oy i finska Lappland",
+      "description": "En kort lista med villor och sviter i Lappland. Den drivs från finska Lappland av LaPeso Oy, en del av LaplandVibes-nätverket."
+    }
+  },
+  "/contact": {
+    "en": {
+      "title": "Contact",
+      "description": "Write to private@laplandvibes.com. The site is run by LaPeso Oy from Finnish Lapland. Press and partnership contacts are below."
+    },
+    "fi": {
+      "title": "Yhteystiedot",
+      "description": "Kirjoita osoitteeseen private@laplandvibes.com. Sivustoa pitää LaPeso Oy Suomen Lapista. Alla ovat myös media- ja kumppaniyhteydet."
+    },
+    "de": {
+      "title": "Kontakt",
+      "description": "Schreiben Sie an private@laplandvibes.com. Die Website betreibt LaPeso Oy aus Finnisch-Lappland. Presse- und Partnerkontakte stehen unten."
+    },
+    "ja": {
+      "title": "お問い合わせ",
+      "description": "お問い合わせはprivate@laplandvibes.comへ。フィンランド・ラップランドのLaPeso Oyが運営しています。報道・提携の窓口も掲載しています。"
+    },
+    "es": {
+      "title": "Contacto",
+      "description": "Escriba a private@laplandvibes.com. LaPeso Oy gestiona el sitio desde la Laponia finlandesa. Abajo están los contactos de prensa y colaboración."
+    },
+    "pt-BR": {
+      "title": "Contato",
+      "description": "Escreva para private@laplandvibes.com. O site é administrado pela LaPeso Oy na Lapônia finlandesa. Contatos para imprensa e parcerias abaixo."
+    },
+    "zh-CN": {
+      "title": "联系我们",
+      "description": "请发邮件至private@laplandvibes.com与我们联系。本站由位于芬兰拉普兰的LaPeso Oy运营，媒体与合作联系方式见下方。"
+    },
+    "ko": {
+      "title": "문의",
+      "description": "private@laplandvibes.com으로 문의해 주세요. 핀란드 라플란드의 LaPeso Oy가 운영합니다. 언론·제휴 문의처도 아래에 있습니다."
+    },
+    "fr": {
+      "title": "Contactez-nous",
+      "description": "Écrivez à private@laplandvibes.com. Le site est géré par LaPeso Oy depuis la Laponie finlandaise. Contacts presse et partenariats ci-dessous."
+    },
+    "it": {
+      "title": "Contatti",
+      "description": "Scriva a private@laplandvibes.com. Il sito è gestito da LaPeso Oy dalla Lapponia finlandese. Più sotto i contatti per stampa e collaborazioni."
+    },
+    "nl": {
+      "title": "Neem contact op",
+      "description": "Mail naar private@laplandvibes.com. LaPeso Oy beheert de site vanuit Fins Lapland. Contact voor pers en samenwerking staat hieronder."
+    },
+    "sv": {
+      "title": "Kontakta oss",
+      "description": "Skriv till private@laplandvibes.com. Webbplatsen drivs av LaPeso Oy från finska Lappland. Kontakt för press och samarbeten finns nedan."
     }
   },
   "/cookie-policy": {
@@ -126,15 +176,15 @@
     },
     "zh-CN": {
       "title": "Cookie 政策",
-      "description": "laplandluxuryvillas.com 的 Cookie 使用说明：分析功能默认关闭，仅在您通过芬兰国旗横幅同意后启用。由 LaPeso Oy 运营。"
+      "description": "laplandluxuryvillas.com 的 Cookie 使用说明。分析功能默认关闭，仅在您通过芬兰国旗横幅同意后启用。由 LaPeso Oy 运营。"
     },
     "ko": {
       "title": "쿠키 정책",
-      "description": "laplandluxuryvillas.com의 쿠키 사용 안내: 분석 쿠키는 기본 차단되며 핀란드 국기 배너에서 동의해야 활성화됩니다. 운영사 LaPeso Oy."
+      "description": "laplandluxuryvillas.com의 쿠키 사용 안내. 분석 쿠키는 기본 차단되며 핀란드 국기 배너에서 동의해야 활성화됩니다. 운영사 LaPeso Oy."
     },
     "fr": {
       "title": "Politique de cookies",
-      "description": "Cookies sur laplandluxuryvillas.com : analyse refusée par défaut jusqu'au consentement via la bannière au drapeau finlandais. Exploité par LaPeso Oy."
+      "description": "Cookies sur laplandluxuryvillas.com. La mesure d'audience reste désactivée tant que vous ne l'acceptez pas dans la bannière. Site exploité par LaPeso Oy."
     },
     "it": {
       "title": "Informativa sui cookie",
@@ -151,452 +201,452 @@
   },
   "/destinations": {
     "en": {
-      "title": "Where to Stay in Lapland · Five Destinations Worth It",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi and Ylläs, the five Lapland destinations worth a luxury journey. Aurora conditions, arrival logistics and the villas in each."
+      "title": "Where to Stay in Lapland. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi and Ylläs compared for a luxury trip. How often the aurora shows, how you get there and which villas are in each place."
     },
     "fi": {
-      "title": "Missä yöpyä Lapissa, viisi kohdetta matkan arvoista",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi ja Ylläs, viisi Lapin kohdetta luksusmatkan arvoista. Revontulitiheys, saapumislogistiikka ja kunkin huvilat."
+      "title": "Missä yöpyä Lapissa. Saariselkä, Inari, Rovaniemi ja Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi ja Ylläs vertailussa luksusmatkaa varten. Kuinka usein revontulet näkyvät, miten perille pääsee ja mitä huviloita on."
     },
     "de": {
-      "title": "Wo in Lappland wohnen · fünf lohnende Reiseziele",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi und Ylläs, die fünf Reiseziele Lapplands für eine Luxusreise. Polarlicht-Häufigkeit, Anreise und die Villen jedes Ortes."
+      "title": "Wo übernachten in Lappland. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi und Ylläs im Vergleich für eine Luxusreise. Wie oft Polarlichter zu sehen sind, wie Sie anreisen und welche Villen es gibt."
     },
     "ja": {
-      "title": "ラップランドの滞在地｜訪れる価値ある5つの土地",
-      "description": "ラグジュアリーな旅にふさわしいラップランドの5つの滞在地：サーリセルカ、イナリ、ロヴァニエミ、レヴィ、ユッラス。オーロラの出現頻度、到着のしやすさ、各地に集まるヴィラを紹介。"
+      "title": "ラップランドのどこに泊まる｜サーリセルカ、イナリ、レヴィほか",
+      "description": "サーリセルカ、イナリ、ロヴァニエミ、レヴィ、ユッラスを贅沢な旅の視点で比較。オーロラの見える頻度、行き方、各地のヴィラがわかります。"
     },
     "es": {
-      "title": "Dónde alojarse en Laponia · cinco destinos que lo merecen",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi y Ylläs: los cinco destinos de Laponia que justifican un viaje de lujo. Auroras, llegada y las villas de cada uno."
+      "title": "Dónde alojarse en Laponia. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs comparados para un viaje de lujo. Con qué frecuencia hay auroras, cómo llegar y qué villas hay en cada lugar."
     },
     "pt-BR": {
-      "title": "Onde ficar na Lapônia · cinco destinos que valem a viagem",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs: os cinco destinos da Lapônia que justificam uma viagem de luxo. Auroras, logística de chegada e as vilas de cada um."
+      "title": "Onde ficar na Lapônia. Saariselkä, Inari, Rovaniemi e Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs comparados para uma viagem de luxo. Com que frequência há aurora, como chegar e quais villas há em cada lugar."
     },
     "zh-CN": {
-      "title": "拉普兰住宿之选，五处值得专程前往之地",
-      "description": "萨利色尔卡、伊纳里、罗瓦涅米、莱维与于拉斯，值得为之专程远行的五处拉普兰目的地。极光频率、抵达交通，以及各地荟萃的别墅。"
+      "title": "拉普兰住哪里，萨利色尔卡、伊纳里、罗瓦涅米与莱维",
+      "description": "从奢华旅行的角度比较萨利色尔卡、伊纳里、罗瓦涅米、莱维与于拉斯，包括极光出现频率、抵达方式和各地的别墅。"
     },
     "ko": {
-      "title": "라플란드 숙박지 · 가치 있는 다섯 목적지",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi, Ylläs, 럭셔리 여정을 정당화하는 라플란드의 다섯 목적지. 오로라 빈도, 도착 동선, 각지에 모인 빌라들."
+      "title": "라플란드 어디서 묵을까, 사리셀카·이나리·로바니에미·레비",
+      "description": "럭셔리 여행을 위해 사리셀카, 이나리, 로바니에미, 레비, 윌래스를 비교합니다. 오로라가 보이는 빈도, 가는 법, 지역별 빌라를 확인하세요."
     },
     "fr": {
-      "title": "Où séjourner en Laponie · cinq destinations à la hauteur",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi et Ylläs, les cinq destinations de Laponie qui valent un voyage de luxe. Aurores, accès et les villas de chacune."
+      "title": "Où loger en Laponie. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi et Ylläs comparés pour un voyage de luxe. Fréquence des aurores, accès et villas de chaque destination."
     },
     "it": {
-      "title": "Dove soggiornare in Lapponia · cinque mete che valgono",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs, le cinque mete della Lapponia che valgono un viaggio di lusso. Aurore, logistica d'arrivo e le ville di ciascuna."
+      "title": "Dove dormire in Lapponia. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi e Ylläs a confronto per un viaggio di lusso. Quanto spesso si vede l’aurora, come arrivare e quali ville ci sono."
     },
     "nl": {
-      "title": "Waar te verblijven in Lapland · vijf bestemmingen",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi en Ylläs, de vijf bestemmingen in Lapland voor een luxereis. Noorderlichtkansen, aankomst en de villa's per plek."
+      "title": "Waar overnachten in Lapland. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi en Ylläs vergeleken voor een luxe reis. Hoe vaak het noorderlicht te zien is, hoe u er komt en welke villa’s er zijn."
     },
     "sv": {
-      "title": "Var du bor i Lappland · fem resmål värda resan",
-      "description": "Saariselkä, Inari, Rovaniemi, Levi och Ylläs, de fem resmålen i Lappland värda en lyxresa. Norrskensfrekvens, ankomstlogistik och villorna på varje plats."
+      "title": "Var ska man bo i Lappland. Saariselkä, Inari, Rovaniemi, Levi",
+      "description": "Saariselkä, Inari, Rovaniemi, Levi och Ylläs jämförda för en lyxresa. Hur ofta norrskenet syns, hur du tar dig dit och vilka villor som finns på varje plats."
     }
   },
   "/destinations/inari": {
     "en": {
-      "title": "Inari: Lapland · Private Villas, Suites & Aurora",
-      "description": "Our northernmost destination, where the aurora is observed on about three nights in four. Sámi heartland, Lake Inari, dark skies."
+      "title": "Inari Luxury Villas and Suites in Finnish Lapland",
+      "description": "Our northernmost destination. The glass-roof cabins on our list are in Ivalo and Nellim village. Lake Inari, Sámi culture and a dark winter sky are here too."
     },
     "fi": {
-      "title": "Inari: Lappi · yksityishuvilat, sviitit ja revontulet",
-      "description": "Pohjoisin kohteemme, jossa revontulia havaitaan noin kolmena yönä neljästä. Saamelaisten sydänmaa, Inarijärvi, pimeät taivaat."
+      "title": "Luksusmajoitus Inarissa. Yksityishuvilat ja sviitit",
+      "description": "Pohjoisin kohteemme. Listamme lasikattoiset mökit ovat Ivalossa ja Nellimin kylässä. Täällä ovat myös Inarijärvi, saamelaiskulttuuri ja pimeä talvitaivas."
     },
     "de": {
-      "title": "Inari: Lappland · Privatvillen, Suiten & Polarlicht",
-      "description": "Unser nördlichstes Ziel, wo Polarlichter in etwa drei von vier Nächten beobachtet werden. Samisches Kernland, Inarisee, dunkle Himmel."
+      "title": "Inari, Luxusvillen und Suiten in Finnisch-Lappland",
+      "description": "Unser nördlichstes Ziel. Die Hütten mit Glasdach auf unserer Liste stehen in Ivalo und Nellim. Hier finden Sie auch Inarisee, samische Kultur und dunkle Nächte."
     },
     "ja": {
-      "title": "Inari: ラップランド · プライベートヴィラ、スイート、オーロラ",
-      "description": "当社の目的地でもっとも北にあり、オーロラはおよそ4夜に3夜観測されます。サーミの中心地、Inari湖、暗い空。"
+      "title": "イナリの高級ヴィラとスイート｜フィンランド・ラップランド",
+      "description": "ご紹介する中で最も北の地域。ガラス天井のキャビンはイヴァロとネッリム村にあります。イナリ湖とサーミ文化、冬の暗い夜空も魅力です。"
     },
     "es": {
-      "title": "Inari: Laponia · villas privadas, suites y auroras",
-      "description": "Nuestro destino más septentrional, donde la aurora se observa unas tres noches de cada cuatro. Corazón sami, lago Inari, cielos oscuros."
+      "title": "Inari, villas de lujo y suites en la Laponia finlandesa",
+      "description": "Nuestro destino más al norte. Las cabañas con techo de cristal de nuestra lista están en Ivalo y Nellim. Aquí están también el lago Inari y la cultura sami."
     },
     "pt-BR": {
-      "title": "Inari: Lapônia · vilas privadas, suítes e auroras",
-      "description": "Nosso destino mais ao norte, onde a aurora é observada em cerca de três noites a cada quatro. Coração sámi, Lago Inari, céus escuros."
+      "title": "Inari, villas de luxo e suítes na Lapônia finlandesa",
+      "description": "Nosso destino mais ao norte. As cabanas com teto de vidro da nossa lista ficam em Ivalo e Nellim. Aqui também estão o lago Inari e a cultura sami."
     },
     "zh-CN": {
-      "title": "Inari: 拉普兰 · 私人别墅、套房与极光",
-      "description": "我们最北的目的地，每四夜约有三夜可观测到极光。萨米人的腹地、伊纳里湖、暗夜星空。我们最北的目的地，也是极光最常悬于头顶而非低垂北方的地方。伊纳里湖提供一道毫无遮挡的地平线，上面没有村庄灯火。"
+      "title": "伊纳里奢华别墅与套房，芬兰拉普兰",
+      "description": "我们最北的目的地。推荐的玻璃屋顶木屋位于伊瓦洛和内利姆村。这里还有伊纳里湖、萨米文化和幽暗的冬季夜空。"
     },
     "ko": {
-      "title": "Inari: 라플란드 · 프라이빗 빌라, 스위트, 오로라",
-      "description": "저희 목적지 가운데 가장 북쪽에 있으며, 오로라가 네 밤 중 세 밤가량 관측됩니다. 사미족의 중심지, Inari 호수, 어두운 하늘."
+      "title": "이나리 럭셔리 빌라와 스위트, 핀란드 라플란드",
+      "description": "소개하는 지역 중 가장 북쪽입니다. 유리 지붕 캐빈은 이발로와 넬림 마을에 있습니다. 이나리 호수와 사미 문화, 어두운 겨울 밤하늘도 만날 수 있습니다."
     },
     "fr": {
-      "title": "Inari: Laponie · villas privées, suites et aurores",
-      "description": "Notre destination la plus septentrionale, où les aurores sont observées environ trois nuits sur quatre. Cœur sami, lac Inari, ciels noirs."
+      "title": "Inari, villas de luxe et suites en Laponie finlandaise",
+      "description": "Notre destination la plus au nord. Les cabanes à toit de verre de notre liste sont à Ivalo et à Nellim. Vous y trouvez aussi le lac Inari et la culture samie."
     },
     "it": {
-      "title": "Inari: Lapponia · ville private, suite e aurore",
-      "description": "La nostra destinazione più settentrionale, dove l’aurora si osserva circa tre notti su quattro. Cuore Sami, lago Inari, cieli bui."
+      "title": "Inari, ville di lusso e suite nella Lapponia finlandese",
+      "description": "La nostra destinazione più a nord. Gli chalet con tetto di vetro del nostro elenco sono a Ivalo e Nellim. Qui ci sono anche il lago Inari e la cultura sami."
     },
     "nl": {
-      "title": "Inari: Lapland · privévilla's, suites en noorderlicht",
-      "description": "Onze noordelijkste bestemming, waar het noorderlicht ongeveer drie nachten op vier wordt waargenomen. Sami-hartland, Inarimeer, donkere hemel."
+      "title": "Inari, luxe villa’s en suites in Fins Lapland",
+      "description": "Onze noordelijkste bestemming. De cabins met glazen dak op onze lijst staan in Ivalo en Nellim. Hier vindt u ook het Inarimeer en de Samische cultuur."
     },
     "sv": {
-      "title": "Inari: Lappland · privata villor, sviter och norrsken",
-      "description": "Vårt nordligaste resmål, där norrsken observeras ungefär tre nätter av fyra. Samiskt kärnland, Enaresjön, mörk himmel."
+      "title": "Inari, lyxvillor och sviter i finska Lappland",
+      "description": "Vårt nordligaste resmål. Stugorna med glastak på vår lista finns i Ivalo och i byn Nellim. Här finns också Enare träsk, samisk kultur och en mörk vinterhimmel."
     }
   },
   "/destinations/levi": {
     "en": {
-      "title": "Levi: Lapland · Private Villas, Suites & Aurora",
-      "description": "Finland's premier ski resort. Luxury chalets on the south slope, ski-in / ski-out from Levi gondola."
+      "title": "Levi Luxury Villas and Suites in Finnish Lapland",
+      "description": "In Levi the slopes, restaurants and hotels are all in one village. The glass igloos on our list are on the slope of Utsuvaara, ten kilometres away."
     },
     "fi": {
-      "title": "Levi: Lappi · yksityishuvilat, sviitit ja revontulet",
-      "description": "Suomen johtava hiihtokeskus. Luksuschalet’t etelärinteellä, ski-in/ski-out Levin gondolihissiltä."
+      "title": "Luksusmajoitus Levillä. Yksityishuvilat ja sviitit",
+      "description": "Levillä rinteet, ravintolat ja hotellit ovat samassa kylässä. Listamme lasi-iglut ovat Utsuvaaran rinteellä, kymmenen kilometrin päässä kylästä."
     },
     "de": {
-      "title": "Levi: Lappland · Privatvillen, Suiten & Polarlicht",
-      "description": "Finnlands führendes Skizentrum. Luxuschalets am Südhang, Ski-in/Ski-out von der Gondel in Levi."
+      "title": "Levi, Luxusvillen und Suiten in Finnisch-Lappland",
+      "description": "In Levi liegen Pisten, Restaurants und Hotels in einem Ort. Die Glasiglus auf unserer Liste stehen am Hang des Utsuvaara, zehn Kilometer entfernt."
     },
     "ja": {
-      "title": "Levi: ラップランド · プライベートヴィラ、スイート、オーロラ",
-      "description": "フィンランド屈指のスキーリゾート。南斜面の高級シャレー、Leviのゴンドラからスキーイン/スキーアウト。南向きのパノラマはLaplandでは珍しく、灯りのともるフェルの村がそのまま写真の前景になります。"
+      "title": "レヴィの高級ヴィラとスイート｜フィンランド・ラップランド",
+      "description": "レヴィはゲレンデ、レストラン、ホテルが一つの村に集まるスキーリゾート。ご紹介するガラスイグルーは、村から10キロのウツヴァーラの斜面にあります。"
     },
     "es": {
-      "title": "Levi: Laponia · villas privadas, suites y auroras",
-      "description": "La principal estación de esquí de Finlandia. Chalés de lujo en la ladera sur, ski-in / ski-out desde la góndola de Levi."
+      "title": "Levi, villas de lujo y suites en la Laponia finlandesa",
+      "description": "En Levi, las pistas, los restaurantes y los hoteles están en el mismo pueblo. Los iglús de cristal de nuestra lista están en Utsuvaara, a diez kilómetros."
     },
     "pt-BR": {
-      "title": "Levi: Lapônia · vilas privadas, suítes e auroras",
-      "description": "O principal resort de esqui da Finlândia. Chalés de luxo na encosta sul, ski-in / ski-out a partir da gôndola de Levi."
+      "title": "Levi, villas de luxo e suítes na Lapônia finlandesa",
+      "description": "Em Levi, as pistas, os restaurantes e os hotéis ficam na mesma vila. Os iglus de vidro da nossa lista ficam em Utsuvaara, a dez quilômetros."
     },
     "zh-CN": {
-      "title": "Levi: 拉普兰 · 私人别墅、套房与极光",
-      "description": "芬兰首屈一指的滑雪胜地。南坡上的奢华小屋，从列维（Levi）缆车实现雪场门口出入。朝南的全景在拉普兰十分罕见：灯火通明的山村直接成为照片的前景。代价正是村庄自身的灯光，因此最暗的观景点在车程不远处。"
+      "title": "莱维奢华别墅与套房，芬兰拉普兰",
+      "description": "莱维的雪道、餐厅和酒店都在同一个村子里，步行即可往来。我们推荐的玻璃屋位于十公里外的乌茨瓦拉山坡上，需要开车或乘车前往。"
     },
     "ko": {
-      "title": "Levi: 라플란드 · 프라이빗 빌라, 스위트, 오로라",
-      "description": "핀란드 최고의 스키 리조트. 남쪽 슬로프의 럭셔리 샬레, Levi 곤돌라에서 스키인/스키아웃. 남향 파노라마는 라플란드에서 드문 일로, 불 밝힌 펠 마을이 그대로 사진의 전경이 됩니다."
+      "title": "레비 럭셔리 빌라와 스위트, 핀란드 라플란드",
+      "description": "레비는 슬로프와 식당, 호텔이 한 마을에 모여 있는 스키 리조트입니다. 소개하는 유리 이글루는 마을에서 10km 떨어진 우츠바라 언덕에 있습니다."
     },
     "fr": {
-      "title": "Levi: Laponie · villas privées, suites et aurores",
-      "description": "La première station de ski de Finlande. Chalets de luxe sur le versant sud, ski-in / ski-out depuis la télécabine de Levi."
+      "title": "Levi, villas de luxe et suites en Laponie finlandaise",
+      "description": "À Levi, pistes, restaurants et hôtels sont dans le même village. Les igloos de verre de notre sélection se trouvent à Utsuvaara, à dix kilomètres."
     },
     "it": {
-      "title": "Levi: Lapponia · ville private, suite e aurore",
-      "description": "La principale stazione sciistica della Finlandia. Chalet di lusso sul versante sud, ski-in / ski-out dalla gondola di Levi."
+      "title": "Levi, ville di lusso e suite nella Lapponia finlandese",
+      "description": "A Levi piste, ristoranti e hotel sono nello stesso villaggio. Gli igloo di vetro della nostra selezione sono a Utsuvaara, a dieci chilometri."
     },
     "nl": {
-      "title": "Levi: Lapland · privévilla's, suites en noorderlicht",
-      "description": "Het toonaangevende skiresort van Finland. Luxechalets op de zuidhelling, ski-in / ski-out vanaf de gondel van Levi."
+      "title": "Levi, luxe villa’s en suites in Fins Lapland",
+      "description": "In Levi liggen de pistes, restaurants en hotels in één dorp. De glazen iglo’s op onze lijst staan op de helling van Utsuvaara, tien kilometer verderop."
     },
     "sv": {
-      "title": "Levi: Lappland · privata villor, sviter och norrsken",
-      "description": "Finlands ledande skidort. Lyxstugor på södra sluttningen, ski-in / ski-out från Levis gondol."
+      "title": "Levi, lyxvillor och sviter i finska Lappland",
+      "description": "I Levi ligger backarna, restaurangerna och hotellen i samma by. Glasigloorna på vår lista finns på sluttningen av Utsuvaara, tio kilometer bort."
     }
   },
   "/destinations/rovaniemi": {
     "en": {
-      "title": "Rovaniemi: Lapland · Private Villas, Suites & Aurora",
-      "description": "The arrival city. Architect-built suites, daily direct flights from major hubs."
+      "title": "Rovaniemi Luxury Villas and Suites in Finnish Lapland",
+      "description": "The capital of Lapland and easy to fly to. Suites and glass igloos in the forest outside the city. The airport is 10 to 15 minutes from the centre by car."
     },
     "fi": {
-      "title": "Rovaniemi: Lappi · yksityishuvilat, sviitit ja revontulet",
-      "description": "Saapumiskaupunki. Arkkitehdin suunnittelemia sviittejä, päivittäisiä suoria lentoja suurilta lentokentiltä."
+      "title": "Luksusmajoitus Rovaniemellä. Yksityishuvilat ja sviitit",
+      "description": "Lapin pääkaupunki, jonne on helppo lentää. Sviittejä ja lasi-igluja metsässä kaupungin ulkopuolella. Lentoasemalta keskustaan ajaa 10–15 minuuttia."
     },
     "de": {
-      "title": "Rovaniemi: Lappland · Privatvillen, Suiten & Polarlicht",
-      "description": "Die Ankunftsstadt. Architektengeplante Suiten, tägliche Direktflüge von großen Drehkreuzen."
+      "title": "Rovaniemi, Luxusvillen und Suiten in Finnisch-Lappland",
+      "description": "Die Hauptstadt Lapplands ist gut mit dem Flugzeug erreichbar. Suiten und Glasiglus im Wald außerhalb der Stadt. Vom Flughafen ins Zentrum 10–15 Autominuten."
     },
     "ja": {
-      "title": "Rovaniemi: ラップランド · プライベートヴィラ、スイート、オーロラ",
-      "description": "玄関口となる街。建築家設計のスイート、主要ハブからの毎日の直行便。当社の目的地でもっとも南にあり、地平線に街の灯りがある唯一の場所です。そのぶんオーロラは出現も少なく、出ても見えにくくなります。"
+      "title": "ロヴァニエミの高級ヴィラとスイート｜フィンランド・ラップランド",
+      "description": "飛行機で行きやすいラップランドの中心都市。街の外の森にあるスイートとガラスイグルーをご紹介します。空港から中心部までは車で10〜15分です。"
     },
     "es": {
-      "title": "Rovaniemi: Laponia · villas privadas, suites y auroras",
-      "description": "La ciudad de llegada. Suites de autor, vuelos directos diarios desde grandes hubs."
+      "title": "Rovaniemi, villas de lujo y suites en la Laponia finlandesa",
+      "description": "La capital de Laponia, de fácil acceso en avión. Suites e iglús de cristal en el bosque, fuera de la ciudad. El aeropuerto está a 10–15 minutos del centro."
     },
     "pt-BR": {
-      "title": "Rovaniemi: Lapônia · vilas privadas, suítes e auroras",
-      "description": "A cidade de chegada. Suítes projetadas por arquitetos, voos diretos diários a partir dos principais hubs."
+      "title": "Rovaniemi, villas de luxo e suítes na Lapônia finlandesa",
+      "description": "A capital da Lapônia, fácil de alcançar de avião. Suítes e iglus de vidro na floresta, fora da cidade. O aeroporto fica a 10–15 minutos de carro do centro."
     },
     "zh-CN": {
-      "title": "Rovaniemi: 拉普兰 · 私人别墅、套房与极光",
-      "description": "入境之城。建筑师打造的套房，每日有来自各大枢纽的直飞航班。我们最南的目的地，也是唯一地平线上有城市灯光的地方，因此极光出现得更少，出现时也更难看清。最好搭配至少一晚更靠北的山村住宿。"
+      "title": "罗瓦涅米奢华别墅与套房，芬兰拉普兰",
+      "description": "拉普兰首府，乘飞机前往十分方便。我们推荐的套房和玻璃屋坐落在城外的森林中，从机场开车到市中心约需10至15分钟。"
     },
     "ko": {
-      "title": "Rovaniemi: 라플란드 · 프라이빗 빌라, 스위트, 오로라",
-      "description": "도착의 도시. 건축가가 지은 스위트, 주요 허브에서의 매일 직항. 저희 목적지 가운데 가장 남쪽이며, 지평선에 도시 불빛이 있는 유일한 곳입니다."
+      "title": "로바니에미 럭셔리 빌라와 스위트, 핀란드 라플란드",
+      "description": "비행기로 가기 쉬운 라플란드의 주도입니다. 도시 밖 숲에 자리한 스위트와 유리 이글루를 소개합니다. 공항에서 시내까지 차로 10~15분 걸립니다."
     },
     "fr": {
-      "title": "Rovaniemi: Laponie · villas privées, suites et aurores",
-      "description": "La ville d'arrivée. Suites d'architecte, vols directs quotidiens depuis les grands hubs."
+      "title": "Rovaniemi, villas de luxe et suites en Laponie finlandaise",
+      "description": "La capitale de la Laponie, facile d’accès en avion. Suites et igloos de verre en forêt, hors de la ville. L’aéroport est à 10–15 minutes du centre en voiture."
     },
     "it": {
-      "title": "Rovaniemi: Lapponia · ville private, suite e aurore",
-      "description": "La città d’arrivo. Suite firmate da architetti, voli diretti giornalieri dai principali hub."
+      "title": "Rovaniemi, ville di lusso e suite nella Lapponia finlandese",
+      "description": "La capitale della Lapponia, facile da raggiungere in aereo. Suite e igloo di vetro nel bosco, fuori città. L’aeroporto è a 10–15 minuti d’auto dal centro."
     },
     "nl": {
-      "title": "Rovaniemi: Lapland · privévilla's, suites en noorderlicht",
-      "description": "De aankomststad. Door architecten gebouwde suites, dagelijkse directe vluchten vanaf grote hubs."
+      "title": "Rovaniemi, luxe villa’s en suites in Fins Lapland",
+      "description": "De hoofdstad van Lapland, goed bereikbaar per vliegtuig. Suites en glazen iglo’s in het bos buiten de stad. De luchthaven ligt op 10–15 minuten van het centrum."
     },
     "sv": {
-      "title": "Rovaniemi: Lappland · privata villor, sviter och norrsken",
-      "description": "Ankomststaden. Arkitektbyggda sviter, dagliga direktflyg från stora hubbar."
+      "title": "Rovaniemi, lyxvillor och sviter i finska Lappland",
+      "description": "Lapplands huvudstad, dit det är lätt att flyga. Sviter och glasigloor i skogen utanför stan. Från flygplatsen till centrum kör man på 10–15 minuter."
     }
   },
   "/destinations/saariselka": {
     "en": {
-      "title": "Saariselkä: Lapland · Private Villas, Suites & Aurora",
-      "description": "The luxury aurora hub of northern Finland, Kakslauttanen, Star Arctic, the wild edge of Urho Kekkonen."
+      "title": "Saariselkä Luxury Villas and Suites in Finnish Lapland",
+      "description": "Suites and glass-roof cabins in Saariselkä, next to Urho Kekkonen National Park. Star Arctic is on Kaunispää fell and Kakslauttanen south of the village."
     },
     "fi": {
-      "title": "Saariselkä: Lappi · yksityishuvilat, sviitit ja revontulet",
-      "description": "Pohjois-Suomen luksusrevontulikeskus, Kakslauttanen, Star Arctic ja Urho Kekkosen villi reuna."
+      "title": "Luksusmajoitus Saariselällä. Yksityishuvilat ja sviitit",
+      "description": "Sviittejä ja lasikattoisia mökkejä Urho Kekkosen kansallispuiston vieressä. Star Arctic on Kaunispään tunturilla ja Kakslauttanen kylän eteläpuolella."
     },
     "de": {
-      "title": "Saariselkä: Lappland · Privatvillen, Suiten & Polarlicht",
-      "description": "Das Luxus-Polarlichtzentrum Nordfinnlands, Kakslauttanen, Star Arctic, der wilde Rand des Urho-Kekkonen-Nationalparks."
+      "title": "Saariselkä, Luxusvillen und Suiten in Finnisch-Lappland",
+      "description": "Suiten und Hütten mit Glasdach in Saariselkä, direkt am Urho-Kekkonen-Nationalpark. Star Arctic liegt auf dem Fjäll Kaunispää, Kakslauttanen südlich vom Ort."
     },
     "ja": {
-      "title": "Saariselkä: ラップランド · プライベートヴィラ、スイート、オーロラ",
-      "description": "北フィンランドの高級オーロラ拠点。Kakslauttanen、Star Arctic、そしてUrho Kekkonenの荒々しい縁。内陸の北方林で、どの方角にも数十キロにわたって集落の灯りがありません。"
+      "title": "サーリセルカの高級ヴィラとスイート｜フィンランド・ラップランド",
+      "description": "国立公園に隣接するサーリセルカのスイートとガラス天井のキャビン。Star Arcticはカウニスパーの丘に、Kakslauttanenは村の南にあります。"
     },
     "es": {
-      "title": "Saariselkä: Laponia · villas privadas, suites y auroras",
-      "description": "El núcleo de auroras de lujo del norte de Finlandia: Kakslauttanen, Star Arctic, el límite salvaje de Urho Kekkonen."
+      "title": "Saariselkä, villas de lujo y suites en la Laponia finlandesa",
+      "description": "Suites y cabañas con techo de cristal junto al parque nacional Urho Kekkonen. Star Arctic está en el monte Kaunispää y Kakslauttanen, al sur del pueblo."
     },
     "pt-BR": {
-      "title": "Saariselkä: Lapônia · vilas privadas, suítes e auroras",
-      "description": "O polo de auroras de luxo do norte da Finlândia, Kakslauttanen, Star Arctic, a borda selvagem de Urho Kekkonen."
+      "title": "Saariselkä, villas de luxo e suítes na Lapônia finlandesa",
+      "description": "Suítes e cabanas com teto de vidro ao lado do parque nacional Urho Kekkonen. O Star Arctic fica no monte Kaunispää, e o Kakslauttanen, ao sul da vila."
     },
     "zh-CN": {
-      "title": "Saariselkä: 拉普兰 · 私人别墅、套房与极光",
-      "description": "芬兰北部的奢华极光枢纽、Kakslauttanen、Star Arctic，以及乌尔禾·凯科宁的荒野边缘。内陆北方针叶林，向任何方向数十公里内都没有聚落灯光。山丘带来高而开阔的地平线，在极光弧低悬于北方的夜晚尤其关键。"
+      "title": "萨利色尔卡奢华别墅与套房，芬兰拉普兰",
+      "description": "萨利色尔卡的套房与玻璃屋顶木屋，紧邻乌尔霍·凯科宁国家公园。Star Arctic位于卡乌尼斯佩山上，Kakslauttanen在村子南面。"
     },
     "ko": {
-      "title": "Saariselkä: 라플란드 · 프라이빗 빌라, 스위트, 오로라",
-      "description": "북부 핀란드의 럭셔리 오로라 거점, Kakslauttanen, Star Arctic, 그리고 Urho Kekkonen의 야생 가장자리. 내륙 북방 침엽수림으로, 어느 방향으로도 수십 킬로미터 안에 마을 불빛이 없습니다."
+      "title": "사리셀카 럭셔리 빌라와 스위트, 핀란드 라플란드",
+      "description": "우르호 케코넨 국립공원 옆 사리셀카의 스위트와 유리 지붕 캐빈입니다. Star Arctic은 카우니스패 언덕에, Kakslauttanen은 마을 남쪽에 있습니다."
     },
     "fr": {
-      "title": "Saariselkä: Laponie · villas privées, suites et aurores",
-      "description": "Le pôle aurores de luxe du nord de la Finlande, Kakslauttanen, Star Arctic, la frange sauvage d'Urho Kekkonen."
+      "title": "Saariselkä, villas de luxe et suites en Laponie finlandaise",
+      "description": "Suites et cabanes à toit de verre au bord du parc national Urho Kekkonen. Star Arctic est sur le mont Kaunispää et Kakslauttanen au sud du village."
     },
     "it": {
-      "title": "Saariselkä: Lapponia · ville private, suite e aurore",
-      "description": "Il polo del lusso aurorale della Finlandia settentrionale: Kakslauttanen, Star Arctic, il margine selvaggio di Urho Kekkonen."
+      "title": "Saariselkä, ville di lusso e suite nella Lapponia finlandese",
+      "description": "Suite e chalet con tetto di vetro accanto al parco nazionale Urho Kekkonen. Star Arctic è sul monte Kaunispää, Kakslauttanen a sud del villaggio."
     },
     "nl": {
-      "title": "Saariselkä: Lapland · privévilla's, suites en noorderlicht",
-      "description": "De luxe noorderlichthub van Noord-Finland, Kakslauttanen, Star Arctic, de wilde rand van Urho Kekkonen."
+      "title": "Saariselkä, luxe villa’s en suites in Fins Lapland",
+      "description": "Suites en cabins met glazen dak naast nationaal park Urho Kekkonen. Star Arctic ligt op de berg Kaunispää en Kakslauttanen ten zuiden van het dorp."
     },
     "sv": {
-      "title": "Saariselkä: Lappland · privata villor, sviter och norrsken",
-      "description": "Norra Finlands lyxiga norrskenshubb, Kakslauttanen, Star Arctic, den vilda kanten av Urho Kekkonen."
+      "title": "Saariselkä, lyxvillor och sviter i finska Lappland",
+      "description": "Sviter och stugor med glastak i Saariselkä, intill Urho Kekkonens nationalpark. Star Arctic ligger på fjället Kaunispää och Kakslauttanen söder om byn."
     }
   },
   "/destinations/yllas": {
     "en": {
-      "title": "Ylläs: Lapland · Private Villas, Suites & Aurora",
-      "description": "The quiet alternative to Levi. Pallas-Yllästunturi national park, fewer crowds, deeper forest."
+      "title": "Ylläs Luxury Villas and Suites in Finnish Lapland",
+      "description": "Two small villages on opposite sides of the fell, next to Pallas-Yllästunturi National Park. The apartment on our list is in Ylläsjärvi, near the gondola lift."
     },
     "fi": {
-      "title": "Ylläs: Lappi · yksityishuvilat, sviitit ja revontulet",
-      "description": "Levin rauhallinen vaihtoehto. Pallas-Yllästunturin kansallispuisto, vähemmän ruuhkaa, syvempi metsä."
+      "title": "Luksusmajoitus Ylläksellä. Yksityishuvilat ja sviitit",
+      "description": "Kaksi pientä kylää tunturin eri puolilla ja Pallas-Yllästunturin kansallispuisto vieressä. Listamme huoneisto on Ylläsjärvellä lähellä gondolihissiä."
     },
     "de": {
-      "title": "Ylläs: Lappland · Privatvillen, Suiten & Polarlicht",
-      "description": "Die ruhige Alternative zu Levi. Pallas-Yllästunturi-Nationalpark, weniger Menschenmengen, tieferer Wald."
+      "title": "Ylläs, Luxusvillen und Suiten in Finnisch-Lappland",
+      "description": "Zwei kleine Dörfer auf beiden Seiten des Fjälls, direkt am Nationalpark Pallas-Yllästunturi. Das Apartment auf unserer Liste liegt nahe der Gondelbahn."
     },
     "ja": {
-      "title": "Ylläs: ラップランド · プライベートヴィラ、スイート、オーロラ",
-      "description": "Leviの静かな代替地。Pallas-Yllästunturi国立公園、少ない人出、より深い森。シャレーはリゾートの真ん中ではなく国立公園に接して建っているため、暗さを求めて車を出すのではなく、扉を開ければそこが暗闇です。"
+      "title": "ユッラスの高級ヴィラとスイート｜フィンランド・ラップランド",
+      "description": "山の両側に小さな村が一つずつあり、パッラス・ユッラストゥントゥリ国立公園に隣接。ご紹介するアパートメントはユッラスヤルヴィのゴンドラの近くです。"
     },
     "es": {
-      "title": "Ylläs: Laponia · villas privadas, suites y auroras",
-      "description": "La alternativa tranquila a Levi. Parque nacional de Pallas-Yllästunturi, menos gente, bosque más profundo."
+      "title": "Ylläs, villas de lujo y suites en la Laponia finlandesa",
+      "description": "Dos pueblos pequeños a ambos lados del monte, junto al parque nacional Pallas-Yllästunturi. El apartamento está en Ylläsjärvi, cerca del telecabina."
     },
     "pt-BR": {
-      "title": "Ylläs: Lapônia · vilas privadas, suítes e auroras",
-      "description": "A alternativa tranquila a Levi. Parque nacional Pallas-Yllästunturi, menos multidões, floresta mais profunda."
+      "title": "Ylläs, villas de luxo e suítes na Lapônia finlandesa",
+      "description": "Duas vilas pequenas em lados opostos do monte, ao lado do parque nacional Pallas-Yllästunturi. O apartamento fica em Ylläsjärvi, perto da gôndola."
     },
     "zh-CN": {
-      "title": "Ylläs: 拉普兰 · 私人别墅、套房与极光",
-      "description": "列维（Levi）的静谧之选。帕拉斯-于拉斯通图里（Pallas-Yllästunturi）国家公园，人群更少，森林更深。小屋依着国家公园而建，而非坐落在度假区中央，因此推门便是黑夜，无需开车去寻。"
+      "title": "于拉斯奢华别墅与套房，芬兰拉普兰",
+      "description": "两个小村分处山的两侧，紧邻帕拉斯-于拉斯通图里国家公园。我们推荐的公寓位于于拉斯耶尔维村，靠近缆车，适合想自己做饭的客人。"
     },
     "ko": {
-      "title": "Ylläs: 라플란드 · 프라이빗 빌라, 스위트, 오로라",
-      "description": "Levi의 조용한 대안. Pallas-Yllästunturi 국립공원, 적은 인파, 더 깊은 숲. 샬레가 리조트 한가운데가 아니라 국립공원에 붙어 있어, 어둠을 찾아 차를 몰 필요 없이 문을 열면 바로 어둠입니다."
+      "title": "윌래스 럭셔리 빌라와 스위트, 핀란드 라플란드",
+      "description": "산 양쪽에 작은 마을이 하나씩 있고 팔라스-윌래스툰투리 국립공원이 바로 옆입니다. 소개하는 아파트는 윌래스얘르비의 곤돌라 근처에 있습니다."
     },
     "fr": {
-      "title": "Ylläs: Laponie · villas privées, suites et aurores",
-      "description": "L'alternative paisible à Levi. Parc national de Pallas-Yllästunturi, moins de foule, forêt plus profonde."
+      "title": "Ylläs, villas de luxe et suites en Laponie finlandaise",
+      "description": "Deux petits villages de part et d’autre du mont, près du parc national de Pallas-Yllästunturi. L’appartement est à Ylläsjärvi, près de la télécabine."
     },
     "it": {
-      "title": "Ylläs: Lapponia · ville private, suite e aurore",
-      "description": "L’alternativa tranquilla a Levi. Parco nazionale Pallas-Yllästunturi, meno folla, foresta più profonda."
+      "title": "Ylläs, ville di lusso e suite nella Lapponia finlandese",
+      "description": "Due piccoli villaggi ai lati opposti del monte, accanto al parco nazionale Pallas-Yllästunturi. L’appartamento è a Ylläsjärvi, vicino alla cabinovia."
     },
     "nl": {
-      "title": "Ylläs: Lapland · privévilla's, suites en noorderlicht",
-      "description": "Het rustige alternatief voor Levi. Nationaal Park Pallas-Yllästunturi, minder drukte, dieper bos."
+      "title": "Ylläs, luxe villa’s en suites in Fins Lapland",
+      "description": "Twee kleine dorpen aan weerszijden van de berg, naast nationaal park Pallas-Yllästunturi. Het appartement op onze lijst ligt in Ylläsjärvi, bij de gondellift."
     },
     "sv": {
-      "title": "Ylläs: Lappland · privata villor, sviter och norrsken",
-      "description": "Det lugna alternativet till Levi. Pallas-Yllästunturi nationalpark, mindre trängsel, djupare skog."
+      "title": "Ylläs, lyxvillor och sviter i finska Lappland",
+      "description": "Två små byar på var sin sida om fjället, intill Pallas-Yllästunturi nationalpark. Lägenheten på vår lista ligger i Ylläsjärvi, nära gondolliften."
     }
   },
   "/experiences": {
     "en": {
-      "title": "Bespoke Lapland Experiences · Aurora, Husky, Chef",
-      "description": "Private Lapland tours you can book: aurora hunts, snowmobile and reindeer safaris, a snow village and a king crab safari. Run by each operator."
+      "title": "Private Lapland Tours. Aurora, Snowmobile and Reindeer",
+      "description": "Private Lapland tours you can book, with aurora hunts, snowmobile and reindeer safaris, a snow village and a king crab safari. Each is run by its own operator."
     },
     "fi": {
-      "title": "Räätälöidyt Lappi-elämykset · revontulet, husky",
-      "description": "Varattavia yksityisretkiä Lapissa: revontulijahdit, kelkka- ja porosafarit, lumikylä ja kuningasrapusafari. Järjestäjinä ohjelmapalveluyritykset."
+      "title": "Yksityiset retket Lapissa. Revontulet, moottorikelkat, porot",
+      "description": "Varaa yksityisretki Lapissa. Valittavana on revontulijahteja, moottorikelkka- ja porosafareja, lumikylä ja kuningasrapusafari. Retket vetää ohjelmapalvelu."
     },
     "de": {
-      "title": "Maßgeschneiderte Lappland-Erlebnisse · Polarlicht & mehr",
-      "description": "Buchbare Privattouren in Lappland: Polarlichtjagd, Schneemobil- und Rentiersafaris, Schneedorf und Königskrabben-Safari. Vom Anbieter durchgeführt."
+      "title": "Private Touren in Lappland. Polarlicht, Schneemobil, Rentiere",
+      "description": "Buchbare Privattouren in Lappland mit Polarlichtjagd, Schneemobil- und Rentiersafaris, Schneedorf und Königskrabben-Safari. Vom Anbieter durchgeführt."
     },
     "ja": {
-      "title": "オーダーメイドのラップランド体験｜オーロラ・ハスキー・シェフ",
-      "description": "予約できるラップランドのプライベートツアー：オーロラハンティング、スノーモービルとトナカイのサファリ、スノービレッジ、タラバガニ・サファリ。運営は各社。"
+      "title": "ラップランドのプライベートツアー｜オーロラ、スノーモービル",
+      "description": "予約できるラップランドのプライベートツアー。オーロラハンティング、スノーモービルとトナカイのサファリ、スノービレッジ、タラバガニのサファリ。運営は各社です。"
     },
     "es": {
-      "title": "Experiencias a medida en Laponia · aurora, husky",
-      "description": "Excursiones privadas en Laponia: caza de auroras, motonieve y renos, un pueblo de nieve y un safari del cangrejo real. Cada una la organiza su operador."
+      "title": "Tours privados en Laponia. Auroras, motos de nieve y renos",
+      "description": "Reserve un tour privado en Laponia. Hay caza de auroras, safaris en moto de nieve y con renos, un pueblo de nieve y un safari del cangrejo real."
     },
     "pt-BR": {
-      "title": "Experiências sob medida na Lapônia · aurora, husky",
-      "description": "Passeios privativos na Lapônia: caça à aurora, snowmobile e renas, vila de neve e safári do caranguejo-real. Cada um é conduzido pelo próprio operador."
+      "title": "Passeios privativos na Lapônia. Aurora, moto de neve e renas",
+      "description": "Reserve um passeio privativo na Lapônia. Há caça à aurora, safáris de moto de neve e com renas, uma vila de neve e o safári do caranguejo-real."
     },
     "zh-CN": {
-      "title": "定制拉普兰体验，极光、哈士奇、私厨",
-      "description": "可预订的拉普兰私人行程：追逐极光、雪地摩托与驯鹿之旅、雪村，以及帝王蟹之旅。均由各自的运营方提供。极光本身是免费的。"
+      "title": "拉普兰私人行程，极光、雪地摩托与驯鹿",
+      "description": "可预订的拉普兰私人行程，包括追逐极光、雪地摩托之旅、驯鹿之旅、参观雪村以及帝王蟹之旅，每项行程均由各自的运营方提供。"
     },
     "ko": {
-      "title": "맞춤형 라플란드 경험 · 오로라, 허스키, 셰프",
-      "description": "예약 가능한 라플란드 프라이빗 투어: 오로라 헌팅, 스노모빌과 순록 사파리, 스노 빌리지, 킹크랩 사파리. 각 운영사가 진행합니다."
+      "title": "라플란드 프라이빗 투어, 오로라·스노모빌·순록",
+      "description": "예약할 수 있는 라플란드 프라이빗 투어입니다. 오로라 헌팅, 스노모빌과 순록 사파리, 스노 빌리지, 킹크랩 사파리가 있으며 각 운영사가 진행합니다."
     },
     "fr": {
-      "title": "Expériences sur mesure, aurore, husky, chef",
-      "description": "Excursions privées en Laponie : chasse aux aurores, motoneige et rennes, village de neige et safari au crabe royal. Chacune assurée par son organisateur."
+      "title": "Excursions privées en Laponie. Aurores, motoneige et rennes",
+      "description": "Réservez une excursion privée en Laponie. Chasse aux aurores, safaris en motoneige et avec des rennes, village de neige et safari au crabe royal."
     },
     "it": {
-      "title": "Esperienze su misura, aurora, husky, chef",
-      "description": "Escursioni private in Lapponia: caccia all’aurora, motoslitta e renne, villaggio di neve e safari del granchio reale. Ognuna gestita dal proprio operatore."
+      "title": "Tour privati in Lapponia. Aurora, motoslitta e renne",
+      "description": "Prenoti un tour privato in Lapponia. Caccia all’aurora, safari in motoslitta e con le renne, un villaggio di neve e il safari del granchio reale."
     },
     "nl": {
-      "title": "Lapland-ervaringen op maat · noorderlicht, husky, chef",
-      "description": "Privétochten in Lapland: noorderlichtjacht, sneeuwscooter- en rendiersafari's, een sneeuwdorp en een koningskrabsafari. Uitgevoerd door de aanbieder zelf."
+      "title": "Privétours in Lapland. Noorderlicht, sneeuwscooter, rendieren",
+      "description": "Boek een privétour in Lapland. Kies uit noorderlichtjacht, sneeuwscooter- en rendiersafari’s, een sneeuwdorp en een koningskrabsafari."
     },
     "sv": {
-      "title": "Skräddarsydda Lapplandsupplevelser · norrsken, chef",
-      "description": "Privata turer i Lappland att boka: norrskensjakt, skoter- och rensafarier, en snöby och kungskrabbsafari. Varje tur drivs av sin egen arrangör."
+      "title": "Privata turer i Lappland. Norrsken, snöskoter och renar",
+      "description": "Boka en privat tur i Lappland. Välj mellan norrskensjakt, skoter- och rensafari, en snöby och kungskrabbsafari. Varje tur drivs av sin egen arrangör."
     }
   },
   "/midnight-sun": {
     "en": {
-      "title": "Midnight Sun, Lapland Luxury Villas in Unbroken Light",
-      "description": "Jun 6 – Jul 7: the window when the sun does not set in Lapland. The same villas you book for the auroras, in their summer character and a far quieter season."
+      "title": "Midnight Sun in Lapland. Luxury Villas in Summer",
+      "description": "In Rovaniemi the sun stays up from 6 June to 7 July, and longer further north. See which Lapland villas are open in summer."
     },
     "fi": {
-      "title": "Yötön yö, Lapin luksushuvilat yöttömässä yössä",
-      "description": "6.6.–7.7.: jakso, jolloin aurinko ei laske Lapissa. Samat huvilat, jotka varaat revontulille, kesäluonteessaan ja paljon hiljaisempana kautena."
+      "title": "Yötön yö Lapissa. Luksushuvilat kesällä",
+      "description": "Aurinko ei laske Rovaniemellä 6.6.–7.7., ja pohjoisempana yötön yö kestää vielä pidempään. Katso, mitkä Lapin huvilat ovat auki kesällä."
     },
     "de": {
-      "title": "Mitternachtssonne, Luxusvillen im ununterbrochenen Licht",
-      "description": "6. Juni – 7. Juli: die Wochen, in denen die Sonne in Lappland nicht untergeht. Dieselben Villen wie für die Polarlichter, nur in viel ruhigerer Saison."
+      "title": "Mitternachtssonne in Lappland. Luxusvillen im Sommer",
+      "description": "In Rovaniemi geht die Sonne vom 6. Juni bis 7. Juli nicht unter, weiter nördlich noch länger. Sehen Sie, welche Villen in Lappland im Sommer geöffnet sind."
     },
     "ja": {
-      "title": "白夜｜光に満ちる夏のラップランド・ヴィラ",
-      "description": "6月6日〜7月7日、ラップランドで太陽が沈まない期間。オーロラのために予約するのと同じヴィラが夏の表情を見せる、はるかに静かな季節です。"
+      "title": "ラップランドの白夜｜夏の高級ヴィラ",
+      "description": "ロヴァニエミでは6月6日から7月7日まで太陽が沈まず、北へ行くほど期間は長くなります。夏に営業しているラップランドのヴィラをご覧ください。"
     },
     "es": {
-      "title": "Sol de medianoche, villas de lujo, luz ininterrumpida",
-      "description": "Del 6 de junio al 7 de julio el sol no se pone en Laponia. Las mismas villas de las auroras, en clave estival y en una temporada mucho más tranquila."
+      "title": "Sol de medianoche en Laponia. Villas de lujo en verano",
+      "description": "En Rovaniemi el sol no se pone del 6 de junio al 7 de julio, y más al norte, durante más tiempo. Vea qué villas de Laponia abren en verano."
     },
     "pt-BR": {
-      "title": "Sol da meia-noite, vilas de luxo em luz ininterrupta",
-      "description": "De 6 de junho a 7 de julho, o sol não se põe na Lapônia. As mesmas vilas das auroras, em seu caráter de verão e em uma temporada bem mais tranquila."
+      "title": "Sol da meia-noite na Lapônia. Villas de luxo no verão",
+      "description": "Em Rovaniemi o sol não se põe de 6 de junho a 7 de julho, e mais ao norte por ainda mais tempo. Veja quais villas da Lapônia abrem no verão."
     },
     "zh-CN": {
-      "title": "午夜阳光，不落日之夏的拉普兰别墅",
-      "description": "6月6日至7月7日，是拉普兰太阳不落的时节。与您为极光预订的别墅别无二致，却尽显夏日风韵，且是一个安静得多的季节。"
+      "title": "拉普兰午夜阳光，夏季奢华别墅",
+      "description": "罗瓦涅米从6月6日到7月7日太阳不落，越往北时间越长。看看拉普兰有哪些别墅在夏季开放，以及如何规划一次午夜阳光之旅。"
     },
     "ko": {
-      "title": "백야, 끊기지 않는 빛 속 라플란드 럭셔리 빌라",
-      "description": "6월 6일~7월 7일: 라플란드에서 해가 지지 않는 기간. 오로라를 위해 예약하는 그 빌라들이 여름의 얼굴로, 훨씬 조용한 계절에 기다립니다."
+      "title": "라플란드 백야, 여름의 럭셔리 빌라",
+      "description": "로바니에미에서는 6월 6일부터 7월 7일까지 해가 지지 않고, 북쪽으로 갈수록 더 길어집니다. 여름에 문을 여는 라플란드 빌라를 확인해 보세요."
     },
     "fr": {
-      "title": "Soleil de minuit, villas de luxe, lumière continue",
-      "description": "Du 6 juin au 7 juillet : la fenêtre où le soleil ne se couche pas en Laponie. Les mêmes villas que pour les aurores, en été, dans une saison bien plus calme."
+      "title": "Soleil de minuit en Laponie. Villas de luxe en été",
+      "description": "À Rovaniemi, le soleil ne se couche pas du 6 juin au 7 juillet, et cela dure encore plus longtemps au nord. Voyez quelles villas sont ouvertes en été."
     },
     "it": {
-      "title": "Sole di mezzanotte, ville di lusso, luce ininterrotta",
-      "description": "Dal 6 giugno al 7 luglio: in Lapponia il sole non tramonta. Le stesse ville delle aurore, nel loro carattere estivo e in una stagione molto più tranquilla."
+      "title": "Sole di mezzanotte in Lapponia. Ville di lusso in estate",
+      "description": "A Rovaniemi il sole non tramonta dal 6 giugno al 7 luglio, e più a nord ancora più a lungo. Scopra quali ville in Lapponia sono aperte in estate."
     },
     "nl": {
-      "title": "Middernachtzon, luxe villa's in ononderbroken licht",
-      "description": "6 juni – 7 juli: het venster waarin de zon in Lapland niet ondergaat. Dezelfde villa’s als voor het noorderlicht, zomers en in een veel rustiger seizoen."
+      "title": "Middernachtzon in Lapland. Luxe villa’s in de zomer",
+      "description": "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder, en noordelijker duurt dat nog langer. Bekijk welke villa’s in Lapland in de zomer open zijn."
     },
     "sv": {
-      "title": "Midnattssol, lyxvillor i oavbrutet ljus",
-      "description": "6 juni – 7 juli: perioden då solen inte går ner i Lappland. Samma villor som du bokar för norrskenet, i sin sommarskepnad och en betydligt lugnare säsong."
+      "title": "Midnattssol i Lappland. Lyxvillor på sommaren",
+      "description": "I Rovaniemi går solen inte ner mellan 6 juni och 7 juli, och längre norrut varar det ännu längre. Se vilka villor i Lappland som har öppet på sommaren."
     }
   },
   "/news": {
     "en": {
-      "title": "Lapland luxury travel news: Rovaniemi and beyond",
-      "description": "News on luxury travel in Finnish Lapland: new properties, capacity, flights and the companies behind them. Every story names and links its sources."
+      "title": "Lapland Luxury Travel News",
+      "description": "News on luxury travel in Finnish Lapland. New hotels and villas, flights and the companies behind them. Every story links its sources."
     },
     "fi": {
-      "title": "Lapin luksusmatkailun uutiset: Rovaniemi ja Lappi",
-      "description": "Uutisia Suomen Lapin luksusmatkailusta: uudet kohteet, kapasiteetti, lennot ja yhtiöt niiden takana. Jokainen juttu nimeää ja linkittää lähteensä."
+      "title": "Lapin luksusmatkailun uutiset",
+      "description": "Uutisia Lapin luksusmatkailusta. Uudet hotellit ja huvilat, lennot ja yritykset niiden takana. Jokaisessa jutussa on linkit lähteisiin."
     },
     "de": {
-      "title": "Luxusreise-Nachrichten aus Lappland: Rovaniemi",
-      "description": "Nachrichten zum Luxusreisen im finnischen Lappland: neue Häuser, Kapazität, Flüge und die Unternehmen dahinter. Jeder Beitrag nennt und verlinkt seine Quellen."
+      "title": "Luxusreisen in Lappland, aktuelle Nachrichten",
+      "description": "Nachrichten über Luxusreisen in Finnisch-Lappland. Neue Hotels und Villen, Flüge und die Unternehmen dahinter. Jeder Beitrag verlinkt seine Quellen."
     },
     "ja": {
-      "title": "ラップランド高級旅行ニュース：ロヴァニエミ",
-      "description": "フィンランド・ラップランドの高級旅行に関するニュース。新しい宿、客室数、空の便、そしてそれを担う企業について、すべての記事で出典を明記しリンクしています。"
+      "title": "ラップランドの高級旅行ニュース",
+      "description": "フィンランド・ラップランドの高級旅行に関するニュース。新しいホテルやヴィラ、航空便、運営企業の動きを、出典へのリンクとともに伝えます。"
     },
     "es": {
-      "title": "Noticias del viaje de lujo en Laponia: Rovaniemi",
-      "description": "Noticias sobre el viaje de lujo en la Laponia finlandesa: nuevos alojamientos, capacidad, vuelos y las empresas detrás. Cada artículo cita y enlaza sus fuentes."
+      "title": "Noticias de viajes de lujo en Laponia",
+      "description": "Noticias sobre viajes de lujo en la Laponia finlandesa. Nuevos hoteles y villas, vuelos y las empresas que hay detrás. Cada artículo enlaza sus fuentes."
     },
     "pt-BR": {
-      "title": "Notícias do turismo de luxo na Lapônia: Rovaniemi",
-      "description": "Notícias sobre o turismo de luxo na Lapônia finlandesa: novos empreendimentos, capacidade, voos e as empresas por trás. Cada texto cita e linka suas fontes."
+      "title": "Notícias do turismo de luxo na Lapônia",
+      "description": "Notícias sobre viagens de luxo na Lapônia finlandesa. Novos hotéis e villas, voos e as empresas por trás. Cada texto traz links para as fontes."
     },
     "zh-CN": {
-      "title": "拉普兰高端旅行新闻：罗瓦涅米与拉普兰",
-      "description": "关于芬兰拉普兰高端旅行的新闻：新的住宿项目、接待能力、航班以及背后的公司与投资。每篇报道都依据原始新闻稿撰写，并注明与链接全部来源，读者可自行核对。"
+      "title": "拉普兰高端旅行新闻",
+      "description": "芬兰拉普兰高端旅行新闻，涵盖新酒店与别墅、航班动态以及背后的企业消息。每篇报道均附来源链接，方便读者核对。"
     },
     "ko": {
-      "title": "라플란드 럭셔리 여행 뉴스: 로바니에미",
-      "description": "핀란드 라플란드의 럭셔리 여행 뉴스입니다. 새 숙소와 객실 수, 항공편, 그리고 그 뒤의 기업을 다루며 모든 기사에 출처를 밝히고 링크합니다."
+      "title": "라플란드 럭셔리 여행 뉴스",
+      "description": "핀란드 라플란드의 럭셔리 여행 소식입니다. 새 호텔과 빌라, 항공편, 운영 기업의 소식을 출처 링크와 함께 전합니다."
     },
     "fr": {
-      "title": "Voyage de luxe en Laponie : les actualités",
-      "description": "L'actualité du voyage de luxe en Laponie finlandaise : nouvelles adresses, capacité, vols et sociétés. Chaque article cite et relie ses sources."
+      "title": "Voyage de luxe en Laponie, les actualités",
+      "description": "L’actualité du voyage de luxe en Laponie finlandaise. Nouveaux hôtels et villas, vols et entreprises. Chaque article renvoie à ses sources."
     },
     "it": {
-      "title": "Notizie sul viaggio di lusso in Lapponia: Rovaniemi",
-      "description": "Notizie sul viaggio di lusso nella Lapponia finlandese: nuove strutture, capacità, voli e le società dietro. Ogni articolo cita e collega le proprie fonti."
+      "title": "Notizie sui viaggi di lusso in Lapponia",
+      "description": "Notizie sui viaggi di lusso nella Lapponia finlandese. Nuovi hotel e ville, voli e le aziende che ci sono dietro. Ogni articolo rimanda alle fonti."
     },
     "nl": {
-      "title": "Luxe reizen in Lapland: het nieuws uit Rovaniemi",
-      "description": "Nieuws over luxe reizen in Fins Lapland: nieuwe accommodaties, capaciteit, vluchten en de bedrijven erachter. Elk artikel noemt zijn bronnen en linkt ernaar."
+      "title": "Nieuws over luxe reizen in Lapland",
+      "description": "Nieuws over luxe reizen in Fins Lapland. Nieuwe hotels en villa’s, vluchten en de bedrijven erachter. Elk artikel linkt naar zijn bronnen."
     },
     "sv": {
-      "title": "Lyxresenyheter från Lappland: Rovaniemi och Lappland",
-      "description": "Nyheter om lyxresor i finska Lappland: nya anläggningar, kapacitet, flyg och bolagen bakom. Varje artikel namnger och länkar sina källor."
+      "title": "Nyheter om lyxresor i Lappland",
+      "description": "Nyheter om lyxresor i finska Lappland. Nya hotell och villor, flyg och företagen bakom. Varje artikel länkar till sina källor."
     }
   },
   "/news/arcora-torassieppi-muonio-opening": {
@@ -663,7 +713,7 @@
       "description": "In Olleronvaara bei Rovaniemi sind Baugenehmigungen für mehr als 300 Unterkunftsgebäude erteilt. So stark schwankt der Nachtpreis in den neuen Glasiglus."
     },
     "ja": {
-      "title": "ロヴァニエミ・オッレロンヴァーラ、新ガラスイグルーと料金",
+      "title": "ロヴァニエミ・オッレロンヴァーラ、新しいガラスイグルーと料金",
       "description": "ロヴァニエミ近郊のオッレロンヴァーラ（Olleronvaara）で、宿泊用の建物300棟超が建築許可を得ました。新しいガラスイグルーの一泊料金の幅も紹介。"
     },
     "es": {
@@ -679,7 +729,7 @@
       "description": "罗瓦涅米近郊的奥勒龙瓦拉（Olleronvaara）已有超过300栋住宿建筑获得建筑许可。看看不同季节里新建玻璃屋住一晚的价格，相差有多大。"
     },
     "ko": {
-      "title": "로바니에미 올레론바라, 새 유리이글루와 가격",
+      "title": "로바니에미 올레론바라, 새 유리 이글루와 가격",
       "description": "로바니에미 근교 올레론바라(Olleronvaara)에서 숙박 건물 300동 이상이 건축 허가를 받았습니다. 새 유리이글루 하룻밤 요금 폭 소개."
     },
     "fr": {
@@ -713,7 +763,7 @@
       "description": "Die Beteiligungsgesellschaft Venture Lapland hat die Mehrheit am Rovaniemier Luxusreisekonzern Arctra erworben und will nahe der Stadt neue Kapazität bauen."
     },
     "ja": {
-      "title": "Arctra、ロヴァニエミの高級旅行に資本参加",
+      "title": "Arctra、ベンチャー・ラップランドが過半数を取得",
       "description": "投資会社ベンチャー・ラップランドが、ロヴァニエミの高級旅行グループArctraの過半数を取得し、市の近郊に新たな宿泊施設を建てる計画を示しました。"
     },
     "es": {
@@ -729,11 +779,11 @@
       "description": "投资公司Venture Lapland收购了罗瓦涅米高端旅行集团Arctra的控股权，计划在该市附近新建高端住宿设施，并把服务扩展到接送、安保与礼宾。"
     },
     "ko": {
-      "title": "Arctra, 벤처 라플란드, 로바니에미 럭셔리 인수",
+      "title": "Arctra, 벤처 라플란드가 경영권 인수",
       "description": "투자회사 벤처 라플란드가 로바니에미의 럭셔리 여행 그룹 Arctra의 과반 지분을 인수하고, 시 인근에 숙박 시설을 더 짓겠다고 밝혔습니다."
     },
     "fr": {
-      "title": "Arctra. Venture Lapland entre à Rovaniemi",
+      "title": "Arctra. Venture Lapland devient majoritaire à Rovaniemi",
       "description": "Venture Lapland a pris la majorité du groupe de voyage de luxe Arctra, à Rovaniemi, et prévoit de construire de nouvelles capacités près de la ville."
     },
     "it": {
@@ -741,162 +791,162 @@
       "description": "Venture Lapland ha acquisito la maggioranza del gruppo di viaggi di lusso Arctra, di Rovaniemi, e prevede di costruire nuova capacità vicino alla città."
     },
     "nl": {
-      "title": "Arctra. Venture Lapland stapt in Rovaniemi",
+      "title": "Arctra. Venture Lapland neemt meerderheid in Rovaniemi",
       "description": "Investeringsmaatschappij Venture Lapland heeft de meerderheid gekocht in de Rovaniemise luxereisgroep Arctra en wil dicht bij de stad meer capaciteit bouwen."
     },
     "sv": {
-      "title": "Arctra. Venture Lapland går in i Rovaniemi",
+      "title": "Arctra. Venture Lapland blir huvudägare i Rovaniemi",
       "description": "Investmentbolaget Venture Lapland har köpt majoriteten i lyxresekoncernen Arctra i Rovaniemi och planerar att bygga mer kapacitet nära staden."
     }
   },
   "/privacy": {
     "en": {
       "title": "Privacy Policy",
-      "description": "How LaplandLuxuryVillas (operated by LaPeso Oy) handles your data: GDPR-compliant, EU-only processors, and exactly what happens to a private inquiry."
+      "description": "How LaplandLuxuryVillas (LaPeso Oy) handles your data. What we collect, what it is used for and what happens to a private inquiry."
     },
     "fi": {
       "title": "Tietosuojaseloste",
-      "description": "Näin LaplandLuxuryVillas (ylläpitäjänä LaPeso Oy) käsittelee tietojasi: GDPR-yhteensopivasti, vain EU-käsittelijöillä, ja mitä yksityistiedustelulle tapahtuu."
+      "description": "Näin LaplandLuxuryVillas (LaPeso Oy) käsittelee tietojasi. Lue, mitä tietoja keräämme, mihin niitä käytetään ja mitä yksityiselle tiedustelullesi tapahtuu."
     },
     "de": {
       "title": "Datenschutzerklärung",
-      "description": "So verarbeitet LaplandLuxuryVillas (betrieben von LaPeso Oy) Ihre Daten: DSGVO-konform, nur EU-Auftragsverarbeiter, und was mit Ihrer Anfrage geschieht."
+      "description": "So verarbeitet LaplandLuxuryVillas (LaPeso Oy) Ihre Daten. Was wir erheben, wofür wir es nutzen und was mit Ihrer privaten Anfrage geschieht."
     },
     "ja": {
       "title": "プライバシーポリシー",
-      "description": "LaplandLuxuryVillas（運営：LaPeso Oy）の個人データの取り扱いについて。GDPR準拠、処理はEU内のみ。プライベートなお問い合わせの扱いも明記しています。"
+      "description": "LaplandLuxuryVillas（運営はLaPeso Oy）の個人データの取り扱いについて。収集する情報、利用目的、プライベートなお問い合わせの扱いを説明します。"
     },
     "es": {
       "title": "Política de privacidad",
-      "description": "Cómo trata sus datos LaplandLuxuryVillas (operado por LaPeso Oy): conforme al RGPD, procesadores solo en la UE y qué ocurre con una consulta privada."
+      "description": "Cómo trata sus datos LaplandLuxuryVillas (LaPeso Oy). Qué recogemos, para qué se usa y qué ocurre con su consulta privada."
     },
     "pt-BR": {
       "title": "Política de privacidade",
-      "description": "Como o LaplandLuxuryVillas (operado pela LaPeso Oy) trata seus dados: conforme o GDPR, processadores só na UE e o que acontece com uma consulta privada."
+      "description": "Como o LaplandLuxuryVillas (LaPeso Oy) trata seus dados. O que coletamos, para que usamos e o que acontece com a sua consulta privada."
     },
     "zh-CN": {
       "title": "隐私政策",
-      "description": "LaplandLuxuryVillas（由 LaPeso Oy 运营）如何处理您的数据：符合 GDPR，仅使用欧盟境内的处理方，并说明私人咨询的具体去向。"
+      "description": "LaplandLuxuryVillas（运营方LaPeso Oy）如何处理您的数据，包括收集哪些信息、用途，以及您的私人咨询会如何处理。"
     },
     "ko": {
       "title": "개인정보 처리방침",
-      "description": "LaplandLuxuryVillas(운영사 LaPeso Oy)의 데이터 처리 방식: GDPR 준수, EU 내 처리자만 사용, 프라이빗 문의가 어떻게 처리되는지까지 안내합니다."
+      "description": "LaplandLuxuryVillas(운영사 LaPeso Oy)의 데이터 처리 방식입니다. 수집하는 정보, 이용 목적, 비공개 문의의 처리 방법을 안내합니다."
     },
     "fr": {
       "title": "Politique de confidentialité",
-      "description": "Comment LaplandLuxuryVillas (exploité par LaPeso Oy) traite vos données : conforme au RGPD, sous-traitants UE uniquement, et le sort exact d'une demande privée."
+      "description": "Comment LaplandLuxuryVillas (LaPeso Oy) traite vos données. Ce que nous collectons, pourquoi, et ce que devient votre demande privée."
     },
     "it": {
       "title": "Informativa sulla privacy",
-      "description": "Come LaplandLuxuryVillas (gestito da LaPeso Oy) tratta i Suoi dati: conforme al GDPR, responsabili solo nella UE e cosa accade a una richiesta privata."
+      "description": "Come LaplandLuxuryVillas (LaPeso Oy) tratta i Suoi dati. Che cosa raccogliamo, a che cosa serve e che cosa accade alla richiesta privata."
     },
     "nl": {
       "title": "Privacybeleid",
-      "description": "Hoe LaplandLuxuryVillas (beheerd door LaPeso Oy) met uw gegevens omgaat: AVG-conform, verwerkers alleen in de EU, en wat er met een privéaanvraag gebeurt."
+      "description": "Hoe LaplandLuxuryVillas (LaPeso Oy) met uw gegevens omgaat. Wat we verzamelen, waarvoor we het gebruiken en wat er met uw privéaanvraag gebeurt."
     },
     "sv": {
       "title": "Integritetspolicy",
-      "description": "Så hanterar LaplandLuxuryVillas (drivs av LaPeso Oy) dina uppgifter: enligt GDPR, endast behandlare inom EU, och vad som händer med en privat förfrågan."
+      "description": "Så hanterar LaplandLuxuryVillas (LaPeso Oy) dina uppgifter. Vad vi samlar in, vad det används till och vad som händer med din förfrågan."
     }
   },
   "/private-inquiry": {
     "en": {
-      "title": "Private Inquiry: Lapland Villas and Suites",
-      "description": "Send one private inquiry: headcount, dates, preferences. A person reads it and replies within one working day with suggestions. No account, no public profile."
+      "title": "Private Inquiry. Lapland Villas and Suites",
+      "description": "Tell us your group size, dates and wishes. A person reads your message and replies with suggestions within one working day. No account or public profile needed."
     },
     "fi": {
-      "title": "Yksityinen tiedustelu: Lapin huvilat ja sviitit",
-      "description": "Lähetä yksi yksityinen tiedustelu: henget, päivät, toiveet. Ihminen lukee sen ja vastaa työpäivän kuluessa ehdotuksin. Ei tunnusta, ei julkista profiilia."
+      "title": "Yksityinen tiedustelu. Lapin huvilat ja sviitit",
+      "description": "Kerro henkilömäärä, päivät ja toiveet. Ihminen lukee viestisi ja vastaa ehdotuksin yhden työpäivän kuluessa. Tunnusta tai julkista profiilia ei tarvita."
     },
     "de": {
-      "title": "Private Anfrage: Villen und Suiten in Lappland",
-      "description": "Senden Sie eine private Anfrage: Personen, Daten, Wünsche. Ein Mensch liest und antwortet binnen eines Werktags mit Vorschlägen. Kein Konto, kein Profil."
+      "title": "Private Anfrage. Villen und Suiten in Lappland",
+      "description": "Nennen Sie uns Personenzahl, Reisedaten und Wünsche. Ein Mensch liest Ihre Nachricht und antwortet innerhalb eines Werktags mit Vorschlägen. Kein Konto nötig."
     },
     "ja": {
       "title": "プライベートお問い合わせ｜ラップランドのヴィラ",
-      "description": "一通のお問い合わせを：人数、日程、ご希望。人が読み、1営業日以内にご提案をお返しします。アカウント登録も公開プロフィールもありません。"
+      "description": "人数、日程、ご希望をお知らせください。担当者が読み、1営業日以内にご提案をお返しします。アカウント登録は不要です。"
     },
     "es": {
-      "title": "Consulta privada: villas y suites de Laponia",
-      "description": "Envía una consulta privada: huéspedes, fechas y preferencias. Una persona la lee y responde en un día laborable con sugerencias. Sin cuenta ni perfil público."
+      "title": "Consulta privada. Villas y suites en Laponia",
+      "description": "Indíquenos cuántos son, las fechas y sus preferencias. Una persona lee el mensaje y responde con propuestas en un día laborable. No hace falta cuenta."
     },
     "pt-BR": {
-      "title": "Consulta privada: vilas e suítes da Lapônia",
-      "description": "Envie uma consulta privada: hóspedes, datas e preferências. Uma pessoa lê e responde em um dia útil com sugestões. Sem cadastro, sem perfil público."
+      "title": "Consulta privada. Villas e suítes na Lapônia",
+      "description": "Conte quantas pessoas são, as datas e as preferências. Uma pessoa lê a mensagem e responde com sugestões em até um dia útil. Não é preciso criar conta."
     },
     "zh-CN": {
-      "title": "私人咨询｜拉普兰别墅与套房",
-      "description": "只需发送一份私人咨询：人数、日期与偏好。由真人阅读，并在一个工作日内回复建议。无需注册，也没有公开档案。"
+      "title": "私人咨询，拉普兰别墅与套房",
+      "description": "请告诉我们人数、日期与偏好。真人阅读您的留言后，会在一个工作日内回复建议。无需注册账户，也不需要公开个人资料。"
     },
     "ko": {
-      "title": "비공개 문의: 라플란드 빌라와 스위트",
-      "description": "비공개 문의 하나만 보내세요: 인원, 날짜, 선호. 사람이 읽고 영업일 하루 안에 제안을 담아 답장합니다. 계정도, 공개 프로필도 없습니다."
+      "title": "비공개 문의, 라플란드 빌라와 스위트",
+      "description": "인원, 날짜, 원하시는 점을 알려 주세요. 사람이 직접 읽고 영업일 기준 하루 안에 제안을 보내 드립니다. 계정은 필요 없습니다."
     },
     "fr": {
-      "title": "Demande privée : villas et suites de Laponie",
-      "description": "Envoyez une demande privée : personnes, dates, préférences. Une personne la lit et répond sous un jour ouvré avec des suggestions. Sans compte ni profil public."
+      "title": "Demande privée. Villas et suites en Laponie",
+      "description": "Indiquez le nombre de personnes, les dates et vos souhaits. Une personne lit votre message et répond avec des propositions sous un jour ouvré. Sans compte."
     },
     "it": {
-      "title": "Richiesta privata: ville e suite della Lapponia",
-      "description": "Invii una richiesta privata: ospiti, date, preferenze. Una persona la legge e risponde entro un giorno lavorativo con proposte. Nessun account né profilo."
+      "title": "Richiesta privata. Ville e suite in Lapponia",
+      "description": "Ci dica quanti siete, le date e le preferenze. Una persona legge il messaggio e risponde con proposte entro un giorno lavorativo. Non serve un account."
     },
     "nl": {
-      "title": "Privéaanvraag: villa’s en suites in Lapland",
-      "description": "Stuur één privéaanvraag: personen, data, voorkeuren. Een mens leest die en antwoordt binnen één werkdag met suggesties. Geen account, geen publiek profiel."
+      "title": "Privéaanvraag. Villa’s en suites in Lapland",
+      "description": "Geef het aantal personen, de data en uw wensen door. Een mens leest uw bericht en antwoordt binnen één werkdag met voorstellen. Geen account nodig."
     },
     "sv": {
-      "title": "Privat förfrågan: villor och sviter i Lappland",
-      "description": "Skicka en privat förfrågan: sällskap, datum, önskemål. En människa läser den och svarar inom en arbetsdag med förslag. Inget konto, ingen offentlig profil."
+      "title": "Privat förfrågan. Villor och sviter i Lappland",
+      "description": "Berätta hur många ni är, vilka datum som passar och vad ni önskar. En människa läser och svarar med förslag inom en arbetsdag. Inget konto behövs."
     }
   },
   "/suites": {
     "en": {
-      "title": "Designer Suites & Glass-Roof Aurora Bedrooms, Lapland",
-      "description": "A short list of Lapland's designer suites and glass-roof aurora cabins: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut. Rates on request."
+      "title": "Designer Suites in Lapland with a Glass Roof and Aurora Views",
+      "description": "Suites and glass-roof cabins in Lapland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut and Aurora Village. You book directly with the property."
     },
     "fi": {
-      "title": "Design-sviitit ja lasikattoiset revontulihuoneet",
-      "description": "Lyhyt lista Lapin design-sviittejä ja lasikattoisia revontulimökkejä: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut. Hinnat pyynnöstä."
+      "title": "Design-sviitit Lapissa. Lasikatto ja revontulet",
+      "description": "Sviittejä ja lasikattoisia mökkejä Lapissa. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut ja Aurora Village. Varaat suoraan majoituspaikasta."
     },
     "de": {
-      "title": "Designer-Suiten & Glasdach-Polarlichtzimmer, Lappland",
-      "description": "Kurze Auswahl der Designer-Suiten und Glasdach-Hütten Lapplands: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut. Preise auf Anfrage."
+      "title": "Designer-Suiten in Lappland. Glasdach und Polarlicht",
+      "description": "Suiten und Hütten mit Glasdach in Lappland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut und Aurora Village. Sie buchen direkt beim Haus."
     },
     "ja": {
-      "title": "デザイナーズスイートとガラス天井のオーロラ寝室",
-      "description": "ラップランドのデザイナーズスイートとガラス天井のオーロラキャビンの短いリスト：Star Arctic Skyview、Arctic TreeHouse、Kakslauttanen Kelo-Glass、Levin Iglut、Aurora Village。料金はお問い合わせください。"
+      "title": "ラップランドのデザイナーズスイート｜ガラス天井とオーロラ",
+      "description": "ラップランドのスイートとガラス天井のキャビン。Star Arctic、Arctic TreeHouse、Kakslauttanen、Levin Iglutなど。予約は宿と直接行えます。"
     },
     "es": {
-      "title": "Suites de autor y dormitorios de cristal, Laponia",
-      "description": "Suites de autor y cabañas de cristal de Laponia: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut, Aurora Village. Tarifas bajo solicitud."
+      "title": "Suites de diseño en Laponia. Techo de cristal y auroras",
+      "description": "Suites y cabañas de cristal en Laponia. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut y Aurora Village. Reserva directa con el alojamiento."
     },
     "pt-BR": {
-      "title": "Suítes autorais e quartos de vidro sob a aurora",
-      "description": "Suítes autorais e cabanas de vidro da Lapônia: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut. Tarifas sob consulta."
+      "title": "Suítes de design na Lapônia. Teto de vidro e aurora",
+      "description": "Suítes e cabanas de vidro na Lapônia. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut e Aurora Village. Você reserva direto com a propriedade."
     },
     "zh-CN": {
-      "title": "设计师套房与玻璃穹顶极光卧室，拉普兰",
-      "description": "拉普兰设计师套房与玻璃冰屋精选：Star Arctic Skyview、Arctic TreeHouse、Kakslauttanen Kelo-Glass、Levin Iglut、Aurora Village。价格应需报价。"
+      "title": "拉普兰设计师套房，玻璃屋顶与极光",
+      "description": "拉普兰的套房与玻璃屋顶木屋，包括Star Arctic、Arctic TreeHouse、Kakslauttanen、Levin Iglut与Aurora Village。您直接向住宿方预订。"
     },
     "ko": {
-      "title": "디자이너 스위트 & 글라스루프 오로라 침실",
-      "description": "라플란드의 디자이너 스위트와 글라스루프 오로라 캐빈을 엄선: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen Kelo-Glass, Levin Iglut, Aurora Village. 요금은 요청 시 안내합니다."
+      "title": "라플란드 디자이너 스위트, 유리 지붕과 오로라",
+      "description": "라플란드의 스위트와 유리 지붕 캐빈입니다. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut 등. 예약은 숙소에서 직접 하세요."
     },
     "fr": {
-      "title": "Suites signées et chambres aurore au toit de verre",
-      "description": "Suites signées et cabines aurore de Laponie : Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen Kelo-Glass, Levin Iglut, Aurora Village. Tarifs sur demande."
+      "title": "Suites design en Laponie. Toit de verre et aurores",
+      "description": "Suites et cabanes à toit de verre en Laponie. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut et Aurora Village. Vous réservez en direct."
     },
     "it": {
-      "title": "Suite d'autore e camere aurora col tetto di vetro",
-      "description": "Suite d'autore e cabine aurora della Lapponia: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut, Aurora Village. Tariffe su richiesta."
+      "title": "Suite di design in Lapponia. Tetto di vetro e aurora",
+      "description": "Suite e chalet con tetto di vetro in Lapponia. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut e Aurora Village. Prenota con la struttura."
     },
     "nl": {
-      "title": "Designsuites en noorderlicht-slaapkamers met glazen dak",
-      "description": "Designsuites en noorderlichtcabins met glazen dak: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut, Aurora Village. Tarieven op aanvraag."
+      "title": "Designsuites in Lapland. Glazen dak en noorderlicht",
+      "description": "Suites en cabins met glazen dak in Lapland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut en Aurora Village. U boekt direct bij het verblijf."
     },
     "sv": {
-      "title": "Designsviter och norrskensrum med glastak, Lappland",
-      "description": "Lapplands designsviter och glastaksstugor under norrsken: Star Arctic Skyview, Arctic TreeHouse, Kakslauttanen, Levin Iglut. Priser på begäran."
+      "title": "Designsviter i Lappland. Glastak och norrsken",
+      "description": "Sviter och stugor med glastak i Lappland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut och Aurora Village. Du bokar direkt hos boendet."
     }
   },
   "/terms": {
@@ -951,452 +1001,452 @@
   },
   "/villas": {
     "en": {
-      "title": "The Collection, Lapland Luxury Villas & Glass Cabins",
-      "description": "A short, curated list of private villas in Finnish Lapland: glass-roof aurora cabins, designer suites, a lakeside retreat. Eight rooms, five destinations."
+      "title": "Luxury Villas in Finland. Lapland Glass Cabins and Suites",
+      "description": "Private stays in Finnish Lapland, from glass-roof aurora cabins to designer suites and an apartment at the foot of the Ylläs slopes."
     },
     "fi": {
-      "title": "Kokoelma, Lapin luksushuvilat ja lasimökit",
-      "description": "Käsin valittu lista yksityishuviloita Suomen Lapissa: lasikattoiset revontulimökit, design-sviitit, yksi rantakohde. Kahdeksan taloa, viisi kohdetta."
+      "title": "Luksushuvilat ja lasimökit Suomessa. Kohteet Lapissa",
+      "description": "Yksityishuviloita Suomen Lapissa. Mukana on lasikattoisia revontulimökkejä, design-sviittejä ja huoneisto Ylläksen rinteiden juurella."
     },
     "de": {
-      "title": "Die Kollektion, Luxusvillen & Glashütten in Lappland",
-      "description": "Kuratierte Auswahl privater Villen in Finnisch-Lappland: Glasdach-Polarlichthütten, Designer-Suiten, ein Seeufer-Refugium. Acht Zimmer in fünf Zielen."
+      "title": "Luxusvillen in Finnland. Suiten und Hütten mit Glasdach",
+      "description": "Private Unterkünfte in Finnisch-Lappland, von Hütten mit Glasdach über Designer-Suiten bis zum Apartment am Fuß der Ylläs-Pisten."
     },
     "ja": {
-      "title": "ザ・コレクション｜ラップランドのヴィラとガラスキャビン",
-      "description": "フィンランド・ラップランドのプライベートヴィラを厳選した短いリスト：ガラス天井のオーロラキャビン、デザイナーズスイート、湖畔の一軒。5つの目的地に8棟。"
+      "title": "フィンランドの高級ヴィラ｜ガラス天井のキャビンとスイート",
+      "description": "フィンランド・ラップランドの宿を紹介します。ガラス天井のオーロラキャビン、デザイナーズスイート、ユッラスのゲレンデ下のアパートメントがあります。"
     },
     "es": {
-      "title": "La Colección, villas de lujo y cabañas de cristal",
-      "description": "Lista breve de villas privadas en la Laponia finlandesa: cabañas de cristal, suites de autor y un refugio junto al lago. Ocho casas en cinco destinos."
+      "title": "Villas de lujo en Finlandia. Cabañas de cristal y suites",
+      "description": "Alojamientos privados en la Laponia finlandesa, de cabañas de cristal a suites de diseño y un apartamento al pie de las pistas de Ylläs."
     },
     "pt-BR": {
-      "title": "A Coleção, vilas de luxo e cabanas de vidro na Lapônia",
-      "description": "Lista curta e selecionada de vilas privadas na Lapônia finlandesa: cabanas de vidro, suítes autorais e um refúgio à beira do lago."
+      "title": "Villas de luxo na Finlândia. Cabanas de vidro e suítes",
+      "description": "Hospedagens privadas na Lapônia finlandesa, de cabanas de vidro a suítes de design e um apartamento ao pé das pistas de Ylläs."
     },
     "zh-CN": {
-      "title": "精选臻藏，拉普兰奢华别墅与玻璃小屋",
-      "description": "芬兰拉普兰私人别墅的精短臻选：玻璃冰屋、设计师套房，以及一处湖畔居所。五个目的地，共八栋。是八间客房，不是八家酒店。"
+      "title": "芬兰奢华别墅，玻璃屋顶木屋与套房",
+      "description": "芬兰拉普兰的私人住宿，包括玻璃屋顶极光木屋、设计师套房，以及于拉斯雪道脚下的公寓。您直接向住宿方预订。"
     },
     "ko": {
-      "title": "컬렉션, 라플란드 럭셔리 빌라 & 글라스 캐빈",
-      "description": "핀란드 라플란드의 프라이빗 빌라를 엄선한 짧은 목록: 글라스루프 오로라 캐빈, 디자이너 스위트, 호숫가 한 곳. 다섯 곳의 목적지에 여덟 채."
+      "title": "핀란드 럭셔리 빌라, 유리 지붕 캐빈과 스위트",
+      "description": "핀란드 라플란드의 프라이빗 숙소입니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다."
     },
     "fr": {
-      "title": "La Collection, villas de luxe et cabines de verre",
-      "description": "Villas privées choisies en Laponie finlandaise : cabines à toit de verre, suites signées et un refuge au bord du lac. Huit maisons, cinq destinations."
+      "title": "Villas de luxe en Finlande. Suites et cabanes à toit de verre",
+      "description": "Des adresses privées en Laponie finlandaise, des cabanes à toit de verre aux suites design, avec un appartement au pied des pistes d’Ylläs."
     },
     "it": {
-      "title": "La Collezione, ville di lusso e cabine di vetro",
-      "description": "Breve selezione di ville private nella Lapponia finlandese: cabine di vetro, suite d’autore e un rifugio sul lago. Otto case in cinque destinazioni."
+      "title": "Ville di lusso in Finlandia. Suite e chalet con tetto di vetro",
+      "description": "Alloggi privati nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste."
     },
     "nl": {
-      "title": "De Collectie, luxe villa's en glazen cabins",
-      "description": "Korte lijst van privévilla’s in Fins Lapland: noorderlichtcabins met glazen dak, designsuites en één plek aan het meer. Acht huizen, vijf bestemmingen."
+      "title": "Luxe villa’s in Finland. Suites en cabins met glazen dak",
+      "description": "Privéverblijven in Fins Lapland, van cabins met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs."
     },
     "sv": {
-      "title": "Samlingen, lyxvillor och glasstugor i Lappland",
-      "description": "En kort lista över privata villor i finska Lappland: glastaksstugor under norrsken, designsviter och ett boende vid sjön. Åtta hus i fem destinationer."
+      "title": "Lyxvillor i Finland. Sviter och stugor med glastak",
+      "description": "Privata boenden i finska Lappland, från stugor med glastak till designsviter och en lägenhet vid foten av Ylläs backar."
     }
   },
   "/villas/apukka-resort-aurora-cabin": {
     "en": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Heritage-style aurora wagons on the shore of a frozen lake, ten minutes from Rovaniemi airport."
+      "title": "Apukka Resort Aurora Cabin, glass igloo in Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. A glass igloo with a private bathroom and a heated glass roof. The huskies and reindeer are on the same site."
     },
     "fi": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Perinnetyyliset revontulivaunut jäätyneen järven rannalla, kymmenen minuutin päässä Rovaniemen lentoasemalta."
+      "title": "Apukka Resort Aurora Cabin, lasi-iglu Rovaniemellä",
+      "description": "Apukka Resort, Rovaniemi. Lasi-iglu, jossa on oma kylpyhuone ja lämmitettävä lasikatto. Huskyt ja porot ovat samalla alueella."
     },
     "de": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Polarlicht-Waggons im historischen Stil am Ufer eines zugefrorenen Sees, zehn Minuten vom Flughafen Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, Glasiglu in Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Ein Glasiglu mit eigenem Bad und beheiztem Glasdach. Huskys und Rentiere sind auf demselben Gelände."
     },
     "ja": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. 凍った湖の岸辺に佇むヘリテージ調のオーロラワゴン。Rovaniemi空港から10分。二泊しか時間がなく、到着して送迎を受け、1時間以内にガラスの下のベッドに入りたい方に好都合です。"
+      "title": "Apukka Resort Aurora Cabin｜ロヴァニエミのガラスイグルー",
+      "description": "Apukka Resort, Rovaniemi. 専用バスルームと、暖房付きのガラス天井を備えたガラスイグルー。同じ敷地にハスキーとトナカイがいます。"
     },
     "es": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Vagones de aurora de estilo histórico a la orilla de un lago helado, a diez minutos del aeropuerto de Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, iglú de cristal en Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Un iglú de cristal con baño propio y techo de cristal calefactado. Los huskies y los renos están en el mismo recinto."
     },
     "pt-BR": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Vagões-aurora de estilo histórico à beira de um lago congelado, a dez minutos do aeroporto de Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, iglu de vidro em Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Um iglu de vidro com banheiro privativo e teto de vidro aquecido. Os huskies e as renas ficam no mesmo local."
     },
     "zh-CN": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. 冰封湖畔的复古风格极光车厢，距罗瓦涅米（Rovaniemi）机场十分钟。数节修复的旧时铁路车厢被改建为玻璃顶极光小屋，就设在阿普卡湖（Apukkajärvi）的湖畔边缘。"
+      "title": "Apukka Resort Aurora Cabin，罗瓦涅米玻璃屋",
+      "description": "Apukka Resort, Rovaniemi. 玻璃屋配有独立卫浴和可加热的玻璃屋顶，最多可住四人。哈士奇和驯鹿就在同一园区内。"
     },
     "ko": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. 얼어붙은 호숫가에 놓인 헤리티지풍 오로라 왜건, Rovaniemi 공항에서 10분 거리."
+      "title": "Apukka Resort Aurora Cabin, 로바니에미 유리 이글루",
+      "description": "Apukka Resort, Rovaniemi. 전용 욕실과 난방이 되는 유리 지붕을 갖춘 유리 이글루입니다. 허스키와 순록도 같은 부지에 있습니다."
     },
     "fr": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Wagons auroraux d'inspiration patrimoniale au bord d'un lac gelé, à dix minutes de l'aéroport de Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, igloo de verre à Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Un igloo de verre avec salle de bains privée et toit de verre chauffé. Les huskies et les rennes sont sur place."
     },
     "it": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Vagoni aurora in stile storico sulla riva di un lago ghiacciato, a dieci minuti dall’aeroporto di Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, igloo di vetro a Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Un igloo di vetro con bagno privato e tetto di vetro riscaldato. Gli husky e le renne sono nello stesso resort."
     },
     "nl": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Noorderlichtwagons in heritage-stijl aan de oever van een bevroren meer, tien minuten van de luchthaven van Rovaniemi."
+      "title": "Apukka Resort Aurora Cabin, glazen iglo in Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. Een glazen iglo met eigen badkamer en verwarmd glazen dak. De husky’s en rendieren zijn op hetzelfde terrein."
     },
     "sv": {
-      "title": "Apukka Resort: Aurora Wagon",
-      "description": "Apukka Resort, Rovaniemi. Norrskensvagnar i historisk stil vid stranden av en frusen sjö, tio minuter från Rovaniemi flygplats."
+      "title": "Apukka Resort Aurora Cabin, glasigloo i Rovaniemi",
+      "description": "Apukka Resort, Rovaniemi. En glasigloo med eget badrum och uppvärmt glastak. Huskyhundar och renar finns på samma område."
     }
   },
   "/villas/arctic-treehouse-suite": {
     "en": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Studio Puisto-designed cantilevered suite with a full glass façade pointed at the auroras."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. A spacious suite in the forest with its own sauna and a glazed terrace with a fireplace. You can walk to Santa Claus Village."
     },
     "fi": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Studio Puiston suunnittelema ulokkeinen sviitti, jonka koko lasiseinä avautuu kohti revontulia."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Tilava sviitti metsässä. Siinä on oma sauna ja lasitettu terassi, jossa on takka. Joulupukin Pajakylään pääsee kävellen."
     },
     "de": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Von Studio Puisto entworfene auskragende Suite mit voller Glasfassade in Richtung der Polarlichter."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Eine geräumige Suite im Wald mit eigener Sauna und verglaster Terrasse mit Kamin. Zum Weihnachtsmanndorf können Sie laufen."
     },
     "ja": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Studio Puisto設計の片持ち構造スイート。オーロラへ向けたガラス張りのファサード。"
+      "title": "Arctic TreeHouse ArcticScene Executive Suite｜ロヴァニエミ",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. 森の中の広いスイート。専用サウナと、暖炉のあるガラス張りのテラス付き。サンタクロース村へは歩いて行けます。"
     },
     "es": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite voladiza diseñada por Studio Puisto con una fachada de cristal íntegra orientada a las auroras."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Una suite amplia en el bosque, con sauna propia y terraza acristalada con chimenea. Puede ir a pie al Pueblo de Papá Noel."
     },
     "pt-BR": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suíte em balanço projetada por Studio Puisto, com fachada de vidro inteira voltada para as auroras."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suíte espaçosa na floresta, com sauna própria e terraço envidraçado com lareira. Dá para ir a pé à Vila do Papai Noel."
     },
     "zh-CN": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Studio Puisto 设计的悬挑式套房，整面玻璃墙正对极光。一间 73 m² 的高脚屋顶层套房，整面落地玻璃横贯全幅，由 Studio Puisto 设计。"
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite，罗瓦涅米",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. 林间的宽敞套房，配有私人桑拿和带壁炉的玻璃露台，步行可达圣诞老人村。"
     },
     "ko": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Studio Puisto가 설계한 캔틸레버 스위트, 오로라를 향해 펼쳐진 전면 유리 파사드."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, 로바니에미",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. 숲속의 넓은 스위트입니다. 전용 사우나와 벽난로가 있는 유리 테라스를 갖췄고, 산타클로스 마을까지 걸어갈 수 있습니다."
     },
     "fr": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite en porte-à-faux signée Studio Puisto, à la façade entièrement vitrée orientée vers les aurores."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite spacieuse en forêt, avec sauna privé et terrasse vitrée avec cheminée. Le village du Père Noël est accessible à pied."
     },
     "it": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite a sbalzo firmata Studio Puisto, con facciata interamente vetrata rivolta verso l’aurora."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite spaziosa nel bosco, con sauna privata e terrazza vetrata con camino. Il Villaggio di Babbo Natale si raggiunge a piedi."
     },
     "nl": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Door Studio Puisto ontworpen uitkragende suite met een volledig glazen gevel gericht op het noorderlicht."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. Een ruime suite in het bos met eigen sauna en een beglaasd terras met open haard. Het Kerstmandorp ligt op loopafstand."
     },
     "sv": {
-      "title": "Arctic TreeHouse Hotel: Penthouse",
-      "description": "Arctic TreeHouse Hotel, Rovaniemi. Utkragande svit ritad av Studio Puisto med helt glasad fasad riktad mot norrskenet."
+      "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+      "description": "Arctic TreeHouse Hotel, Rovaniemi. En rymlig svit i skogen med egen bastu och en inglasad terrass med öppen spis. Det är gångavstånd till Jultomtens by."
     }
   },
   "/villas/aurora-village-glass-cabin": {
     "en": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Twenty-four glass cabins facing nothing but forest and the aurora oval."
+      "title": "Aurora Village Ivalo, glass cabin in Inari",
+      "description": "Aurora Village Ivalo, Inari. A glass-roof cabin in Ivalo, about 15 minutes by car from the airport. Breakfast is included."
     },
     "fi": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Kaksikymmentäneljä lasimökkiä, joiden edessä ei muuta kuin metsää ja revontuliovaali."
+      "title": "Aurora Village Ivalo, lasimökki Inarissa",
+      "description": "Aurora Village Ivalo, Inari. Lasikattoinen mökki Ivalossa, noin 15 minuutin ajomatkan päässä lentoasemalta. Aamiainen kuuluu hintaan."
     },
     "de": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Vierundzwanzig Glashütten, die auf nichts als Wald und das Polarlichtoval blicken."
+      "title": "Aurora Village Ivalo, Hütte mit Glasdach in Inari",
+      "description": "Aurora Village Ivalo, Inari. Eine Hütte mit Glasdach in Ivalo, etwa 15 Autominuten vom Flughafen. Das Frühstück ist inbegriffen."
     },
     "ja": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. 24棟のガラスキャビンが向き合うのは、森とオーロラオーバルだけ。Inariはオーロラオーバルの真下に位置し、統計的にヨーロッパで最も確実にオーロラが見られる緯度です。"
+      "title": "Aurora Village Ivalo｜イナリのガラスキャビン",
+      "description": "Aurora Village Ivalo, Inari. イヴァロにあるガラス天井のキャビン。空港から車で約15分、料金には朝食が含まれます。"
     },
     "es": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Veinticuatro cabañas de cristal frente a nada más que bosque y el óvalo auroral."
+      "title": "Aurora Village Ivalo, cabaña de cristal en Inari",
+      "description": "Aurora Village Ivalo, Inari. Una cabaña con techo de cristal en Ivalo, a unos 15 minutos en coche del aeropuerto. El desayuno está incluido."
     },
     "pt-BR": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Vinte e quatro cabanas de vidro voltadas para nada além de floresta e do oval da aurora."
+      "title": "Aurora Village Ivalo, cabana de vidro em Inari",
+      "description": "Aurora Village Ivalo, Inari. Uma cabana com teto de vidro em Ivalo, a cerca de 15 minutos de carro do aeroporto. O café da manhã está incluído."
     },
     "zh-CN": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. 二十四栋玻璃小屋，面向的只有森林与极光带。伊纳里（Inari）正好处在极光卵形带的正下方，在这个纬度，芬兰气象研究所观测到的极光频率约为每四夜三夜。"
+      "title": "Aurora Village Ivalo，伊纳里玻璃屋顶木屋",
+      "description": "Aurora Village Ivalo, Inari. 位于伊瓦洛的玻璃屋顶木屋，距机场约15分钟车程，房价含早餐。木屋按两人设计，最多可住四人。"
     },
     "ko": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. 숲과 오로라 오벌만을 마주한 스물네 채의 유리 캐빈. Inari는 오로라 오벌 바로 아래에 자리합니다."
+      "title": "Aurora Village Ivalo, 이나리 유리 캐빈",
+      "description": "Aurora Village Ivalo, Inari. 이발로에 있는 유리 지붕 캐빈입니다. 공항에서 차로 약 15분이며 요금에 조식이 포함됩니다."
     },
     "fr": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Vingt-quatre cabanes de verre face à rien d'autre que la forêt et l'ovale auroral."
+      "title": "Aurora Village Ivalo, cabane de verre à Inari",
+      "description": "Aurora Village Ivalo, Inari. Une cabane à toit de verre à Ivalo, à environ 15 minutes en voiture de l’aéroport. Le petit-déjeuner est compris."
     },
     "it": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Ventiquattro cabine di vetro affacciate solo sulla foresta e sull’ovale aurorale."
+      "title": "Aurora Village Ivalo, chalet con tetto di vetro a Inari",
+      "description": "Aurora Village Ivalo, Inari. Uno chalet con tetto di vetro a Ivalo, a circa 15 minuti d’auto dall’aeroporto. La colazione è inclusa."
     },
     "nl": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Vierentwintig glazen hutten met uitzicht op niets dan bos en de noorderlichtovaal."
+      "title": "Aurora Village Ivalo, glazen cabin in Inari",
+      "description": "Aurora Village Ivalo, Inari. Een cabin met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven. Het ontbijt is inbegrepen."
     },
     "sv": {
-      "title": "Aurora Village Ivalo: Glass Cabin",
-      "description": "Aurora Village Ivalo, Inari. Tjugofyra glasstugor med utsikt över inget annat än skog och norrskensovalen."
+      "title": "Aurora Village Ivalo, stuga med glastak i Inari",
+      "description": "Aurora Village Ivalo, Inari. En stuga med glastak i Ivalo, cirka 15 minuter med bil från flygplatsen. Frukost ingår i priset."
     }
   },
   "/villas/kakslauttanen-glass-igloo-suite": {
     "en": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Heated thermal glass over a hand-crafted kelo-pine cabin, the original aurora bedroom."
+      "title": "Kakslauttanen Kelo-Glass Igloo, glass-roof cabin in Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. A cabin built of kelo pine logs with a glass roof over the bedroom, a private sauna and a fireplace."
     },
     "fi": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Lämmitettyä lämpölasia käsintehdyn kelohonkamökin päällä, alkuperäinen revontulimakuuhuone."
+      "title": "Kakslauttanen Kelo-Glass Igloo, lasi-iglu Saariselällä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Kelohirsinen mökki, jonka makuuhuoneessa on lasikatto. Mökissä on myös oma sauna ja takka."
     },
     "de": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Beheiztes Thermoglas über einer handgefertigten Kelo-Kiefernhütte, das ursprüngliche Polarlicht-Schlafzimmer."
+      "title": "Kakslauttanen Kelo-Glass Igloo, Glasiglu in Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Eine Blockhütte aus Kelo-Kiefer mit Glasdach über dem Schlafzimmer, eigener Sauna und Kamin."
     },
     "ja": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. 手作りのケロパイン・キャビンを覆う断熱サーマルガラス。オーロラを眺めるための、原点となった寝室。"
+      "title": "Kakslauttanen Kelo-Glass Igloo｜サーリセルカのガラスイグルー",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. ケロ松の丸太で建てたキャビン。寝室の上はガラス天井で、専用サウナと暖炉があります。"
     },
     "es": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Cristal térmico calefactado sobre una cabaña de pino kelo tallada a mano: el dormitorio bajo la aurora original."
+      "title": "Kakslauttanen Kelo-Glass Igloo, iglú de cristal en Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Cabaña de troncos de pino kelo con techo de cristal sobre el dormitorio, sauna propia y chimenea."
     },
     "pt-BR": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Vidro térmico aquecido sobre uma cabana de pinho kelo feita à mão, o quarto-aurora original."
+      "title": "Kakslauttanen Kelo-Glass Igloo, iglu de vidro em Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Cabana de troncos de pinho kelo com teto de vidro sobre o quarto, sauna própria e lareira."
     },
     "zh-CN": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. 手工打造的 kelo 古松木屋之上，覆盖一层加热隔热玻璃、最初的极光卧室。"
+      "title": "Kakslauttanen Kelo-Glass Igloo，萨利色尔卡玻璃屋",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. 以 kelo 古松原木建成的木屋，卧室上方是玻璃屋顶，配有私人桑拿和壁炉。"
     },
     "ko": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. 손으로 지은 켈로 소나무 통나무집 위에 얹은 발열 단열 유리 지붕, 오로라 침실의 원형."
+      "title": "Kakslauttanen Kelo-Glass Igloo, 사리셀카 유리 이글루",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. 켈로 소나무 통나무로 지은 캐빈입니다. 침실 위는 유리 지붕이며 전용 사우나와 벽난로가 있습니다."
     },
     "fr": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Verre thermique chauffant au-dessus d'une cabane en pin kelo faite main, la chambre aurorale originelle."
+      "title": "Kakslauttanen Kelo-Glass Igloo, igloo de verre à Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Un chalet en rondins de pin kelo avec toit de verre au-dessus de la chambre, sauna privé et cheminée."
     },
     "it": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Vetro termico riscaldato sopra una baita in pino kelo lavorata a mano: la camera aurora originale."
+      "title": "Kakslauttanen Kelo-Glass Igloo, igloo di vetro a Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Uno chalet in tronchi di pino kelo con tetto di vetro sopra la camera, sauna privata e camino."
     },
     "nl": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Verwarmd thermisch glas boven een handgebouwde kelo-dennenhut, de oorspronkelijke noorderlichtslaapkamer."
+      "title": "Kakslauttanen Kelo-Glass Igloo, glazen iglo in Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. Een blokhut van kelo-dennenhout met een glazen dak boven de slaapkamer, een eigen sauna en een open haard."
     },
     "sv": {
-      "title": "Kakslauttanen Arctic Resort: Kelo-Glass Suite",
-      "description": "Kakslauttanen Arctic Resort, Saariselkä. Uppvärmt termoglas ovanför en handbyggd stuga i kelotall, det ursprungliga norrskenssovrummet."
+      "title": "Kakslauttanen Kelo-Glass Igloo, glasigloo i Saariselkä",
+      "description": "Kakslauttanen Arctic Resort, Saariselkä. En stuga av kelotimmer med glastak över sovrummet, egen bastu och öppen spis."
     }
   },
   "/villas/lapland-hotels-saaga-apartment": {
     "en": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. A self-contained apartment at the foot of Ylläs' southern slopes, with the hotel's spa attached."
+      "title": "Lapland Hotels Saaga, apartment in Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Your own apartment in Ylläsjärvi, 300 metres from the gondola lift. It has a sauna, and breakfast is included."
     },
     "fi": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Oma huoneisto Ylläksen etelärinteiden juurella, hotellin kylpylä takanaan."
+      "title": "Lapland Hotels Saaga, huoneisto Ylläksellä",
+      "description": "Lapland Hotels Saaga, Ylläs. Oma huoneisto Ylläsjärvellä, 300 metrin päässä gondolihissistä. Huoneistossa on sauna, ja aamiainen kuuluu hintaan."
     },
     "de": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Eine eigenständige Ferienwohnung am Fuß der Südhänge des Ylläs, mit dem Spa des Hotels dahinter."
+      "title": "Lapland Hotels Saaga, Apartment in Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Ein eigenes Apartment in Ylläsjärvi, 300 Meter von der Gondelbahn entfernt. Es hat eine Sauna, und das Frühstück ist inbegriffen."
     },
     "ja": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. ユッラスの南斜面のふもとに建つ独立型アパートメント。ホテルのスパがすぐ後ろに。"
+      "title": "Lapland Hotels Saaga｜ユッラスのアパートメント",
+      "description": "Lapland Hotels Saaga, Ylläs. ユッラスヤルヴィの独立したアパートメント。ゴンドラまで300メートル、サウナ付きで朝食も含まれます。"
     },
     "es": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Un apartamento independiente al pie de las laderas sur de Ylläs, con el spa del hotel detrás."
+      "title": "Lapland Hotels Saaga, apartamento en Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Un apartamento propio en Ylläsjärvi, a 300 metros del telecabina. Tiene sauna y el desayuno está incluido."
     },
     "pt-BR": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Um apartamento independente ao pé das encostas sul do Ylläs, com o spa do hotel logo atrás."
+      "title": "Lapland Hotels Saaga, apartamento em Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Um apartamento independente em Ylläsjärvi, a 300 metros da gôndola. Tem sauna, e o café da manhã está incluído."
     },
     "zh-CN": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. 位于于拉斯南坡脚下的独立公寓，身后就是酒店的水疗中心。Lapland Hotels Saaga 坐落在于拉斯耶尔维（Ylläsjärvi）村，正好在于拉斯滑雪场南坡之下。"
+      "title": "Lapland Hotels Saaga，于拉斯公寓",
+      "description": "Lapland Hotels Saaga, Ylläs. 位于于拉斯耶尔维的独立公寓，距缆车300米，配有桑拿，房价含早餐、床品和退房清洁。"
     },
     "ko": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. 윌래스 남사면 기슭에 자리한 독립형 아파트, 뒤에는 호텔의 스파가 있습니다."
+      "title": "Lapland Hotels Saaga, 윌래스 아파트",
+      "description": "Lapland Hotels Saaga, Ylläs. 윌래스얘르비에 있는 독립형 아파트입니다. 곤돌라까지 300m이며 사우나가 있고 조식이 포함됩니다."
     },
     "fr": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Un appartement indépendant au pied des pentes sud du Ylläs, avec le spa de l’hôtel derrière."
+      "title": "Lapland Hotels Saaga, appartement à Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Un appartement indépendant à Ylläsjärvi, à 300 mètres de la télécabine. Il a un sauna, et le petit-déjeuner est compris."
     },
     "it": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Un appartamento indipendente ai piedi dei pendii sud dello Ylläs, con la spa dell’hotel alle spalle."
+      "title": "Lapland Hotels Saaga, appartamento a Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Un appartamento indipendente a Ylläsjärvi, a 300 metri dalla cabinovia. Ha la sauna e la colazione è inclusa."
     },
     "nl": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. Een zelfstandig appartement aan de voet van de zuidhellingen van Ylläs, met de spa van het hotel erachter."
+      "title": "Lapland Hotels Saaga, appartement in Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. Een eigen appartement in Ylläsjärvi, 300 meter van de gondellift. Het heeft een sauna en het ontbijt is inbegrepen."
     },
     "sv": {
-      "title": "Lapland Hotels Saaga: Holiday Apartment",
-      "description": "Lapland Hotels Saaga, Ylläs. En egen lägenhet vid foten av Ylläs sydsluttningar, med hotellets spa bakom sig."
+      "title": "Lapland Hotels Saaga, lägenhet i Ylläs",
+      "description": "Lapland Hotels Saaga, Ylläs. En egen lägenhet i Ylläsjärvi, 300 meter från gondolliften. Lägenheten har bastu, och frukost ingår i priset."
     }
   },
   "/villas/levin-iglut-golden-crown": {
     "en": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Glass igloos perched above Levi fell, facing south over the valley rather than north into forest."
+      "title": "Levin Iglut Golden Crown, glass igloo in Levi",
+      "description": "Levin Iglut, Levi. Glass igloos on the slope of Utsuvaara, ten kilometres from Levi village. Open from late August to early April."
     },
     "fi": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Lasi-iglut Levitunturin rinteellä, etelään laaksoon eikä pohjoiseen metsään."
+      "title": "Levin Iglut Golden Crown, lasi-iglu Levillä",
+      "description": "Levin Iglut, Levi. Lasi-iglut Utsuvaaran rinteellä, kymmenen kilometrin päässä Levin kylästä. Avoinna elokuun lopulta huhtikuun alkuun."
     },
     "de": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Glasiglus hoch über dem Fjäll von Levi, nach Süden zum Tal ausgerichtet statt nach Norden in den Wald."
+      "title": "Levin Iglut Golden Crown, Glasiglu in Levi",
+      "description": "Levin Iglut, Levi. Glasiglus am Hang des Utsuvaara, zehn Kilometer vom Ort Levi entfernt. Geöffnet von Ende August bis Anfang April."
     },
     "ja": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Levi山の上にせり出すグラスイグルー。北の森ではなく、谷へ向かって南を望むイグルー群。"
+      "title": "Levin Iglut Golden Crown｜レヴィのガラスイグルー",
+      "description": "Levin Iglut, Levi. ウツヴァーラの斜面に建つガラスイグルー。レヴィの村から10キロです。営業は8月下旬から4月上旬まで。"
     },
     "es": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Iglús de cristal asomados sobre el fell de Levi: el único conjunto de iglús de Laponia orientado al sur, hacia el valle."
+      "title": "Levin Iglut Golden Crown, iglú de cristal en Levi",
+      "description": "Levin Iglut, Levi. Iglús de cristal en la ladera de Utsuvaara, a diez kilómetros del pueblo de Levi. Abierto de finales de agosto a principios de abril."
     },
     "pt-BR": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Iglus de vidro empoleirados acima do fell de Levi, o único conjunto de iglus da Lapônia voltado para o sul, para o vale."
+      "title": "Levin Iglut Golden Crown, iglu de vidro em Levi",
+      "description": "Levin Iglut, Levi. Iglus de vidro na encosta de Utsuvaara, a dez quilômetros da vila de Levi. Aberto do fim de agosto ao início de abril."
     },
     "zh-CN": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. 高踞列维（Levi）山丘之上的玻璃冰屋、朝南面向山谷，而非朝北望向森林的冰屋群。四十二栋玻璃冰屋排布在列维（Levi）山丘的南肩。"
+      "title": "Levin Iglut Golden Crown，莱维玻璃屋",
+      "description": "Levin Iglut, Levi. 玻璃屋位于乌茨瓦拉山坡上，距莱维村十公里，营业期为8月下旬至4月上旬。房价含早餐，园内设有餐厅Utsu。"
     },
     "ko": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Levi 펠 위에 자리한 유리 이글루, 북쪽 숲이 아니라 계곡을 향해 남쪽을 바라보는 이글루 군락."
+      "title": "Levin Iglut Golden Crown, 레비 유리 이글루",
+      "description": "Levin Iglut, Levi. 우츠바라 언덕 비탈에 자리한 유리 이글루입니다. 레비 마을에서 10km 떨어져 있으며 8월 말부터 4월 초까지 운영합니다."
     },
     "fr": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Igloos de verre perchés au-dessus du fjäll de Levi, le seul ensemble d'igloos de Laponie tourné au sud, vers la vallée."
+      "title": "Levin Iglut Golden Crown, igloo de verre à Levi",
+      "description": "Levin Iglut, Levi. Igloos de verre sur le versant d’Utsuvaara, à dix kilomètres du village de Levi. Ouvert de fin août à début avril."
     },
     "it": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Igloo di vetro arroccati sopra la fell di Levi: l’unico gruppo di igloo della Lapponia rivolto a sud, verso la valle."
+      "title": "Levin Iglut Golden Crown, igloo di vetro a Levi",
+      "description": "Levin Iglut, Levi. Igloo di vetro sul pendio di Utsuvaara, a dieci chilometri dal villaggio di Levi. Aperto da fine agosto a inizio aprile."
     },
     "nl": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Glazen iglo's hoog boven de fjäll van Levi, op het zuiden naar het dal gericht in plaats van noordwaarts het bos in."
+      "title": "Levin Iglut Golden Crown, glazen iglo in Levi",
+      "description": "Levin Iglut, Levi. Glazen iglo’s op de helling van Utsuvaara, tien kilometer van het dorp Levi. Geopend van eind augustus tot begin april."
     },
     "sv": {
-      "title": "Levin Iglut: Golden Crown",
-      "description": "Levin Iglut, Levi. Glasigloor högt över Levifjället, vänd söderut mot dalen i stället för norrut in i skogen."
+      "title": "Levin Iglut Golden Crown, glasigloo i Levi",
+      "description": "Levin Iglut, Levi. Glasigloor på sluttningen av Utsuvaara, tio kilometer från byn Levi. Öppet från slutet av augusti till början av april."
     }
   },
   "/villas/star-arctic-suite": {
     "en": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. A glass-walled suite at the summit of Kaunispää fell, above the treeline and above the village lights."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. A two-floor suite on Kaunispää fell for two adults and two children. The bed is in the loft, next to a large window."
     },
     "fi": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Lasiseinäinen sviitti Kaunispään laella, puurajan ja kylän valojen yläpuolella."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Kaksikerroksinen sviitti Kaunispään tunturilla kahdelle aikuiselle ja kahdelle lapselle. Sänky on parvella ison ikkunan vieressä."
     },
     "de": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Eine verglaste Suite auf dem Gipfel des Kaunispää-Fjälls, oberhalb der Baumgrenze und über den Lichtern des Dorfes."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Zweistöckige Suite auf dem Fjäll Kaunispää für zwei Erwachsene und zwei Kinder. Das Bett steht oben an einem großen Fenster."
     },
     "ja": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Kaunispää山の頂に立つガラス張りのスイート。樹木線と村の灯りの上に広がるオーロラの寝室。"
+      "title": "Star Arctic Hotel Scenic View Suite｜サーリセルカ",
+      "description": "Star Arctic Hotel, Saariselkä. カウニスパーの丘に建つ2階建てのスイート。ロフトのベッドは大きな窓のそばにあります。大人2名と子ども2名まで泊まれます。"
     },
     "es": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Una suite con paredes de cristal en la cima del fell de Kaunispää: por encima de la línea de árboles y de las luces de la aldea."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Suite de dos plantas en el monte Kaunispää para dos adultos y dos niños. La cama está en el altillo, junto a una gran ventana."
     },
     "pt-BR": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Uma suíte com paredes de vidro no cume do fell Kaunispää, acima da linha das árvores e das luzes da vila."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Suíte de dois andares no monte Kaunispää para dois adultos e duas crianças. A cama fica no mezanino, junto a uma janela grande."
     },
     "zh-CN": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. 一间立于考尼斯帕（Kaunispää）山丘之巅的玻璃墙套房、位于林线与村庄灯火之上的极光卧室。"
+      "title": "Star Arctic Hotel Scenic View Suite，萨利色尔卡",
+      "description": "Star Arctic Hotel, Saariselkä. 位于卡乌尼斯佩山上的双层套房，床在阁楼的大窗旁，可住两名成人和两名儿童。"
     },
     "ko": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Kaunispää 펠 정상에 자리한 유리벽 스위트, 수목한계선과 마을 불빛 위에 자리한 오로라 침실."
+      "title": "Star Arctic Hotel Scenic View Suite, 사리셀카",
+      "description": "Star Arctic Hotel, Saariselkä. 카우니스패 언덕에 있는 2층 스위트입니다. 침대는 로프트의 큰 창 옆에 있으며 성인 2명과 어린이 2명이 묵을 수 있습니다."
     },
     "fr": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Une suite aux parois de verre au sommet du fjäll de Kaunispää, au-dessus de la limite des arbres et des lumières du village."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Suite à deux niveaux sur le mont Kaunispää, pour deux adultes et deux enfants. Lit en mezzanine, près d’une grande fenêtre."
     },
     "it": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Una suite con pareti di vetro sulla vetta della fell di Kaunispää, sopra il limite del bosco e sopra le luci del villaggio."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Suite su due livelli sul monte Kaunispää per due adulti e due bambini. Il letto è sul soppalco, accanto a una grande finestra."
     },
     "nl": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. Een suite met glazen wanden op de top van de fjäll Kaunispää, boven de boomgrens en boven de lichten van het dorp."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. Suite met twee verdiepingen op de berg Kaunispää voor twee volwassenen en twee kinderen. Het bed staat boven bij een groot raam."
     },
     "sv": {
-      "title": "Star Arctic Hotel: Skyview Suite",
-      "description": "Star Arctic Hotel, Saariselkä. En svit med glasväggar på toppen av fjället Kaunispää, ovanför trädgränsen och ovanför byns ljus."
+      "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+      "description": "Star Arctic Hotel, Saariselkä. En svit i två plan på fjället Kaunispää för två vuxna och två barn. Sängen står på loftet vid ett stort fönster."
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
     "en": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. A glass bubble suite at the edge of the boreal forest, twenty minutes from the Russian border."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, glass-roof cabin in Inari",
+      "description": "Wilderness Hotel Nellim, Inari. A glass-roof cabin in Nellim village, near Lake Inari. The winter season runs from late November to early April."
     },
     "fi": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Lasikupolisviitti boreaalisen metsän laidalla, kahdenkymmenen minuutin päässä Venäjän rajasta."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, lasimökki Inarissa",
+      "description": "Wilderness Hotel Nellim, Inari. Lasikattoinen mökki Nellimin kylässä Inarijärven lähellä. Talvikausi alkaa marraskuun lopussa ja päättyy huhtikuun alussa."
     },
     "de": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Eine Glaskuppel-Suite am Rand des borealen Waldes, zwanzig Minuten von der russischen Grenze entfernt."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, Hütte mit Glasdach, Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Eine Hütte mit Glasdach im Dorf Nellim nahe dem Inarisee. Die Wintersaison dauert von Ende November bis Anfang April."
     },
     "ja": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. 北方林の縁に佇むガラスバブルスイート。ロシア国境までわずか20分。NellimはInari湖の東岸にある現役の原生村（人口220人）です。"
+      "title": "Wilderness Hotel Nellim Aurora Cabin｜イナリのガラスキャビン",
+      "description": "Wilderness Hotel Nellim, Inari. イナリ湖に近いネッリム村にある、ガラス天井のキャビン。冬のシーズンは11月下旬から4月上旬までです。"
     },
     "es": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Una suite burbuja de cristal al borde del bosque boreal, a veinte minutos de la frontera rusa."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, cabaña de cristal, Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Cabaña con techo de cristal en Nellim, cerca del lago Inari. El invierno va de finales de noviembre a principios de abril."
     },
     "pt-BR": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Uma suíte-bolha de vidro na borda da floresta boreal, a vinte minutos da fronteira russa."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, cabana de vidro em Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Cabana com teto de vidro em Nellim, perto do lago Inari. A temporada de inverno vai do fim de novembro ao início de abril."
     },
     "zh-CN": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. 一间立于北方针叶林边缘的玻璃泡泡套房，距俄罗斯边境二十分钟。内利姆（Nellim）是伊纳里湖（Lake Inari）东岸一座仍在运作的荒野村庄（人口 220）。"
+      "title": "Wilderness Hotel Nellim Aurora Cabin，伊纳里玻璃屋顶木屋",
+      "description": "Wilderness Hotel Nellim, Inari. 位于伊纳里湖附近内利姆村的玻璃屋顶木屋，冬季营业期为11月下旬至4月上旬。"
     },
     "ko": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. 북방 침엽수림 가장자리, 러시아 국경에서 20분 거리에 자리한 유리 버블 스위트."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, 이나리 유리 캐빈",
+      "description": "Wilderness Hotel Nellim, Inari. 이나리 호수 근처 넬림 마을에 있는 유리 지붕 캐빈입니다. 겨울 시즌은 11월 말부터 4월 초까지입니다."
     },
     "fr": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Une suite-bulle de verre à la lisière de la forêt boréale, à vingt minutes de la frontière russe."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, cabane de verre à Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Une cabane à toit de verre dans le village de Nellim, près du lac Inari. La saison d’hiver va de fin novembre à début avril."
     },
     "it": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Una suite a bolla di vetro ai margini della foresta boreale, a venti minuti dal confine russo."
+      "title": "Nellim Aurora Cabin, chalet con tetto di vetro a Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Chalet con tetto di vetro a Nellim, vicino al lago Inari. La stagione invernale va da fine novembre a inizio aprile."
     },
     "nl": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. Een glazen bubbelsuite aan de rand van het boreale bos, twintig minuten van de Russische grens."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, glazen cabin in Inari",
+      "description": "Wilderness Hotel Nellim, Inari. Een cabin met glazen dak in het dorp Nellim, bij het Inarimeer. Het winterseizoen loopt van eind november tot begin april."
     },
     "sv": {
-      "title": "Wilderness Hotel Nellim: Aurora Bubble",
-      "description": "Wilderness Hotel Nellim, Inari. En glasbubbelsvit vid kanten av den boreala skogen, tjugo minuter från ryska gränsen."
+      "title": "Wilderness Hotel Nellim Aurora Cabin, stuga med glastak",
+      "description": "Wilderness Hotel Nellim, Inari. En stuga med glastak i byn Nellim nära Enare träsk. Vintersäsongen pågår från slutet av november till början av april."
     }
   }
 }

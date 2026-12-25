@@ -1,22 +1,15 @@
-import { ArrowUpRight } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
 import { sisterHref } from '../lib/sisterHref'
-import PhotoCredit from './PhotoCredit'
-import { creditFor } from '../data/photoCredits'
-import { COPY as SITE_COPY } from '../locales/copy'
+import { COPY as SIVU } from '../locales/copy'
+import { Nuoli, Osio, OsionOtsikko, type Vari } from './evOsat'
 
 /**
- * Contextual sibling links into the LaplandVibes network. External links use
- * rel="noopener" (NOT affiliate rel) — editorial cross-links, not monetised CTAs.
- * Each href is a DEEP page that delivers the card's promise, NOT the sibling
- * homepage (Vesa 2026-07-08). Verified live 200 + matching title:
- * stays→/property-types/, wellness→/spas/.
+ * Neljä verkoston sivua, jotka auttavat samaa matkaa. Osoite vie suoraan oikealle alasivulle lukijan kielellä (`sisterHref`), ei etusivulle.
  */
 type Card = { href: string; label: string; body: string }
 
-const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
+const COPY: Record<Lang, { h2: string; cards: Card[] }> = {
   en: {
-    eyebrow: 'Our other sites',
     h2: 'More of Lapland, from our network',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'All places to stay in Lapland', body: 'Compare hotels, cabins and glass igloos.' },
@@ -26,7 +19,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   fi: {
-    eyebrow: 'Muut sivustomme',
     h2: 'Lisää Lappia verkostostamme',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Kaikki Lapin majoitukset', body: 'Vertaile hotelleja, mökkejä ja lasi-igluja.' },
@@ -36,7 +28,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   de: {
-    eyebrow: 'Unsere weiteren Websites',
     h2: 'Mehr von Lappland, aus unserem Netzwerk',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Alle Unterkünfte in Lappland', body: 'Hotels, Hütten und Glasiglus vergleichen.' },
@@ -46,7 +37,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   ja: {
-    eyebrow: '姉妹サイト',
     h2: 'ネットワークから、ラップランドをもっと',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'ラップランドのすべての宿', body: 'ホテル、コテージ、ガラスイグルーを比べられます。' },
@@ -56,7 +46,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   es: {
-    eyebrow: 'Nuestros otros sitios',
     h2: 'Más Laponia, desde nuestra red',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Todos los alojamientos de Laponia', body: 'Compare hoteles, cabañas e iglús de cristal.' },
@@ -66,7 +55,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   'pt-BR': {
-    eyebrow: 'Nossos outros sites',
     h2: 'Mais da Lapônia, da nossa rede',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Todas as hospedagens na Lapônia', body: 'Compare hotéis, cabanas e iglus de vidro.' },
@@ -76,7 +64,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   'zh-CN': {
-    eyebrow: '我们的其他网站',
     h2: '来自我们网络的更多拉普兰内容',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: '拉普兰的全部住宿', body: '比较酒店、小屋和玻璃屋。' },
@@ -86,7 +73,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   ko: {
-    eyebrow: '저희의 다른 사이트',
     h2: '네트워크에서 만나는 더 많은 라플란드',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: '라플란드의 모든 숙소', body: '호텔, 오두막, 유리 이글루를 비교해 보세요.' },
@@ -96,7 +82,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   fr: {
-    eyebrow: 'Nos autres sites',
     h2: 'Plus de Laponie, depuis notre réseau',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Tous les hébergements en Laponie', body: 'Comparez hôtels, chalets et igloos de verre.' },
@@ -106,7 +91,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   it: {
-    eyebrow: 'Gli altri nostri siti',
     h2: 'Altra Lapponia, dalla nostra rete',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Tutti gli alloggi in Lapponia', body: 'Confronti hotel, chalet e igloo di vetro.' },
@@ -116,7 +100,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   nl: {
-    eyebrow: 'Onze andere sites',
     h2: 'Meer van Lapland, uit ons netwerk',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Alle verblijven in Lapland', body: 'Vergelijk hotels, huisjes en glazen iglo’s.' },
@@ -126,7 +109,6 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
     ],
   },
   sv: {
-    eyebrow: 'Våra andra webbplatser',
     h2: 'Mer av Lappland, från vårt nätverk',
     cards: [
       { href: 'https://laplandstays.com/property-types/', label: 'Alla boenden i Lappland', body: 'Jämför hotell, stugor och glasigloer.' },
@@ -137,122 +119,35 @@ const COPY: Record<Lang, { eyebrow: string; h2: string; cards: Card[] }> = {
   },
 }
 
-/**
- * Card artwork, keyed by the sibling's host so it cannot drift out of step
- * with the twelve translated card lists (Vesa 2026-08-02: "totta kai näissä
- * pitää olla kuvat myös" — the grid was five text boxes).
- *
- * The images are decorative: `alt=""` and aria-hidden, because the card's own
- * heading already states where the link goes. An alt here would either repeat
- * that heading to a screen reader or need twelve translations of a sentence
- * nobody asked for.
- *
- * 🔴 Generated for this site only. No LV image may appear on two ecosystem
- * sites, so these are NOT the sibling sites' own artwork — they are scenes
- * that describe what the reader will find there.
- */
-const CARD_IMAGE: Record<string, string> = {
+/** Kortin kuva sivuston mukaan, joten se ei voi mennä eri järjestykseen kuin 12 kielen tekstit. */
+const KUVA: Record<string, string> = {
   'laplandstays.com': '/images/net-stays.webp',
   'laplandwellness.com': '/images/net-wellness.webp',
   'laplandkids.com': '/images/net-kids.webp',
   'laplandactivities.fi': '/images/net-activities.webp',
 }
 
-const cardImage = (href: string): string | undefined => {
-  try {
-    return CARD_IMAGE[new URL(href).hostname.replace(/^www\./, '')]
-  } catch {
-    return undefined
-  }
-}
+/** Sivun lopun tekijäluetteloon. */
+export const VERKOSTON_KUVAT = Object.values(KUVA)
 
-export default function RelatedSites() {
+export default function RelatedSites({ yla, ala }: { yla: Vari; ala: Vari }) {
   const lang = useLang()
   const t = COPY[lang]
-
   return (
-    <section className="bg-[color:var(--color-deep-night)] py-14 sm:py-20 md:py-32">
-      <div className="mx-auto max-w-6xl px-5 sm:px-7">
-        <div className="text-center max-w-2xl mx-auto mb-9 sm:mb-14">
-          <span className="eyebrow">{t.eyebrow}</span>
-          <h2 className="mt-5 font-heading text-3xl sm:text-4xl md:text-5xl text-[color:var(--color-snow)] leading-[1.1]">
-            {t.h2}
-          </h2>
-        </div>
-
-        <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
-          {t.cards.map((card) => {
-            const img = cardImage(card.href)
-            return (
-              <a
-                key={card.href}
-                href={sisterHref(card.href, lang)}
-                target="_blank"
-                rel="noopener"
-                className="group card-onyx p-5 sm:p-7 flex flex-col"
-              >
-                {img && (
-                  <div className="relative aspect-[2/1] sm:aspect-[16/9] -mx-5 sm:-mx-7 -mt-5 sm:-mt-7 mb-5 sm:mb-6 overflow-hidden bg-[color:var(--color-deep-night)]">
-                    <img
-                      src={img}
-                      alt=""
-                      aria-hidden="true"
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
-                    />
-                    {/* Text only: the card is a link. The links are in the credit line under the cards. */}
-                    <PhotoCredit credit={creditFor(img)} plain />
-                  </div>
-                )}
-                <h3 className="font-heading text-2xl text-[color:var(--color-snow)] leading-snug flex items-start gap-2 group-hover:text-[color:var(--color-brass)] transition-colors">
-                  {card.label}
-                  <ArrowUpRight
-                    size={18}
-                    className="mt-1 shrink-0 text-[color:var(--color-brass)] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                  />
-                </h3>
-                <p className="mt-3 text-[color:var(--color-bone)]/70 text-sm font-body leading-relaxed">
-                  {card.body}
-                </p>
-              </a>
-            )
-          })}
-        </div>
-        <CardCredits
-          items={t.cards.map((card) => ({ label: card.label, credit: creditFor(cardImage(card.href)) }))}
-        />
+    <Osio yla={yla} ala={ala}>
+      <OsionOtsikko otsikko={t.h2} />
+      <div className="ev-ruudukko lx-verkosto">
+        {t.cards.map((card) => (
+          <a key={card.href} className="ev-kortti" href={sisterHref(card.href, lang)} target="_blank" rel="noopener">
+            <div className="ev-kortti-kuva"><img src={KUVA[new URL(card.href).hostname]} alt="" loading="lazy" decoding="async" /></div>
+            <div className="ev-kortti-teksti">
+              <h3>{card.label}</h3>
+              <p>{card.body}</p>
+              <span className="ev-linkki max-sm:hidden">{SIVU[lang].cta.readProfile}<Nuoli suunta="ulos" /></span>
+            </div>
+          </a>
+        ))}
       </div>
-    </section>
-  )
-}
-
-/**
- * Credit line under the network cards: each card's open-licence photograph with the links CC BY / BY-SA §3(a) and
- * §4(b) require (file page and licence deed). The marks on the pictures are text only because the cards are links.
- */
-function CardCredits({ items }: { items: { label: string; credit?: ReturnType<typeof creditFor> }[] }) {
-  const lang = useLang()
-  const w = SITE_COPY[lang].photo
-  const rows = items.filter((i): i is { label: string; credit: NonNullable<ReturnType<typeof creditFor>> } => !!i.credit && i.credit.kind !== 'own' && i.credit.kind !== 'sembo')
-  if (!rows.length) return null
-  const link = 'lv-tap underline underline-offset-2 hover:text-[color:var(--color-snow)]'
-  return (
-    <p className="mt-8 text-center max-lg:mx-auto max-lg:w-fit max-lg:text-left text-sm leading-relaxed text-[color:var(--color-bone)]/70 font-body" data-photo-credits>
-      {w.credit}:{' '}
-      {rows.map((r, i) => (
-        <span key={r.label}>
-          {i > 0 && '; '}
-          <a href={r.credit.sourceUrl} target="_blank" rel="noopener" className={link}>
-            {r.label}
-          </a>
-          : {r.credit.author},{' '}
-          <a href={r.credit.licenseUrl} target="_blank" rel="license noopener" className={`${link} whitespace-nowrap`}>
-            {r.credit.license}
-          </a>
-          {r.credit.cropped && ` (${w.cropped})`}
-        </span>
-      ))}
-    </p>
+    </Osio>
   )
 }

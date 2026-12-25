@@ -57,8 +57,6 @@ export interface LuxuryPick {
   path: string;
   /** Title as GetYourGuide renders it, minus their "City: " prefix. */
   title: string;
-  /** Finnish title for the fi page (same product, natural Finnish). */
-  titleFi?: string;
   /** The place shown to the visitor. */
   place: string;
   /** GetYourGuide's "from" price in euros on PRICE_AS_OF. */
@@ -91,17 +89,17 @@ export function isLuxuryPriceFresh(now?: number): boolean {
 
 /** Ascending by price: the rail reads as a ladder, not a random shelf. */
 export const LUXURY_PICKS: readonly LuxuryPick[] = [
-  { path: 'sirkka-l139331/vip-northern-lights-aurora-chase-levi-finnish-lapland-t1202632', title: 'VIP Private Northern Lights Hunt', titleFi: 'Yksityinen revontuliretki Levillä', place: 'Levi', price: 360, duration: '4 h' , category: 'aurora' },
-  { path: 'rovaniemi-l2653/lapland-exclusive-private-7h-snowmobile-tour-with-guide-t885747', title: 'Exclusive Private Snowmobile Tour with Guide', titleFi: 'Yksityinen moottorikelkkaretki oppaan kanssa', place: 'Rovaniemi', price: 399, duration: '7 h' , category: 'wilderness' },
-  { path: 'kemi-l98127/kemi-afternoon-icebreaker-sampo-cruise-and-ice-floating-t504004', title: 'Icebreaker Sampo Cruise with Ice Floating', titleFi: 'Jäänmurtaja Sampon risteily ja kelluntaa jäiden seassa', place: 'Kemi', price: 402, duration: '6.5 h' , category: 'wilderness' },
-  { path: 'sirkka-l139331/levi-professional-engagement-or-after-wedding-shoot-t1176621', title: 'Professional Engagement or After-Wedding Shoot', titleFi: 'Valokuvaaja kihlaukseen tai häiden jälkeen', place: 'Levi', price: 600, duration: '1 h' , category: 'other' },
-  { path: 'sirkka-l139331/levi-private-northern-lights-hunt-t864972', title: 'Private Northern Lights Hunt in a 4x4 SUV', titleFi: 'Yksityinen revontuliretki maastoautolla', place: 'Levi', price: 684, duration: '5 h' , category: 'aurora' },
-  { path: 'sirkka-l139331/levi-private-snow-village-tour-northern-lights-possibility-t1176434', title: 'Private Snow Village Tour', titleFi: 'Yksityinen lumikyläkierros', place: 'Levi', price: 777, duration: '3 h' , category: 'wilderness' },
-  { path: 'kirkenes-l97740/saariselka-king-crab-safari-to-kirkenes-with-lunch-t1158887', title: 'King Crab Safari to Kirkenes with Lunch', titleFi: 'Kuningasrapusafari Kirkkoniemeen, lounas mukana', place: 'Saariselkä', price: 780, duration: '11 h' , category: 'wilderness' },
-  { path: 'ivalo-l187030/ivalo-private-snowmobile-safari-meetfeed-reindeers-lunch-t805097', title: 'Private Snowmobile Safari, Reindeer and Lunch', titleFi: 'Yksityinen kelkkaretki, porojen ruokintaa ja lounas', place: 'Ivalo', price: 950, duration: '3.5 h' , category: 'wilderness' },
-  { path: 'saariselka-l181615/saariselka-private-photo-northern-lights-tour-t1120345', title: 'Private Photo Northern Lights Tour', titleFi: 'Yksityinen revontulikuvausretki', place: 'Saariselkä', price: 1789, duration: '6 h' , category: 'aurora' },
-  { path: 'posio-l253041/posio-private-northern-lights-tour-with-campfire-t1123969', title: 'Private Northern Lights Tour with Campfire', titleFi: 'Yksityinen revontuliretki ja nuotio', place: 'Posio', price: 1850, duration: '7 h' , category: 'aurora' },
-  { path: 'saariselka-l181615/rovaniemi-private-aurora-tour-t1117488', title: 'Private Aurora Tour', titleFi: 'Yksityinen revontuliretki', place: 'Saariselkä', price: 2190, duration: '7 h' , category: 'aurora' },
-  { path: 'kittila-l165074/levi-private-aurora-hunt-in-the-wilderness-t1116971', title: 'Private Northern Lights Hunt in the Wilderness', titleFi: 'Yksityinen revontuliretki erämaassa', place: 'Levi', price: 2240, duration: '6 h' , category: 'aurora' },
-  { path: 'rovaniemi-l2653/rovaniemi-to-sommaroy-private-arctic-tesla-expedition-t1283318', title: 'Private Arctic Tesla Expedition to Sommarøy', titleFi: 'Neljän päivän yksityinen automatka Sommarøyn saarelle', place: 'Rovaniemi', price: 5000, duration: '4 days' , category: 'other' },
+  { path: 'sirkka-l139331/vip-northern-lights-aurora-chase-levi-finnish-lapland-t1202632', title: 'VIP Private Northern Lights Hunt', place: 'Levi', price: 360, duration: '4 h' , category: 'aurora' },
+  { path: 'rovaniemi-l2653/lapland-exclusive-private-7h-snowmobile-tour-with-guide-t885747', title: 'Exclusive Private Snowmobile Tour with Guide', place: 'Rovaniemi', price: 399, duration: '7 h' , category: 'wilderness' },
+  { path: 'kemi-l98127/kemi-afternoon-icebreaker-sampo-cruise-and-ice-floating-t504004', title: 'Icebreaker Sampo Cruise with Ice Floating', place: 'Kemi', price: 402, duration: '6.5 h' , category: 'wilderness' },
+  { path: 'sirkka-l139331/levi-professional-engagement-or-after-wedding-shoot-t1176621', title: 'Professional Engagement or After-Wedding Shoot', place: 'Levi', price: 600, duration: '1 h' , category: 'other' },
+  { path: 'sirkka-l139331/levi-private-northern-lights-hunt-t864972', title: 'Private Northern Lights Hunt in a 4x4 SUV', place: 'Levi', price: 684, duration: '5 h' , category: 'aurora' },
+  { path: 'sirkka-l139331/levi-private-snow-village-tour-northern-lights-possibility-t1176434', title: 'Private Snow Village Tour', place: 'Levi', price: 777, duration: '3 h' , category: 'wilderness' },
+  { path: 'kirkenes-l97740/saariselka-king-crab-safari-to-kirkenes-with-lunch-t1158887', title: 'King Crab Safari to Kirkenes with Lunch', place: 'Saariselkä', price: 780, duration: '11 h' , category: 'wilderness' },
+  { path: 'ivalo-l187030/ivalo-private-snowmobile-safari-meetfeed-reindeers-lunch-t805097', title: 'Private Snowmobile Safari, Reindeer and Lunch', place: 'Ivalo', price: 950, duration: '3.5 h' , category: 'wilderness' },
+  { path: 'saariselka-l181615/saariselka-private-photo-northern-lights-tour-t1120345', title: 'Private Photo Northern Lights Tour', place: 'Saariselkä', price: 1789, duration: '6 h' , category: 'aurora' },
+  { path: 'posio-l253041/posio-private-northern-lights-tour-with-campfire-t1123969', title: 'Private Northern Lights Tour with Campfire', place: 'Posio', price: 1850, duration: '7 h' , category: 'aurora' },
+  { path: 'saariselka-l181615/rovaniemi-private-aurora-tour-t1117488', title: 'Private Aurora Tour', place: 'Saariselkä', price: 2190, duration: '7 h' , category: 'aurora' },
+  { path: 'kittila-l165074/levi-private-aurora-hunt-in-the-wilderness-t1116971', title: 'Private Northern Lights Hunt in the Wilderness', place: 'Levi', price: 2240, duration: '6 h' , category: 'aurora' },
+  { path: 'rovaniemi-l2653/rovaniemi-to-sommaroy-private-arctic-tesla-expedition-t1283318', title: 'Private Arctic Tesla Expedition to Sommarøy', place: 'Rovaniemi', price: 5000, duration: '4 days' , category: 'other' },
 ];

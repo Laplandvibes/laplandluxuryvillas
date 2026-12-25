@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "라플란드 럭셔리 빌라, 프라이빗 오로라 레지던스",
+    "description": "라플란드의 프라이빗 빌라와 스위트입니다. 유리 지붕 캐빈, 오로라 아래 디자이너 스위트, 윌래스의 아파트가 있습니다. 예약은 숙소에서 직접 하세요.",
+    "h1": "라플란드 럭셔리 빌라"
+  },
+  "/about": {
+    "title": "소개, 핀란드 라플란드의 LaPeso Oy",
+    "description": "라플란드의 빌라와 스위트를 모은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 LaPeso Oy가 핀란드 라플란드에서 운영합니다.",
+    "h1": "누가 운영하고, 무엇을 하지 않는지"
+  },
+  "/contact": {
+    "title": "문의",
+    "description": "private@laplandvibes.com으로 문의해 주세요. 핀란드 라플란드의 LaPeso Oy가 운영합니다. 언론·제휴 문의처도 아래에 있습니다.",
+    "h1": "문의"
+  },
+  "/cookie-policy": {
+    "title": "쿠키 정책",
+    "description": "laplandluxuryvillas.com의 쿠키 사용 안내. 분석 쿠키는 기본 차단되며 핀란드 국기 배너에서 동의해야 활성화됩니다. 운영사 LaPeso Oy.",
+    "h1": "쿠키 정책"
+  },
+  "/destinations": {
+    "title": "라플란드 어디서 묵을까, 사리셀카·이나리·로바니에미·레비",
+    "description": "럭셔리 여행을 위해 사리셀카, 이나리, 로바니에미, 레비, 윌래스를 비교합니다. 오로라가 보이는 빈도, 가는 법, 지역별 빌라를 확인하세요.",
+    "h1": "라플란드 어디서 묵을까"
+  },
+  "/destinations/inari": {
+    "title": "이나리 럭셔리 빌라와 스위트, 핀란드 라플란드",
+    "description": "소개하는 지역 중 가장 북쪽입니다. 유리 지붕 캐빈은 이발로와 넬림 마을에 있습니다. 이나리 호수와 사미 문화, 어두운 겨울 밤하늘도 만날 수 있습니다.",
+    "h1": "이나리 럭셔리 빌라와 스위트",
+    "h2": {
+      "sijainti": "얼마나 북쪽인지, 그리고 도착하는 방법",
+      "valo": "이나리의 오로라와 일조, 월별 안내",
+      "huvilat": "이나리의 빌라와 스위트",
+      "retket": "이나리 프라이빗 투어",
+      "kysy": "프라이빗 Inari 여행 계획하기"
+    }
+  },
+  "/destinations/levi": {
+    "title": "레비 럭셔리 빌라와 스위트, 핀란드 라플란드",
+    "description": "레비는 슬로프와 식당, 호텔이 한 마을에 모여 있는 스키 리조트입니다. 소개하는 유리 이글루는 마을에서 10km 떨어진 우츠바라 언덕에 있습니다.",
+    "h1": "레비 럭셔리 빌라와 스위트",
+    "h2": {
+      "sijainti": "얼마나 북쪽인지, 그리고 도착하는 방법",
+      "valo": "레비의 오로라와 일조, 월별 안내",
+      "huvilat": "레비의 빌라와 스위트",
+      "retket": "레비 프라이빗 투어",
+      "kysy": "프라이빗 Levi 여행 계획하기"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "로바니에미 럭셔리 빌라와 스위트, 핀란드 라플란드",
+    "description": "비행기로 가기 쉬운 라플란드의 주도입니다. 도시 밖 숲에 자리한 스위트와 유리 이글루를 소개합니다. 공항에서 시내까지 차로 10~15분 걸립니다.",
+    "h1": "로바니에미 럭셔리 빌라와 스위트",
+    "h2": {
+      "sijainti": "얼마나 북쪽인지, 그리고 도착하는 방법",
+      "valo": "로바니에미의 오로라와 일조, 월별 안내",
+      "huvilat": "로바니에미의 빌라와 스위트",
+      "retket": "로바니에미 프라이빗 투어",
+      "kysy": "프라이빗 Rovaniemi 여행 계획하기"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "사리셀카 럭셔리 빌라와 스위트, 핀란드 라플란드",
+    "description": "우르호 케코넨 국립공원 옆 사리셀카의 스위트와 유리 지붕 캐빈입니다. Star Arctic은 카우니스패 언덕에, Kakslauttanen은 마을 남쪽에 있습니다.",
+    "h1": "사리셀카 럭셔리 빌라와 스위트",
+    "h2": {
+      "sijainti": "얼마나 북쪽인지, 그리고 도착하는 방법",
+      "valo": "사리셀카의 오로라와 일조, 월별 안내",
+      "huvilat": "사리셀카의 빌라와 스위트",
+      "retket": "사리셀카 프라이빗 투어",
+      "kysy": "프라이빗 Saariselkä 여행 계획하기"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "윌래스 럭셔리 빌라와 스위트, 핀란드 라플란드",
+    "description": "산 양쪽에 작은 마을이 하나씩 있고 팔라스-윌래스툰투리 국립공원이 바로 옆입니다. 소개하는 아파트는 윌래스얘르비의 곤돌라 근처에 있습니다.",
+    "h1": "윌래스 럭셔리 빌라와 스위트",
+    "h2": {
+      "sijainti": "얼마나 북쪽인지, 그리고 도착하는 방법",
+      "valo": "윌래스의 오로라와 일조, 월별 안내",
+      "huvilat": "윌래스의 빌라와 스위트",
+      "retket": "윌래스 프라이빗 투어",
+      "kysy": "프라이빗 Ylläs 여행 계획하기"
+    }
+  },
+  "/experiences": {
+    "title": "라플란드 프라이빗 투어, 오로라·스노모빌·순록",
+    "description": "예약할 수 있는 라플란드 프라이빗 투어입니다. 오로라 헌팅, 스노모빌과 순록 사파리, 스노 빌리지, 킹크랩 사파리가 있으며 각 운영사가 진행합니다.",
+    "h1": "라플란드 프라이빗 투어"
+  },
+  "/midnight-sun": {
+    "title": "라플란드 백야, 여름의 럭셔리 빌라",
+    "description": "로바니에미에서는 6월 6일부터 7월 7일까지 해가 지지 않고, 북쪽으로 갈수록 더 길어집니다. 여름에 문을 여는 라플란드 빌라를 확인해 보세요.",
+    "h1": "라플란드 백야"
+  },
+  "/news": {
+    "title": "라플란드 럭셔리 여행 뉴스",
+    "description": "핀란드 라플란드의 럭셔리 여행 소식입니다. 새 호텔과 빌라, 항공편, 운영 기업의 소식을 출처 링크와 함께 전합니다.",
+    "h1": "라플란드 럭셔리 여행 뉴스"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora, 무오니오 토라시에피에서 개장",
+    "description": "Arcora는 12월 14일 무오니오의 토라시에피에서 문을 열었습니다. 가족 기업 Harriniva가 3300만 유로를 투자했습니다.",
+    "h1": "Arcora, 무오니오에서 12월 14일 개장"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "로바니에미 올레론바라, 새 유리 이글루와 가격",
+    "description": "로바니에미 근교 올레론바라(Olleronvaara)에서 숙박 건물 300동 이상이 건축 허가를 받았습니다. 새 유리이글루 하룻밤 요금 폭 소개.",
+    "h1": "로바니에미 새 유리이글루, 성탄 전 1박 2,000유로 넘어"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra, 벤처 라플란드가 경영권 인수",
+    "description": "투자회사 벤처 라플란드가 로바니에미의 럭셔리 여행 그룹 Arctra의 과반 지분을 인수하고, 시 인근에 숙박 시설을 더 짓겠다고 밝혔습니다.",
+    "h1": "벤처 라플란드가 럭셔리 여행 그룹 Arctra의 경영권을 인수했다"
+  },
+  "/privacy": {
+    "title": "개인정보 처리방침",
+    "description": "LaplandLuxuryVillas(운영사 LaPeso Oy)의 데이터 처리 방식입니다. 수집하는 정보, 이용 목적, 비공개 문의의 처리 방법을 안내합니다.",
+    "h1": "개인정보 처리방침"
+  },
+  "/private-inquiry": {
+    "title": "비공개 문의, 라플란드 빌라와 스위트",
+    "description": "인원, 날짜, 원하시는 점을 알려 주세요. 사람이 직접 읽고 영업일 기준 하루 안에 제안을 보내 드립니다. 계정은 필요 없습니다.",
+    "h1": "비공개 문의"
+  },
+  "/suites": {
+    "title": "라플란드 디자이너 스위트, 유리 지붕과 오로라",
+    "description": "라플란드의 스위트와 유리 지붕 캐빈입니다. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut 등. 예약은 숙소에서 직접 하세요.",
+    "h1": "라플란드 디자이너 스위트"
+  },
+  "/terms": {
+    "title": "이용약관",
+    "description": "laplandluxuryvillas.com 이용에 적용되는 약관. 핀란드의 LaPeso Oy가 운영합니다. 본 웹사이트에 접속하거나 이용하시는 것은 본 약관에 동의하시는 것입니다.",
+    "h1": "이용약관"
+  },
+  "/villas": {
+    "title": "핀란드 럭셔리 빌라, 유리 지붕 캐빈과 스위트",
+    "description": "핀란드 라플란드의 프라이빗 숙소입니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다.",
+    "h1": "핀란드 럭셔리 빌라"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin, 로바니에미 유리 이글루",
+    "description": "Apukka Resort, Rovaniemi. 전용 욕실과 난방이 되는 유리 지붕을 갖춘 유리 이글루입니다. 허스키와 순록도 같은 부지에 있습니다.",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "로바니에미 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, 로바니에미",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. 숲속의 넓은 스위트입니다. 전용 사우나와 벽난로가 있는 유리 테라스를 갖췄고, 산타클로스 마을까지 걸어갈 수 있습니다.",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "로바니에미 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo, 이나리 유리 캐빈",
+    "description": "Aurora Village Ivalo, Inari. 이발로에 있는 유리 지붕 캐빈입니다. 공항에서 차로 약 15분이며 요금에 조식이 포함됩니다.",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "이나리 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo, 사리셀카 유리 이글루",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. 켈로 소나무 통나무로 지은 캐빈입니다. 침실 위는 유리 지붕이며 전용 사우나와 벽난로가 있습니다.",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "사리셀카 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga, 윌래스 아파트",
+    "description": "Lapland Hotels Saaga, Ylläs. 윌래스얘르비에 있는 독립형 아파트입니다. 곤돌라까지 300m이며 사우나가 있고 조식이 포함됩니다.",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "윌래스 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown, 레비 유리 이글루",
+    "description": "Levin Iglut, Levi. 우츠바라 언덕 비탈에 자리한 유리 이글루입니다. 레비 마을에서 10km 떨어져 있으며 8월 말부터 4월 초까지 운영합니다.",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "레비 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite, 사리셀카",
+    "description": "Star Arctic Hotel, Saariselkä. 카우니스패 언덕에 있는 2층 스위트입니다. 침대는 로프트의 큰 창 옆에 있으며 성인 2명과 어린이 2명이 묵을 수 있습니다.",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "사리셀카 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin, 이나리 유리 캐빈",
+    "description": "Wilderness Hotel Nellim, Inari. 이나리 호수 근처 넬림 마을에 있는 유리 지붕 캐빈입니다. 겨울 시즌은 11월 말부터 4월 초까지입니다.",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "kysy": "이나리 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
+    }
+  }
+}

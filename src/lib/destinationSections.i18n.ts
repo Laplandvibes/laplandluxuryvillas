@@ -1,40 +1,9 @@
 import type { Lang } from './affiliate'
 
-/**
- * Labels for the three destination-page sections added 2026-08-02, after Vesa
- * was asked what was still missing from these pages and answered: images,
- * a map and distances, when to come month by month, and something bookable.
- *
- * Site-local rather than in `shared/destinations/labels.ts` because these
- * sections are this site's design, not yet a network pattern. Promote them
- * there the moment a second site wants them — but not before, or the network
- * inherits a shape nobody else has agreed to.
- *
- * 🔴 No place name appears INSIDE a sentence here. Finnish would need
- * Inarissa / Levillä / Ylläksellä and German in Inari / auf Levi, so headings
- * that name a destination use the `"<Place>: <heading>"` form instead — the
- * same rule `DestinationFaq` follows.
- */
+/** Kohdesivun osioiden tekstit: sijainti, valo ja retket. Paikan nimi ei ole koskaan lauseen sisällä, koska se taipuisi joka kielessä eri tavalla. */
 type L = Record<Lang, string>
 
-export const SECTION_LABELS: {
-  capWinter: L; capSummer: L;
-  locEyebrow: L; locH2: L; locLede: L; arcticCircle: L; thisPlace: L; locNote: L;
-  seasonEyebrow: L; seasonH2: L; seasonLede: L; daylight: L; hoursShort: L;
-  midnightSun: L; polarNight: L; darkSky: L; seasonMethod: L;
-  expEyebrow: L; expH2: L; expLede: L; expFrom: L; expCta: L;
-  expNoneCta: L; expNoneNote: L; expPriceNote: L;
-} = {
-  // ── Editorial image captions ──────────────────────────────────────────────
-  // The season, not a description of the photograph: the images are generic
-  // northern scenes and must not claim to BE the named place (network rule —
-  // no AI image may stand in as the portrait of a real named location).
-  capWinter: { en: 'The dark season', fi: 'Pimeä kausi', de: 'Die dunkle Jahreszeit', ja: '暗い季節', es: 'La estación oscura', 'pt-BR': 'A estação escura', 'zh-CN': '暗季', ko: '어두운 계절', fr: 'La saison sombre', it: 'La stagione buia', nl: 'Het donkere seizoen', sv: 'Den mörka årstiden' },
-  capSummer: { en: 'The light season', fi: 'Valoisa kausi', de: 'Die helle Jahreszeit', ja: '明るい季節', es: 'La estación luminosa', 'pt-BR': 'A estação clara', 'zh-CN': '亮季', ko: '밝은 계절', fr: 'La saison claire', it: 'La stagione luminosa', nl: 'Het lichte seizoen', sv: 'Den ljusa årstiden' },
-
-  // ── Locator ───────────────────────────────────────────────────────────────
-  locEyebrow: { en: 'Where it is', fi: 'Missä se on', de: 'Wo es liegt', ja: '場所', es: 'Dónde está', 'pt-BR': 'Onde fica', 'zh-CN': '所在位置', ko: '위치', fr: 'Où il se trouve', it: 'Dove si trova', nl: 'Waar het ligt', sv: 'Var det ligger' },
-  locH2: { en: 'How far north, and how you arrive', fi: 'Kuinka pohjoisessa, ja miten tänne tullaan', de: 'Wie weit im Norden, und wie Sie ankommen', ja: 'どれほど北か、そしてどう着くか', es: 'Cuán al norte, y cómo se llega', 'pt-BR': 'Quão ao norte, e como se chega', 'zh-CN': '有多靠北，以及如何抵达', ko: '얼마나 북쪽인지, 그리고 도착하는 방법', fr: 'À quel point au nord, et comment arriver', it: 'Quanto a nord, e come si arriva', nl: 'Hoe ver noordelijk, en hoe u er komt', sv: 'Hur långt norrut, och hur du kommer hit' },
+export const SECTION_LABELS = {
   locLede: {
     en: 'The scale shows how far the place is from the Arctic Circle. Further north the polar night and the midnight sun last longer, and the aurora shows more often.',
     fi: 'Kartan asteikko näyttää, kuinka kaukana napapiiristä paikka on. Pohjoisessa kaamos ja yötön yö kestävät pidempään, ja revontulia näkyy useammin.',
@@ -50,25 +19,12 @@ export const SECTION_LABELS: {
     sv: 'Skalan visar hur långt från polcirkeln platsen ligger. Längre norrut varar polarnatten och midnattssolen längre, och norrskenet syns oftare.',
   },
   arcticCircle: { en: 'Arctic Circle', fi: 'Napapiiri', de: 'Polarkreis', ja: '北極圏', es: 'Círculo Polar Ártico', 'pt-BR': 'Círculo Polar Ártico', 'zh-CN': '北极圈', ko: '북극권', fr: 'Cercle polaire arctique', it: 'Circolo Polare Artico', nl: 'Poolcirkel', sv: 'Polcirkeln' },
-  thisPlace: { en: 'This place', fi: 'Tämä paikka', de: 'Dieser Ort', ja: 'この場所', es: 'Este lugar', 'pt-BR': 'Este lugar', 'zh-CN': '这里', ko: '이곳', fr: 'Ce lieu', it: 'Questo luogo', nl: 'Deze plek', sv: 'Den här platsen' },
-  locNote: {
-    en: 'The distances are by road from the airport. The table above shows the sources.',
-    fi: 'Etäisyydet ovat ajomatkoja lentoasemalta. Lähteet näet yllä olevasta taulukosta.',
-    de: 'Die Entfernungen sind Straßenkilometer ab dem Flughafen. Die Quellen stehen in der Tabelle oben.',
-    ja: '距離は空港からの道のりです。出典は上の表をご覧ください。',
-    es: 'Las distancias son por carretera desde el aeropuerto. Las fuentes están en la tabla de arriba.',
-    'pt-BR': 'As distâncias são por estrada a partir do aeroporto. As fontes estão na tabela acima.',
-    'zh-CN': '距离为从机场出发的公路里程。资料来源见上方表格。',
-    ko: '거리는 공항에서 오는 도로 기준입니다. 출처는 위 표에서 볼 수 있습니다.',
-    fr: "Les distances sont des trajets routiers depuis l’aéroport. Les sources figurent dans le tableau ci-dessus.",
-    it: "Le distanze sono percorsi stradali dall’aeroporto. Le fonti sono nella tabella qui sopra.",
-    nl: 'De afstanden zijn over de weg vanaf de luchthaven. De bronnen staan in de tabel hierboven.',
-    sv: 'Avstånden är körsträckor från flygplatsen. Källorna ser du i tabellen ovan.',
-  },
 
-  // ── Season ────────────────────────────────────────────────────────────────
-  seasonEyebrow: { en: 'When to come', fi: 'Milloin kannattaa tulla', de: 'Wann sich die Reise lohnt', ja: 'いつ行くか', es: 'Cuándo venir', 'pt-BR': 'Quando vir', 'zh-CN': '什么时候来', ko: '언제 갈까', fr: 'Quand venir', it: 'Quando venire', nl: 'Wanneer te gaan', sv: 'När du ska komma' },
-  seasonH2: { en: 'Locked H2 (headings file, one per destination)', fi: 'Lukittu H2 (otsikkotiedosto, oma jokaiselle kohteelle)', de: 'Das Licht, Monat für Monat', ja: '月ごとの光', es: 'La luz, mes a mes', 'pt-BR': 'A luz, mês a mês', 'zh-CN': '逐月的光', ko: '월별 빛의 변화', fr: 'La lumière, mois par mois', it: 'La luce, mese per mese', nl: 'Het licht, maand voor maand', sv: 'Ljuset, månad för månad' },
+  locNote: {
+    en: 'The distances are by road from the airport.', fi: 'Etäisyydet ovat ajomatkoja lentoasemalta.', de: 'Die Entfernungen sind Straßenkilometer ab dem Flughafen.', ja: '距離は空港からの道のりです。',
+    es: 'Las distancias son por carretera desde el aeropuerto.', 'pt-BR': 'As distâncias são por estrada a partir do aeroporto.', 'zh-CN': '距离为从机场出发的公路里程。', ko: '거리는 공항에서 오는 도로 기준입니다.',
+    fr: 'Les distances sont des trajets routiers depuis l’aéroport.', it: 'Le distanze sono percorsi stradali dall’aeroporto.', nl: 'De afstanden zijn over de weg vanaf de luchthaven.', sv: 'Avstånden är körsträckor från flygplatsen.',
+  },
   seasonLede: {
     en: 'Each bar shows how many hours of daylight there are in the middle of the month.',
     fi: 'Palkki näyttää, montako tuntia päivä on valoisa kuukauden puolivälissä.',
@@ -103,9 +59,6 @@ export const SECTION_LABELS: {
     sv: 'Beräknat från platsens latitud ({lat}° N). Natten är tillräckligt mörk när solen står minst 12 grader under horisonten. Mörker är ingen garanti för norrsken.',
   },
 
-  // ── Bookable here ─────────────────────────────────────────────────────────
-  expEyebrow: { en: 'Book a trip', fi: 'Varaa retki', de: 'Ausflug buchen', ja: 'ツアーを予約する', es: 'Reserve una excursión', 'pt-BR': 'Reserve um passeio', 'zh-CN': '预订行程', ko: '투어 예약하기', fr: 'Réserver une excursion', it: 'Prenoti un’escursione', nl: 'Boek een excursie', sv: 'Boka en utflykt' },
-  expH2: { en: 'Locked H2 (headings file, one per destination)', fi: 'Lukittu H2 (otsikkotiedosto, oma jokaiselle kohteelle)', de: 'Private Erlebnisse von hier aus', ja: 'ここを拠点にしたプライベート体験', es: 'Experiencias privadas desde esta base', 'pt-BR': 'Experiências privadas a partir daqui', 'zh-CN': '以此为起点的私人体验', ko: '이곳을 기점으로 한 프라이빗 체험', fr: 'Expériences privées au départ d’ici', it: 'Esperienze private con partenza da qui', nl: 'Privé-ervaringen vanaf hier', sv: 'Privata upplevelser med start härifrån' },
   expLede: {
     en: 'These trips start here or close by. The booking page shows the price and free dates.',
     fi: 'Nämä retket lähtevät täältä tai läheltä. Varaussivulta näet hinnan ja vapaat päivät.',
@@ -151,7 +104,7 @@ export const SECTION_LABELS: {
     nl: 'Prijzen gelezen op GetYourGuide op {p}. Pagina’s van de excursies gecontroleerd op {v}.',
     sv: 'Priserna lästes på GetYourGuide {p}. Utflykternas sidor kontrollerades {v}.',
   },
-}
+} satisfies Record<string, L>
 
 /** `s(SECTION_LABELS.seasonMethod, lang, { lat: 68.9 })` */
 export function s(label: L, lang: Lang, vars?: Record<string, string | number>): string {

@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "Lapin luksushuvilat ja luksusmökit omaan rauhaan",
+    "description": "Yksityisiä huviloita ja sviittejä Lapissa. Lasikattoisia mökkejä ja design-sviittejä revontulien alla sekä huoneisto Ylläksellä. Varaat suoraan kohteesta.",
+    "h1": "Lapin luksushuvilat ja luksusmökit"
+  },
+  "/about": {
+    "title": "Tietoa meistä. LaPeso Oy, Suomen Lappi",
+    "description": "Lyhyt lista Lapin huviloita ja sviittejä. Sivustoa pitää LaPeso Oy Suomen Lapista osana LaplandVibes-verkostoa.",
+    "h1": "Kuka tämän takana on, ja mitä emme tee"
+  },
+  "/contact": {
+    "title": "Yhteystiedot",
+    "description": "Kirjoita osoitteeseen private@laplandvibes.com. Sivustoa pitää LaPeso Oy Suomen Lapista. Alla ovat myös media- ja kumppaniyhteydet.",
+    "h1": "Yhteystiedot"
+  },
+  "/cookie-policy": {
+    "title": "Evästekäytäntö",
+    "description": "Evästeet laplandluxuryvillas.com-sivustolla. Analytiikka on oletuksena estetty, kunnes annat suostumuksen Suomen lippu -bannerista. Ylläpitäjänä LaPeso Oy.",
+    "h1": "Evästekäytäntö"
+  },
+  "/destinations": {
+    "title": "Missä yöpyä Lapissa. Saariselkä, Inari, Rovaniemi ja Levi",
+    "description": "Saariselkä, Inari, Rovaniemi, Levi ja Ylläs vertailussa luksusmatkaa varten. Kuinka usein revontulet näkyvät, miten perille pääsee ja mitä huviloita on.",
+    "h1": "Missä yöpyä Lapissa"
+  },
+  "/destinations/inari": {
+    "title": "Luksusmajoitus Inarissa. Yksityishuvilat ja sviitit",
+    "description": "Pohjoisin kohteemme. Listamme lasikattoiset mökit ovat Ivalossa ja Nellimin kylässä. Täällä ovat myös Inarijärvi, saamelaiskulttuuri ja pimeä talvitaivas.",
+    "h1": "Luksusmajoitus Inarissa",
+    "h2": {
+      "sijainti": "Kuinka pohjoisessa, ja miten tänne tullaan",
+      "valo": "Revontulet ja valo Inarissa kuukausittain",
+      "huvilat": "Huvilat ja sviitit Inarissa",
+      "retket": "Yksityiset retket Inarissa",
+      "kysy": "Suunnittele yksityinen Inari-matka"
+    }
+  },
+  "/destinations/levi": {
+    "title": "Luksusmajoitus Levillä. Yksityishuvilat ja sviitit",
+    "description": "Levillä rinteet, ravintolat ja hotellit ovat samassa kylässä. Listamme lasi-iglut ovat Utsuvaaran rinteellä, kymmenen kilometrin päässä kylästä.",
+    "h1": "Luksusmajoitus Levillä",
+    "h2": {
+      "sijainti": "Kuinka pohjoisessa, ja miten tänne tullaan",
+      "valo": "Revontulet ja valo Levillä kuukausittain",
+      "huvilat": "Huvilat ja sviitit Levillä",
+      "retket": "Yksityiset retket Levillä",
+      "kysy": "Suunnittele yksityinen Levi-matka"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "Luksusmajoitus Rovaniemellä. Yksityishuvilat ja sviitit",
+    "description": "Lapin pääkaupunki, jonne on helppo lentää. Sviittejä ja lasi-igluja metsässä kaupungin ulkopuolella. Lentoasemalta keskustaan ajaa 10–15 minuuttia.",
+    "h1": "Luksusmajoitus Rovaniemellä",
+    "h2": {
+      "sijainti": "Kuinka pohjoisessa, ja miten tänne tullaan",
+      "valo": "Revontulet ja valo Rovaniemellä kuukausittain",
+      "huvilat": "Huvilat ja sviitit Rovaniemellä",
+      "retket": "Yksityiset retket Rovaniemellä",
+      "kysy": "Suunnittele yksityinen Rovaniemi-matka"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "Luksusmajoitus Saariselällä. Yksityishuvilat ja sviitit",
+    "description": "Sviittejä ja lasikattoisia mökkejä Urho Kekkosen kansallispuiston vieressä. Star Arctic on Kaunispään tunturilla ja Kakslauttanen kylän eteläpuolella.",
+    "h1": "Luksusmajoitus Saariselällä",
+    "h2": {
+      "sijainti": "Kuinka pohjoisessa, ja miten tänne tullaan",
+      "valo": "Revontulet ja valo Saariselällä kuukausittain",
+      "huvilat": "Huvilat ja sviitit Saariselällä",
+      "retket": "Yksityiset retket Saariselällä",
+      "kysy": "Suunnittele yksityinen Saariselkä-matka"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "Luksusmajoitus Ylläksellä. Yksityishuvilat ja sviitit",
+    "description": "Kaksi pientä kylää tunturin eri puolilla ja Pallas-Yllästunturin kansallispuisto vieressä. Listamme huoneisto on Ylläsjärvellä lähellä gondolihissiä.",
+    "h1": "Luksusmajoitus Ylläksellä",
+    "h2": {
+      "sijainti": "Kuinka pohjoisessa, ja miten tänne tullaan",
+      "valo": "Revontulet ja valo Ylläksellä kuukausittain",
+      "huvilat": "Huvilat ja sviitit Ylläksellä",
+      "retket": "Yksityiset retket Ylläksellä",
+      "kysy": "Suunnittele yksityinen Ylläs-matka"
+    }
+  },
+  "/experiences": {
+    "title": "Yksityiset retket Lapissa. Revontulet, moottorikelkat, porot",
+    "description": "Varaa yksityisretki Lapissa. Valittavana on revontulijahteja, moottorikelkka- ja porosafareja, lumikylä ja kuningasrapusafari. Retket vetää ohjelmapalvelu.",
+    "h1": "Yksityiset retket Lapissa"
+  },
+  "/midnight-sun": {
+    "title": "Yötön yö Lapissa. Luksushuvilat kesällä",
+    "description": "Aurinko ei laske Rovaniemellä 6.6.–7.7., ja pohjoisempana yötön yö kestää vielä pidempään. Katso, mitkä Lapin huvilat ovat auki kesällä.",
+    "h1": "Yötön yö Lapissa"
+  },
+  "/news": {
+    "title": "Lapin luksusmatkailun uutiset",
+    "description": "Uutisia Lapin luksusmatkailusta. Uudet hotellit ja huvilat, lennot ja yritykset niiden takana. Jokaisessa jutussa on linkit lähteisiin.",
+    "h1": "Lapin luksusmatkailun uutiset"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora avautui Torassiepissä Muoniossa",
+    "description": "Arcora Boutique Hotel & Villas avautui Torassiepissä Muoniossa 14. joulukuuta. Kyseessä on perheyhtiö Harrinivan 33 miljoonan euron investointi.",
+    "h1": "Arcora avautui Muoniossa 14. joulukuuta"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "Olleronvaara, Rovaniemi. Uudet lasi-iglut ja niiden hinnat",
+    "description": "Rovaniemen Olleronvaaraan on myönnetty rakennuslupa yli 300 majoitusrakennukselle. Näin paljon yön hinta vaihtelee uusissa lasi-igluissa.",
+    "h1": "Rovaniemelle uusia lasi-igluja. Joulun alla yö yli 2 000 euroa"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra. Venture Lapland pääomistajaksi Rovaniemellä",
+    "description": "Sijoitusyhtiö Venture Lapland hankki pääomistuksen rovaniemeläisestä luksusmatkailukonserni Arctrasta ja aikoo rakentaa lisää kapasiteettia kaupungin lähelle.",
+    "h1": "Venture Lapland osti pääomistuksen luksusmatkailukonserni Arctrasta"
+  },
+  "/privacy": {
+    "title": "Tietosuojaseloste",
+    "description": "Näin LaplandLuxuryVillas (LaPeso Oy) käsittelee tietojasi. Lue, mitä tietoja keräämme, mihin niitä käytetään ja mitä yksityiselle tiedustelullesi tapahtuu.",
+    "h1": "Tietosuojaseloste"
+  },
+  "/private-inquiry": {
+    "title": "Yksityinen tiedustelu. Lapin huvilat ja sviitit",
+    "description": "Kerro henkilömäärä, päivät ja toiveet. Ihminen lukee viestisi ja vastaa ehdotuksin yhden työpäivän kuluessa. Tunnusta tai julkista profiilia ei tarvita.",
+    "h1": "Yksityinen tiedustelu"
+  },
+  "/suites": {
+    "title": "Design-sviitit Lapissa. Lasikatto ja revontulet",
+    "description": "Sviittejä ja lasikattoisia mökkejä Lapissa. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut ja Aurora Village. Varaat suoraan majoituspaikasta.",
+    "h1": "Design-sviitit Lapissa"
+  },
+  "/terms": {
+    "title": "Käyttöehdot",
+    "description": "laplandluxuryvillas.com-sivuston käyttöä koskevat ehdot. Ylläpitäjänä LaPeso Oy Suomessa.",
+    "h1": "Käyttöehdot"
+  },
+  "/villas": {
+    "title": "Luksushuvilat ja lasimökit Suomessa. Kohteet Lapissa",
+    "description": "Yksityishuviloita Suomen Lapissa. Mukana on lasikattoisia revontulimökkejä, design-sviittejä ja huoneisto Ylläksen rinteiden juurella.",
+    "h1": "Luksushuvilat ja lasimökit Suomessa"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin, lasi-iglu Rovaniemellä",
+    "description": "Apukka Resort, Rovaniemi. Lasi-iglu, jossa on oma kylpyhuone ja lämmitettävä lasikatto. Huskyt ja porot ovat samalla alueella.",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Rovaniemellä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. Tilava sviitti metsässä. Siinä on oma sauna ja lasitettu terassi, jossa on takka. Joulupukin Pajakylään pääsee kävellen.",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Rovaniemellä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo, lasimökki Inarissa",
+    "description": "Aurora Village Ivalo, Inari. Lasikattoinen mökki Ivalossa, noin 15 minuutin ajomatkan päässä lentoasemalta. Aamiainen kuuluu hintaan.",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Inarissa",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo, lasi-iglu Saariselällä",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. Kelohirsinen mökki, jonka makuuhuoneessa on lasikatto. Mökissä on myös oma sauna ja takka.",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Saariselällä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga, huoneisto Ylläksellä",
+    "description": "Lapland Hotels Saaga, Ylläs. Oma huoneisto Ylläsjärvellä, 300 metrin päässä gondolihissistä. Huoneistossa on sauna, ja aamiainen kuuluu hintaan.",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Ylläksellä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown, lasi-iglu Levillä",
+    "description": "Levin Iglut, Levi. Lasi-iglut Utsuvaaran rinteellä, kymmenen kilometrin päässä Levin kylästä. Avoinna elokuun lopulta huhtikuun alkuun.",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Levillä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+    "description": "Star Arctic Hotel, Saariselkä. Kaksikerroksinen sviitti Kaunispään tunturilla kahdelle aikuiselle ja kahdelle lapselle. Sänky on parvella ison ikkunan vieressä.",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Saariselällä",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin, lasimökki Inarissa",
+    "description": "Wilderness Hotel Nellim, Inari. Lasikattoinen mökki Nellimin kylässä Inarijärven lähellä. Talvikausi alkaa marraskuun lopussa ja päättyy huhtikuun alussa.",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "Kuusi yksityiskohtaa, jotka voit todentaa paikan päällä",
+      "kysy": "Kysy huviloista Inarissa",
+      "muut": "Muita huviloita ja sviittejä Lapissa"
+    }
+  }
+}

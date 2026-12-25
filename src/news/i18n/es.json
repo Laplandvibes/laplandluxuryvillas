@@ -2,9 +2,9 @@
   "section": "Noticias de Laponia",
   "nav": "Noticias",
   "index": {
-    "seoTitle": "Noticias del viaje de lujo en Laponia: Rovaniemi",
-    "description": "Noticias sobre el viaje de lujo en la Laponia finlandesa: nuevos alojamientos, capacidad, vuelos y las empresas detrás. Cada artículo cita y enlaza sus fuentes.",
-    "h1": "Noticias de Laponia",
+    "seoTitle": "Noticias de viajes de lujo en Laponia",
+    "description": "Noticias sobre viajes de lujo en la Laponia finlandesa. Nuevos hoteles y villas, vuelos y las empresas que hay detrás. Cada artículo enlaza sus fuentes.",
+    "h1": "Noticias de viajes de lujo en Laponia",
     "lead": "Qué se construye, se compra y se reserva en la gama alta del viaje a la Laponia finlandesa, escrito a partir de las notas de prensa originales, con las fuentes citadas y enlazadas.",
     "aboutTitle": "Cómo trabajamos",
     "aboutText": "Abrimos cada fuente antes de escribir y contamos solo lo que dice. No cobramos de las empresas sobre las que escribimos y, si una es socia nuestra, lo decimos en el artículo.",
@@ -24,6 +24,10 @@
     "photo": "Foto",
     "latest": "Últimas noticias de Laponia",
     "allNews": "Todas las noticias",
-    "moreNews": "Más noticias"
+    "moreNews": "Más noticias",
+    "readTime": "Lectura",
+    "minShort": "min",
+    "writtenIn": "Escrito en Finlandia",
+    "cropped": "recortada"
   }
 }

@@ -1,62 +1,26 @@
-import { ArrowUpRight } from 'lucide-react'
 import { useLang, type Lang } from '../i18n/useLang'
-
-// ─────────────────────────────────────────────────────────────────────────────
-// LaplandObjects — the things worth taking home from the villa.
-//
-// Vesa 2026-08-12: "kyllähän näitä kalliita tuotteita pitää luxus sivulle
-// sitten laittaa myös tarjolle, mutta hyvällä maulla ja extra hienoilla
-// mainoksilla että luxus ja tyylikkyys huokuu, mustaa kiiltoa" — and then,
-// when I had built the page on the wrong site: "minä kyllä puhuin luxurista
-// niin laplandluxuryvillas.com".
-//
-// 🔴🔴 TWO OF THE THREE CARDS LINKED TO A 404 (measured 20.9.2026, after Vesa
-// clicked one: *"nämä menee 404 sivulle ja eihän me näistä tuotteista edes
-// saada provisiota? nämä tuotteet pitää löytyä jostain ja kalleimmat
-// mahdolliset myyntiin."*). `lapuan-kankurit-kaamos-blanket` and
-// `moomin-mystical-forest-wool-throw` had left the gifts catalogue, so the
-// cards sold nothing and earned nothing. A product slug on another site is a
-// FOREIGN KEY: it must be checked against that site's live sitemap, not
-// remembered. All three below returned HTTP 200 on 20.9.2026.
-//
-// 🔴 The picks are now the most expensive objects the shop will send abroad,
-// which is what Vesa asked for. Measured from `laplandgifts/src/data/`:
-// Halti's two shell jackets (280 € / 250 €) are more expensive still, but the
-// Halti affiliate programme is the FI shop, which ships inside Finland only
-// (partners.ts: `shipsTo: 'fi'`, delivery policy read 4.8.2026), and a card a
-// foreign guest cannot order is worse than no card. Iittala and Makia are
-// Finland-only for the same reason. Experiences are excluded on purpose: this
-// section is about objects that go home in the luggage.
-//
-// 🔴 The link goes to the laplandgifts product page, not straight to the
-// partner. The affiliate wiring, the price date and the shipping badge all
-// live there, and duplicating them here would mean two places to keep true.
-// This is also the internal network link the ecosystem was missing.
-// ─────────────────────────────────────────────────────────────────────────────
+import { sisterHref } from '../lib/sisterHref'
+import { Nuoli, Osio, OsionOtsikko, type Vari } from './evOsat'
 
 /**
- * Nimi ja kuvaus jokaisella sivuston kielellä, kuten sivuston muu copy
- * (`Record<Lang, …>`): puuttuva kieli kaatuu tyyppitarkistukseen eikä
- * putoa englantiin. Tuotenimet laplandgiftsin tuotesivun omassa asussa
- * kaikilla kielillä. pt-BR/ja/zh olivat täällä ensin oikein: giftsin
- * lapp-kantaiset nimet korjattiin samoiksi 5.10.2026 (GLOSSARY Banned alternates).
+ * Kolme suomalaista tuotetta mukaan kotiin (Vesa 12.8.2026). Linkki vie verkoston omalle sivulle laplandgifts.com, jossa ovat tuore hinta,
+ * toimitusmaat ja kauppa. Hintaa ei toisteta tässä, koska se vanhenee muutamassa viikossa. Osio lupaa toimituksen ulkomaille, joten tähän
+ * kelpaa vain tuote, jonka kauppa toimittaa Suomen ulkopuolelle: Marttiini ja Pahkataide kaikkialle, North Outdoor EU-maihin (laplandgifts
+ * src/data/partners.ts, luettu 25.12.2026). Finlaysonin pellavasetti vaihtui pois, koska kauppa toimittaa vain Manner-Suomeen.
  */
-interface Obj {
+interface Tuote {
   slug: string
   image: string
-  price: string
+  /** Kuva valkoista vasten: näytetään kokonaan eikä rajata. */
+  kokonaan?: true
   name: Record<Lang, string>
   note: Record<Lang, string>
 }
 
-/** Hinta on kumppanikaupan oma ja luettu tällä päivämäärällä. */
-const PRICE_AS_OF = '2026-09-20'
-
-const OBJECTS: Obj[] = [
+const TUOTTEET: Tuote[] = [
   {
     slug: 'north-outdoor-sointu-cardigan',
     image: 'prod-north-outdoor-sointu-cardigan',
-    price: '199,95 €',
     name: {
       fi: 'North Outdoor Sointu -merinoneuletakki',
       en: 'North Outdoor Sointu merino cardigan',
@@ -87,42 +51,41 @@ const OBJECTS: Obj[] = [
     },
   },
   {
-    slug: 'fl-lino-linen-duvet-set',
-    image: 'prod-fl-lino-linen-duvet-set',
-    price: '199,95 €',
+    slug: 'pahkataide-kuksa-bear',
+    image: 'prod-pahkataide-kuksa-bear',
     name: {
-      fi: 'Finlayson Lino-pellavapussilakanasetti',
-      en: 'Finlayson Lino linen duvet set',
-      de: 'Finlayson Lino Leinen-Bettwäsche-Set',
-      sv: 'Finlayson Lino linnepåslakansset',
-      fr: 'Parure de couette en lin Finlayson Lino',
-      es: 'Juego de funda nórdica de lino Finlayson Lino',
-      it: 'Set copripiumino in lino Finlayson Lino',
-      nl: 'Finlayson Lino linnen dekbedovertrekset',
-      'pt-BR': 'Jogo de capa de edredom de linho Finlayson Lino',
-      ja: 'フィンレイソン Lino リネン掛け布団カバーセット',
-      'zh-CN': 'Finlayson Lino 亚麻被套组',
-      ko: '핀레이슨 Lino 리넨 이불커버 세트',
+      fi: 'Pahkataide Visaluukuksa Karhu',
+      en: 'Pahkataide curly birch kuksa with a bear bone inlay',
+      de: 'Pahkataide Kuksa aus Maserbirke mit Bären-Knocheneinlage',
+      sv: 'Pahkataide kåsa i masurbjörk med björn i beninläggning',
+      fr: 'Kuksa Pahkataide en bouleau madré avec un ours en os',
+      es: 'Kuksa Pahkataide de abedul rizado con oso en hueso',
+      it: 'Kuksa Pahkataide in betulla fiammata con orso in osso',
+      nl: 'Pahkataide kuksa van vlamberken met benen beerinleg',
+      'pt-BR': 'Kuksa Pahkataide de bétula flamejada com urso em osso',
+      ja: 'パフカタイデ カーリーバーチのククサ 骨の象嵌入り（クマ）',
+      'zh-CN': 'Pahkataide 卷纹桦木库克萨，骨片镶嵌熊图案',
+      ko: '파흐카타이데 무늬자작나무 쿡사, 곰 무늬 뼈 상감',
     },
     note: {
-      fi: 'Pestyä pellavaa, joka pehmenee joka pesussa.',
-      en: 'Washed linen that gets softer with every wash.',
-      de: 'Gewaschenes Leinen, das mit jeder Wäsche weicher wird.',
-      sv: 'Tvättat linne som blir mjukare för varje tvätt.',
-      fr: 'Du lin lavé, plus doux à chaque lavage.',
-      es: 'Lino lavado que se suaviza con cada lavado.',
-      it: 'Lino lavato, più morbido a ogni lavaggio.',
-      nl: 'Gewassen linnen dat bij elke wasbeurt zachter wordt.',
-      'pt-BR': 'Linho lavado que fica mais macio a cada lavagem.',
-      ja: '洗うたびに柔らかくなる、ウォッシュドリネン。',
-      'zh-CN': '水洗亚麻，越洗越柔软。',
-      ko: '빨수록 부드러워지는 워싱 리넨.',
+      fi: 'Visakoivusta tehty puukuppi, jonka kahvassa on karhu luuhun kaiverrettuna.',
+      en: 'A wooden cup made from curly birch, with a bear on the bone inlay of the handle.',
+      de: 'Eine Kuksa aus Maserbirke, mit einer Knocheneinlage am Griff, die einen Bären zeigt.',
+      sv: 'En kåsa i masurbjörk, med en beninläggning på handtaget som bär ett björnmotiv.',
+      fr: 'Une kuksa en bouleau madré, dont la poignée porte une incrustation en os à motif d’ours.',
+      es: 'Una kuksa de abedul rizado con una incrustación de hueso en el asa con un motivo de oso.',
+      it: 'Una kuksa in betulla fiammata con un intarsio in osso sul manico che raffigura un orso.',
+      nl: 'Een kuksa van vlamberkenhout met op het handvat een benen inleg met een beer als motief.',
+      'pt-BR': 'Uma kuksa de bétula flamejada, com uma incrustação de osso no cabo que traz um urso.',
+      ja: 'カーリーバーチで作られたククサ。持ち手にはクマを描いた骨の象嵌があります。',
+      'zh-CN': '用卷纹桦木制成的库克萨，手柄上镶有刻着熊的骨片。',
+      ko: '무늬자작나무로 만든 쿡사로, 손잡이에 곰을 새긴 뼈 상감이 있습니다.',
     },
   },
   {
     slug: 'marttiini-lapinleuku-255',
     image: 'prod-marttiini-lapinleuku-255',
-    price: '120 €',
+    kokonaan: true,
     name: {
       fi: 'Marttiini Lapinleuku 255',
       en: 'Marttiini Lapinleuku 255',
@@ -154,164 +117,99 @@ const OBJECTS: Obj[] = [
   },
 ]
 
-const COPY: Record<Lang, { eyebrow: string; h2: string; lede: string; cta: string; note: string }> = {
+const COPY: Record<Lang, { h2: string; lede: string; cta: string; myyja: string }> = {
   fi: {
-    eyebrow: 'Mukaan',
     h2: 'Esineet, jotka jäävät',
     lede: 'Kolme suomalaista tuotetta, jotka voit tilata kotiin myös ulkomaille.',
     cta: 'Katso tuote',
-    note: `Hinnat kumppanikaupan omia, luettu ${PRICE_AS_OF}. Tuotteet myy ja lähettää suomalainen kauppa, emme me.`,
+    myyja: 'Tuotteet myy ja lähettää suomalainen verkkokauppa.',
   },
   en: {
-    eyebrow: 'To take home',
     h2: 'The things that stay',
     lede: 'Three Finnish products you can order home, also outside Finland.',
     cta: 'See the product',
-    note: `Prices are the partner shop’s own, read ${PRICE_AS_OF}. A Finnish shop sells and ships these, not us.`,
+    myyja: 'A Finnish online shop sells and ships the products.',
   },
   de: {
-    eyebrow: 'Für zu Hause',
     h2: 'Die Dinge, die bleiben',
     lede: 'Drei finnische Produkte, die Sie sich auch ins Ausland nach Hause schicken lassen können.',
     cta: 'Produkt ansehen',
-    note: `Preise vom Partnershop, gelesen am ${PRICE_AS_OF}. Verkauf und Versand über einen finnischen Shop, nicht über uns.`,
+    myyja: 'Verkauf und Versand übernimmt ein finnischer Onlineshop.',
   },
   sv: {
-    eyebrow: 'Med hem',
     h2: 'Sakerna som blir kvar',
     lede: 'Tre finska produkter som du kan beställa hem, även utanför Finland.',
     cta: 'Se produkten',
-    note: `Priser från partnerbutiken, avlästa ${PRICE_AS_OF}. En finländsk butik säljer och skickar dessa, inte vi.`,
+    myyja: 'En finsk nätbutik säljer och skickar produkterna.',
   },
   fr: {
-    eyebrow: 'À rapporter',
     h2: 'Ce qui reste',
     lede: 'Trois produits finlandais que vous pouvez commander chez vous, même hors de Finlande.',
     cta: 'Voir le produit',
-    note: `Prix de la boutique partenaire, relevés le ${PRICE_AS_OF}. Une boutique finlandaise vend et expédie, pas nous.`,
+    myyja: 'Une boutique en ligne finlandaise vend et expédie les produits.',
   },
   es: {
-    eyebrow: 'Para llevar',
     h2: 'Lo que se queda',
     lede: 'Tres productos finlandeses que puede pedir a casa, también fuera de Finlandia.',
     cta: 'Ver el producto',
-    note: `Precios de la tienda asociada, leídos el ${PRICE_AS_OF}. Una tienda finlandesa vende y envía, no nosotros.`,
+    myyja: 'Una tienda en línea finlandesa vende y envía los productos.',
   },
   it: {
-    eyebrow: 'Da portare a casa',
     h2: 'Le cose che restano',
     lede: 'Tre prodotti finlandesi che può ordinare a casa, anche fuori dalla Finlandia.',
     cta: 'Vedi il prodotto',
-    note: `Prezzi del negozio partner, letti il ${PRICE_AS_OF}. Vende e spedisce un negozio finlandese, non noi.`,
+    myyja: 'I prodotti sono venduti e spediti da un negozio online finlandese.',
   },
   nl: {
-    eyebrow: 'Mee naar huis',
     h2: 'De dingen die blijven',
     lede: 'Drie Finse producten die u naar huis kunt laten sturen, ook buiten Finland.',
     cta: 'Bekijk het product',
-    note: `Prijzen van de partnerwinkel, gelezen op ${PRICE_AS_OF}. Een Finse winkel verkoopt en verzendt, wij niet.`,
+    myyja: 'Een Finse webwinkel verkoopt en verstuurt de producten.',
   },
   'pt-BR': {
-    eyebrow: 'Para levar',
     h2: 'O que fica',
     lede: 'Três produtos finlandeses que você pode pedir em casa, também fora da Finlândia.',
     cta: 'Ver o produto',
-    note: `Preços da loja parceira, lidos em ${PRICE_AS_OF}. Uma loja finlandesa vende e envia, não nós.`,
+    myyja: 'Uma loja on-line finlandesa vende e envia os produtos.',
   },
   ja: {
-    eyebrow: '持ち帰る',
     h2: 'あとに残るもの',
     lede: '海外からも自宅に取り寄せられる、フィンランドの3つの品。',
     cta: '商品を見る',
-    note: `価格は提携店のもので、${PRICE_AS_OF} に確認しました。販売と発送はフィンランドの店で、当サイトではありません。`,
+    myyja: '販売と発送はフィンランドのオンラインショップが行います。',
   },
   'zh-CN': {
-    eyebrow: '带回家',
     h2: '留下来的东西',
     lede: '三件芬兰好物，在芬兰以外也能订购送到家。',
     cta: '查看商品',
-    note: `价格为合作商店自己的定价，于 ${PRICE_AS_OF} 读取。由芬兰的商店销售并寄送，而非我们。`,
+    myyja: '商品由一家芬兰网店销售和发货。',
   },
   ko: {
-    eyebrow: '가져갈 것',
     h2: '남는 물건들',
     lede: '핀란드 밖에서도 집으로 주문할 수 있는 핀란드 제품 세 가지.',
     cta: '상품 보기',
-    note: `가격은 제휴 상점의 것이며 ${PRICE_AS_OF}에 확인했습니다. 핀란드의 상점이 판매하고 배송합니다.`,
+    myyja: '판매와 배송은 핀란드 온라인 상점이 맡습니다.',
   },
 }
 
-/** laplandgifts on verkoston oma sivusto, joten linkki on tavallinen. */
-const giftsUrl = (slug: string, lang: Lang) => {
-  const prefix = lang === 'en' ? '' : `/${lang === 'pt-BR' ? 'br' : lang === 'zh-CN' ? 'cn' : lang === 'ko' ? 'kr' : lang}`
-  return `https://laplandgifts.com${prefix}/product/${slug}`
-}
-
-export default function LaplandObjects() {
+export default function LaplandObjects({ yla, ala }: { yla: Vari; ala: Vari }) {
   const lang = useLang()
   const c = COPY[lang]
-
   return (
-    <section className="border-y border-[color:var(--color-mist)]/60 bg-[color:var(--color-onyx)] py-16 md:py-24">
-      <div className="mx-auto max-w-7xl px-5 sm:px-7">
-        <span className="eyebrow block text-center lg:text-left">{c.eyebrow}</span>
-        <h2 className="mt-3 font-heading text-3xl leading-[1.1] text-[color:var(--color-snow)] md:text-4xl text-center lg:text-left">
-          {c.h2}
-        </h2>
-        <p className="mt-4 max-w-2xl mx-auto w-fit lg:mx-0 lg:w-auto font-body leading-relaxed text-[color:var(--color-bone)]/85">
-          {c.lede}
-        </p>
-
-        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.625rem)]">
-          {OBJECTS.map((o) => (
-            <a
-              key={o.slug}
-              href={giftsUrl(o.slug, lang)}
-              className="group flex flex-col overflow-hidden rounded-lg border border-[color:var(--color-mist)] bg-[color:var(--color-charcoal)] transition-colors hover:border-[color:var(--color-brass)]/70"
-            >
-              {/* 🔴 Kuvalava on valkoinen mustan kortin sisällä: kumppanien
-                  tuotekuvat on kuvattu valkoista vasten, joten musta lava
-                  tekisi jokaisesta kuvasta valkoisen laatikon. Sama ratkaisu
-                  kuin laplandgiftsin tuotekortissa. */}
-              <div className="m-3 mb-0 overflow-hidden rounded bg-white p-4">
-                <picture>
-                  <source srcSet={`/img/objects/${o.image}.avif`} type="image/avif" />
-                  <img
-                    src={`/img/objects/${o.image}.webp`}
-                    alt={o.name[lang]}
-                    width={720}
-                    height={720}
-                    loading="lazy"
-                    decoding="async"
-                    className="mx-auto aspect-square w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
-                  />
-                </picture>
-              </div>
-              <div className="flex flex-1 flex-col gap-2 p-5">
-                <h3 className="font-heading text-xl leading-snug text-[color:var(--color-snow)]">
-                  {o.name[lang]}
-                </h3>
-                <p className="flex-1 font-body text-sm leading-relaxed text-[color:var(--color-bone)]/70">
-                  {o.note[lang]}
-                </p>
-                <div className="mt-2 flex items-center justify-between">
-                  <span className="font-heading text-lg text-[color:var(--color-brass)]">
-                    {o.price}
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 font-body text-sm text-[color:var(--color-bone)]/80 group-hover:text-[color:var(--color-brass-bright)]">
-                    {c.cta}
-                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                </div>
-              </div>
-            </a>
-          ))}
-        </div>
-
-        <p className="mt-8 font-body text-base leading-relaxed text-[color:var(--color-bone)]/75">
-          {c.note}
-        </p>
+    <Osio yla={yla} ala={ala}>
+      <OsionOtsikko otsikko={c.h2} johdanto={`${c.lede}${lang === 'ja' || lang === 'zh-CN' ? '' : ' '}${c.myyja}`} />
+      <div className="lx-kortit lx-kortit--rivit" data-maara={TUOTTEET.length}>
+        {TUOTTEET.map((t) => (
+          <a key={t.slug} className="ev-kortti lx-tuote" href={sisterHref(`https://laplandgifts.com/product/${t.slug}/`, lang)} target="_blank" rel="noopener">
+            <div className="ev-kortti-kuva" data-kokonaan={t.kokonaan}><img src={`/img/objects/${t.image}.webp`} alt={t.name[lang]} loading="lazy" decoding="async" /></div>
+            <div className="ev-kortti-sisus">
+              <h3>{t.name[lang]}</h3>
+              <p>{t.note[lang]}</p>
+              <span className="ev-linkki">{c.cta}<Nuoli suunta="ulos" /></span>
+            </div>
+          </a>
+        ))}
       </div>
-    </section>
+    </Osio>
   )
 }

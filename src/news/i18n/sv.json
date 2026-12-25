@@ -2,9 +2,9 @@
   "section": "Lapplandsnyheter",
   "nav": "Nyheter",
   "index": {
-    "seoTitle": "Lyxresenyheter från Lappland: Rovaniemi och Lappland",
-    "description": "Nyheter om lyxresor i finska Lappland: nya anläggningar, kapacitet, flyg och bolagen bakom. Varje artikel namnger och länkar sina källor.",
-    "h1": "Lapplandsnyheter",
+    "seoTitle": "Nyheter om lyxresor i Lappland",
+    "description": "Nyheter om lyxresor i finska Lappland. Nya hotell och villor, flyg och företagen bakom. Varje artikel länkar till sina källor.",
+    "h1": "Nyheter om lyxresor i Lappland",
     "lead": "Vad som byggs, köps och bokas i toppen av det finska Lapplands resemarknad, skrivet utifrån originalpressmeddelandena, med alla källor namngivna och länkade.",
     "aboutTitle": "Så gör vi nyheterna",
     "aboutText": "Vi öppnar varje källa innan vi skriver och återger bara det som står där. Vi får inte betalt av bolagen vi skriver om, och är ett bolag vår partner säger vi det i artikeln.",
@@ -24,6 +24,10 @@
     "photo": "Foto",
     "latest": "Senaste Lapplandsnyheterna",
     "allNews": "Alla nyheter",
-    "moreNews": "Fler nyheter"
+    "moreNews": "Fler nyheter",
+    "readTime": "Lästid",
+    "minShort": "min",
+    "writtenIn": "Skrivet i Finland",
+    "cropped": "beskuren"
   }
 }

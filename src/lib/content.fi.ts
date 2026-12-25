@@ -1,12 +1,10 @@
 import type { Villa } from './villas';
 import type { Destination } from './destinations';
-import type { Experience } from './experiences';
 
 type VillaOv = Partial<Pick<Villa, 'tagline' | 'copy' | 'signature'>>;
 type DestOv = Partial<Pick<Destination, 'position' | 'copy' | 'highlights' | 'arrival' | 'auroraNote'>>;
-type ExpOv = Partial<Pick<Experience, 'hook' | 'copy' | 'available'>>;
 
-const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; experiences: Record<string, ExpOv> } = {
+const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; } = {
   villas: {
     'kakslauttanen-glass-igloo-suite': {
       tagline: 'Kelohirsinen mökki, jonka makuuhuoneessa on lasikatto. Omassa mökissä on myös sauna ja takka.',
@@ -204,8 +202,6 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       arrival: 'Kittilän lentoasemalta (KTT) on Ylläsjärvelle 35 kilometriä ja Äkäslompoloon 50 kilometriä. Ajo Äkäslompoloon kestää noin 50 minuuttia.',
       auroraNote: 'Kylät ovat pieniä, joten pimeää löytyy läheltä. Kävele ladun varteen tai järven rantaan, kun taivas on selkeä. Sodankylän korkeudella revontulia näkyy keskimäärin joka toinen pimeä ja selkeä yö.',
     },
-  },
-  experiences: {
   },
 };
 

@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "Luxe villa's in Lapland, privéverblijven met noorderlicht",
+    "description": "Privévilla’s en suites in Lapland. Cabins met glazen dak, designsuites onder het noorderlicht en een appartement in Ylläs. U boekt direct bij het verblijf.",
+    "h1": "Luxe villa's in Lapland"
+  },
+  "/about": {
+    "title": "Over ons. LaPeso Oy, Fins Lapland",
+    "description": "Een kleine collectie villa’s en suites in Lapland, beheerd vanuit Fins Lapland door LaPeso Oy, onderdeel van het LaplandVibes-netwerk.",
+    "h1": "Wie hierachter zit en wat wij niet doen"
+  },
+  "/contact": {
+    "title": "Neem contact op",
+    "description": "Mail naar private@laplandvibes.com. LaPeso Oy beheert de site vanuit Fins Lapland. Contact voor pers en samenwerking staat hieronder.",
+    "h1": "Neem contact op"
+  },
+  "/cookie-policy": {
+    "title": "Cookiebeleid",
+    "description": "Cookiegebruik op laplandluxuryvillas.com. Analytics standaard geweigerd tot u toestemming geeft via de Finse-vlagbanner. Beheerd door LaPeso Oy.",
+    "h1": "Cookiebeleid"
+  },
+  "/destinations": {
+    "title": "Waar overnachten in Lapland. Saariselkä, Inari, Rovaniemi, Levi",
+    "description": "Saariselkä, Inari, Rovaniemi, Levi en Ylläs vergeleken voor een luxe reis. Hoe vaak het noorderlicht te zien is, hoe u er komt en welke villa’s er zijn.",
+    "h1": "Waar overnachten in Lapland"
+  },
+  "/destinations/inari": {
+    "title": "Inari, luxe villa’s en suites in Fins Lapland",
+    "description": "Onze noordelijkste bestemming. De cabins met glazen dak op onze lijst staan in Ivalo en Nellim. Hier vindt u ook het Inarimeer en de Samische cultuur.",
+    "h1": "Inari, luxe villa’s en suites",
+    "h2": {
+      "sijainti": "Hoe ver noordelijk, en hoe u er komt",
+      "valo": "Noorderlicht en daglicht in Inari, maand voor maand",
+      "huvilat": "Villa’s en suites in Inari",
+      "retket": "Privétours in Inari",
+      "kysy": "Plan een privéreis naar Inari"
+    }
+  },
+  "/destinations/levi": {
+    "title": "Levi, luxe villa’s en suites in Fins Lapland",
+    "description": "In Levi liggen de pistes, restaurants en hotels in één dorp. De glazen iglo’s op onze lijst staan op de helling van Utsuvaara, tien kilometer verderop.",
+    "h1": "Levi, luxe villa’s en suites",
+    "h2": {
+      "sijainti": "Hoe ver noordelijk, en hoe u er komt",
+      "valo": "Noorderlicht en daglicht in Levi, maand voor maand",
+      "huvilat": "Villa’s en suites in Levi",
+      "retket": "Privétours in Levi",
+      "kysy": "Plan een privéreis naar Levi"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "Rovaniemi, luxe villa’s en suites in Fins Lapland",
+    "description": "De hoofdstad van Lapland, goed bereikbaar per vliegtuig. Suites en glazen iglo’s in het bos buiten de stad. De luchthaven ligt op 10–15 minuten van het centrum.",
+    "h1": "Rovaniemi, luxe villa’s en suites",
+    "h2": {
+      "sijainti": "Hoe ver noordelijk, en hoe u er komt",
+      "valo": "Noorderlicht en daglicht in Rovaniemi, maand voor maand",
+      "huvilat": "Villa’s en suites in Rovaniemi",
+      "retket": "Privétours in Rovaniemi",
+      "kysy": "Plan een privéreis naar Rovaniemi"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "Saariselkä, luxe villa’s en suites in Fins Lapland",
+    "description": "Suites en cabins met glazen dak naast nationaal park Urho Kekkonen. Star Arctic ligt op de berg Kaunispää en Kakslauttanen ten zuiden van het dorp.",
+    "h1": "Saariselkä, luxe villa’s en suites",
+    "h2": {
+      "sijainti": "Hoe ver noordelijk, en hoe u er komt",
+      "valo": "Noorderlicht en daglicht in Saariselkä, maand voor maand",
+      "huvilat": "Villa’s en suites in Saariselkä",
+      "retket": "Privétours in Saariselkä",
+      "kysy": "Plan een privéreis naar Saariselkä"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "Ylläs, luxe villa’s en suites in Fins Lapland",
+    "description": "Twee kleine dorpen aan weerszijden van de berg, naast nationaal park Pallas-Yllästunturi. Het appartement op onze lijst ligt in Ylläsjärvi, bij de gondellift.",
+    "h1": "Ylläs, luxe villa’s en suites",
+    "h2": {
+      "sijainti": "Hoe ver noordelijk, en hoe u er komt",
+      "valo": "Noorderlicht en daglicht in Ylläs, maand voor maand",
+      "huvilat": "Villa’s en suites in Ylläs",
+      "retket": "Privétours in Ylläs",
+      "kysy": "Plan een privéreis naar Ylläs"
+    }
+  },
+  "/experiences": {
+    "title": "Privétours in Lapland. Noorderlicht, sneeuwscooter, rendieren",
+    "description": "Boek een privétour in Lapland. Kies uit noorderlichtjacht, sneeuwscooter- en rendiersafari’s, een sneeuwdorp en een koningskrabsafari.",
+    "h1": "Privétours in Lapland"
+  },
+  "/midnight-sun": {
+    "title": "Middernachtzon in Lapland. Luxe villa’s in de zomer",
+    "description": "In Rovaniemi gaat de zon van 6 juni tot 7 juli niet onder, en noordelijker duurt dat nog langer. Bekijk welke villa’s in Lapland in de zomer open zijn.",
+    "h1": "Middernachtzon in Lapland"
+  },
+  "/news": {
+    "title": "Nieuws over luxe reizen in Lapland",
+    "description": "Nieuws over luxe reizen in Fins Lapland. Nieuwe hotels en villa’s, vluchten en de bedrijven erachter. Elk artikel linkt naar zijn bronnen.",
+    "h1": "Nieuws over luxe reizen in Lapland"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora geopend in Torassieppi in Muonio",
+    "description": "Arcora Boutique Hotel & Villas is op 14 december geopend in Torassieppi in Muonio, een investering van 33 miljoen euro van familiebedrijf Harriniva.",
+    "h1": "Arcora geopend in Muonio op 14 december"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "Olleronvaara, Rovaniemi. Nieuwe glazen iglo's en hun prijzen",
+    "description": "In Olleronvaara bij Rovaniemi zijn bouwvergunningen verleend voor meer dan 300 verblijfsgebouwen. Zo sterk verschilt de nachtprijs in de nieuwe glazen iglo’s.",
+    "h1": "Nieuwe glazen iglo's bij Rovaniemi. Voor kerst ruim € 2.000 per nacht"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra. Venture Lapland neemt meerderheid in Rovaniemi",
+    "description": "Investeringsmaatschappij Venture Lapland heeft de meerderheid gekocht in de Rovaniemise luxereisgroep Arctra en wil dicht bij de stad meer capaciteit bouwen.",
+    "h1": "Venture Lapland neemt de meerderheid in luxereisgroep Arctra"
+  },
+  "/privacy": {
+    "title": "Privacybeleid",
+    "description": "Hoe LaplandLuxuryVillas (LaPeso Oy) met uw gegevens omgaat. Wat we verzamelen, waarvoor we het gebruiken en wat er met uw privéaanvraag gebeurt.",
+    "h1": "Privacybeleid"
+  },
+  "/private-inquiry": {
+    "title": "Privéaanvraag. Villa’s en suites in Lapland",
+    "description": "Geef het aantal personen, de data en uw wensen door. Een mens leest uw bericht en antwoordt binnen één werkdag met voorstellen. Geen account nodig.",
+    "h1": "Privéaanvraag"
+  },
+  "/suites": {
+    "title": "Designsuites in Lapland. Glazen dak en noorderlicht",
+    "description": "Suites en cabins met glazen dak in Lapland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut en Aurora Village. U boekt direct bij het verblijf.",
+    "h1": "Designsuites in Lapland"
+  },
+  "/terms": {
+    "title": "Gebruiksvoorwaarden",
+    "description": "Voorwaarden voor het gebruik van laplandluxuryvillas.com. Beheerd door LaPeso Oy in Finland.",
+    "h1": "Gebruiksvoorwaarden"
+  },
+  "/villas": {
+    "title": "Luxe villa’s in Finland. Suites en cabins met glazen dak",
+    "description": "Privéverblijven in Fins Lapland, van cabins met glazen dak tot designsuites en een appartement aan de voet van de pistes van Ylläs.",
+    "h1": "Luxe villa’s in Finland"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin, glazen iglo in Rovaniemi",
+    "description": "Apukka Resort, Rovaniemi. Een glazen iglo met eigen badkamer en verwarmd glazen dak. De husky’s en rendieren zijn op hetzelfde terrein.",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Rovaniemi",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. Een ruime suite in het bos met eigen sauna en een beglaasd terras met open haard. Het Kerstmandorp ligt op loopafstand.",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Rovaniemi",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo, glazen cabin in Inari",
+    "description": "Aurora Village Ivalo, Inari. Een cabin met glazen dak in Ivalo, ongeveer 15 minuten rijden van de luchthaven. Het ontbijt is inbegrepen.",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Inari",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo, glazen iglo in Saariselkä",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. Een blokhut van kelo-dennenhout met een glazen dak boven de slaapkamer, een eigen sauna en een open haard.",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Saariselkä",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga, appartement in Ylläs",
+    "description": "Lapland Hotels Saaga, Ylläs. Een eigen appartement in Ylläsjärvi, 300 meter van de gondellift. Het heeft een sauna en het ontbijt is inbegrepen.",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Ylläs",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown, glazen iglo in Levi",
+    "description": "Levin Iglut, Levi. Glazen iglo’s op de helling van Utsuvaara, tien kilometer van het dorp Levi. Geopend van eind augustus tot begin april.",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Levi",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+    "description": "Star Arctic Hotel, Saariselkä. Suite met twee verdiepingen op de berg Kaunispää voor twee volwassenen en twee kinderen. Het bed staat boven bij een groot raam.",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Saariselkä",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin, glazen cabin in Inari",
+    "description": "Wilderness Hotel Nellim, Inari. Een cabin met glazen dak in het dorp Nellim, bij het Inarimeer. Het winterseizoen loopt van eind november tot begin april.",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "Zes dingen die u bij aankomst kunt verifiëren",
+      "kysy": "Vraag naar villa’s in Inari",
+      "muut": "Andere villa’s en suites in Lapland"
+    }
+  }
+}

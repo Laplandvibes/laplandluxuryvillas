@@ -1,12 +1,10 @@
 import type { Villa } from './villas';
 import type { Destination } from './destinations';
-import type { Experience } from './experiences';
 
 type VillaOv = Partial<Pick<Villa, 'tagline' | 'copy' | 'signature'>>;
 type DestOv = Partial<Pick<Destination, 'position' | 'copy' | 'highlights' | 'arrival' | 'auroraNote'>>;
-type ExpOv = Partial<Pick<Experience, 'hook' | 'copy' | 'available'>>;
 
-const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; experiences: Record<string, ExpOv> } = {
+const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; } = {
   villas: {
     'kakslauttanen-glass-igloo-suite': {
       tagline: 'ケロ松の丸太で建てたキャビン。寝室の上はガラス天井で、専用サウナと暖炉もあります。',
@@ -204,8 +202,6 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       arrival: 'キッティラ空港（KTT）からユッラスヤルヴィまで35キロ、アカスロンポロまで50キロです。アカスロンポロまでは車で約50分かかります。',
       auroraNote: '村は小さいので、暗い場所がすぐ近くにあります。晴れた夜は、スキーコース沿いや湖の岸まで歩いてみてください。ソダンキュラの緯度では、暗く晴れた夜なら平均して2晩に1晩の割合でオーロラが見えます。',
     },
-  },
-  experiences: {
   },
 };
 

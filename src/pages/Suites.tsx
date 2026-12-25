@@ -1,90 +1,56 @@
 import SEO from '../components/SEO'
-import Hero from '../components/Hero'
-import PhotoCredit from '../components/PhotoCredit'
-import { creditFor } from '../data/photoCredits'
-import { seasonal } from '../lib/season'
 import Page from '../components/Page'
+import PageHero from '../components/PageHero'
 import VillaCard from '../components/VillaCard'
-import InquiryBand from '../components/InquiryBand'
-import NewsletterSection from '../components/NewsletterSection'
-import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
 import LaplandObjects from '../components/LaplandObjects'
-import { propertyForVilla, bestGoogleRated, editorialPickNote } from '../data/properties'
+import InquiryBand from '../components/InquiryBand'
+import KuvienTekijat from '../components/KuvienTekijat'
+import Newsletter from '../components/Newsletter'
+import FeaturedPartnerSlot from '../components/FeaturedPartnerSlot'
+import { Osio } from '../components/evOsat'
+import { propertyForVilla } from '../data/properties'
+import { villaGallery } from '../data/villaImages'
 import { getVillas } from '../lib/villas'
-import { useLang } from '../i18n/useLang'
+import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
-import { getPageSeo } from '../lib/pageSeo'
 
-// Real photographs since 23.9.2026 (were launch-commit AI renders): the season
-// decides, same switch as the front page and the share card. Receipts in
-// src/data/photoCredits.ts.
-const HERO_WINTER = '/images/commons/hero-suites-winter.webp'
-const HERO_SUMMER = '/images/commons/hero-suites-summer.webp'
+/** Pariskunta katsoo revontulia sängystä Apukka Resortin lasi-iglussa Rovaniemellä. Hotellin oma kuva. */
+const KUVA = '/images/villas/apukka-sembo-5.webp'
 
+/** Sviitit ja lasikattoiset mökit. Kortit alkavat hotellin toisesta kuvasta, joten sivu ei näytä samalta kuin huvilasivu (Vesa 20.9.2026). */
 export default function Suites() {
   const lang = useLang()
+  const to = useLocalePath()
   const c = COPY[lang]
-  const seo = getPageSeo('suites', lang)
-  const SUITES = getVillas(lang).filter(
-    (v) => v.category === 'designer-suite' || v.category === 'glass-roof'
-  )
-  // Scoped to this page's own field, so the winner here can differ from the one
-  // on /villas. That is the point: the claim is "highest rated on this page".
-  const villaPick = bestGoogleRated(SUITES.map((v) => propertyForVilla(v.slug)))
-  const villaPickNote = editorialPickNote(c.editorial, villaPick, lang)
+  const sviitit = getVillas(lang).filter((v) => v.category === 'designer-suite' || v.category === 'glass-roof')
+  const intro = c.suitesPage.intro
   return (
-    <Page fullBleed>
-      <SEO
-        title={seo.title}
-        description={seo.description}
-        canonicalPath="/suites"
-        keywords={['lapland suite', 'glass roof bedroom finland', 'designer suite lapland', 'star arctic suite', 'arctic treehouse', 'levin iglut', 'aurora village']}
-      />
+    <Page>
+      <SEO canonicalPath="/suites" keywords={['lapland suite', 'glass roof bedroom finland', 'designer suite lapland', 'star arctic suite', 'arctic treehouse', 'levin iglut', 'aurora village']} />
 
-      <Hero
-        compact
-        eyebrow={c.hero.suites.eyebrow}
-        title={c.hero.suites.title}
-        lede={c.hero.suites.lede}
-        imageUrl={seasonal(HERO_WINTER, HERO_SUMMER)}
-        imageAlt={seasonal(c.photo.heroAlt.suitesWinter, c.photo.heroAlt.suitesSummer)}
-        scrim={seasonal('default', 'strong')}
-        credit={<PhotoCredit credit={creditFor(seasonal(HERO_WINTER, HERO_SUMMER))} />}
-      />
+      <PageHero kuva={KUVA} kuvaAlt={c.photo.heroAlt.suites} murut={[{ nimi: c.cta.home, to: to('/') }, { nimi: c.nav.suites }]} title={c.pageHero.suites.title} lead={c.pageHero.suites.lede} />
 
-      <section className="bg-[color:var(--color-deep-night)] py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-5 sm:px-7 mb-12">
-          <p className="text-[color:var(--color-bone)]/85 font-body text-base sm:text-lg leading-relaxed max-w-3xl">
-            {c.suitesPage.intro.p1Pre}
-            <em className="text-[color:var(--color-brass)] not-italic">{c.suitesPage.intro.designerSuite}</em>
-            {c.suitesPage.intro.p1Mid}
-            <em className="text-[color:var(--color-brass)] not-italic">{c.suitesPage.intro.glassRoof}</em>
-            {c.suitesPage.intro.p1Post}
-          </p>
+      <Osio yla="yo" ala="yo">
+        <p className="lx-johdanto mb-6 !max-w-[78ch]">
+          {intro.p1Pre}<strong>{intro.designerSuite}</strong>{intro.p1Mid}<strong>{intro.glassRoof}</strong>{intro.p1Post}
+        </p>
+        <FeaturedPartnerSlot placement="suites" locale={lang} />
+        <div className="lx-kortit" data-maara={sviitit.length}>
+          {sviitit.map((v) => <VillaCard key={v.slug} villa={v} ensimmainen={1} selaus />)}
         </div>
-        <div className="mx-auto max-w-7xl px-5 sm:px-7">
-          {/* Myytävä Esittelykumppani-paikka sviittiruudukon kärjessä
-              (KKV: merkitty mainokseksi). Tämä sivu oli aiemmin KOKONAAN ilman
-              mainosinventaaria vaikka se esittelee kuutta nimettyä kohdetta. */}
-          <FeaturedPartnerSlot placement="suites" locale={lang} />
+      </Osio>
 
-          <div className="grid sm:grid-cols-2 gap-6 md:gap-8">
-            {SUITES.map((v) => (
-              <VillaCard key={v.slug} villa={v} pickProperty={villaPick} pickNote={villaPickNote} startImage={1} />
-            ))}
-          </div>
-        </div>
-      </section>
+      <InquiryBand yla="yo" ala="ilta" otsikko={c.suitesPage.inquiryTitle} teksti={c.suitesPage.inquiryBody} />
+      <LaplandObjects yla="ilta" ala="yo" />
 
-      {/* 🔴 Esineet TÄSSÄ, kuutta kohdetta esittelevän ruudukon jälkeen ja
-          ennen tiedustelunauhaa (Vesa 12.8.). Lukija on juuri katsonut mihin
-          hän majoittuu; se on ainoa hetki jolloin villaan kuuluva huopa on
-          kiinnostava eikä keskeytys. */}
-      <LaplandObjects />
-
-      <InquiryBand title={c.suitesPage.inquiryTitle} body={c.suitesPage.inquiryBody} />
-
-      <NewsletterSection />
+      <KuvienTekijat
+        kumppanit
+        kuvat={[
+          { kuva: KUVA, kohde: 'Apukka Resort' },
+          ...sviitit.map((v) => ({ kuva: villaGallery(v.imageKey)[1] ?? v.image ?? '', kohde: propertyForVilla(v.slug)?.name ?? v.name })),
+        ]}
+      />
+      <Newsletter yla="yo" />
     </Page>
   )
 }

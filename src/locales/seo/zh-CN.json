@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "拉普兰奢华别墅，私属极光宅邸与套房",
+    "description": "拉普兰的私人别墅与套房，包括玻璃屋顶木屋、极光下的设计师套房，以及于拉斯的一处公寓。您直接向住宿方预订。",
+    "h1": "拉普兰奢华别墅"
+  },
+  "/about": {
+    "title": "关于我们，芬兰拉普兰的LaPeso Oy",
+    "description": "一份拉普兰别墅与套房的小合集，由芬兰拉普兰的LaPeso Oy运营，隶属LaplandVibes网络。本站不收取付款，您直接向住宿方预订。",
+    "h1": "谁在运营，以及我们不做什么"
+  },
+  "/contact": {
+    "title": "联系我们",
+    "description": "请发邮件至private@laplandvibes.com与我们联系。本站由位于芬兰拉普兰的LaPeso Oy运营，媒体与合作联系方式见下方。",
+    "h1": "联系我们"
+  },
+  "/cookie-policy": {
+    "title": "Cookie 政策",
+    "description": "laplandluxuryvillas.com 的 Cookie 使用说明。分析功能默认关闭，仅在您通过芬兰国旗横幅同意后启用。由 LaPeso Oy 运营。",
+    "h1": "Cookie 政策"
+  },
+  "/destinations": {
+    "title": "拉普兰住哪里，萨利色尔卡、伊纳里、罗瓦涅米与莱维",
+    "description": "从奢华旅行的角度比较萨利色尔卡、伊纳里、罗瓦涅米、莱维与于拉斯，包括极光出现频率、抵达方式和各地的别墅。",
+    "h1": "拉普兰住哪里"
+  },
+  "/destinations/inari": {
+    "title": "伊纳里奢华别墅与套房，芬兰拉普兰",
+    "description": "我们最北的目的地。推荐的玻璃屋顶木屋位于伊瓦洛和内利姆村。这里还有伊纳里湖、萨米文化和幽暗的冬季夜空。",
+    "h1": "伊纳里奢华别墅与套房",
+    "h2": {
+      "sijainti": "有多靠北，以及如何抵达",
+      "valo": "伊纳里的极光与日照，逐月一览",
+      "huvilat": "伊纳里的别墅与套房",
+      "retket": "伊纳里的私人行程",
+      "kysy": "规划一次私人的Inari之旅"
+    }
+  },
+  "/destinations/levi": {
+    "title": "莱维奢华别墅与套房，芬兰拉普兰",
+    "description": "莱维的雪道、餐厅和酒店都在同一个村子里，步行即可往来。我们推荐的玻璃屋位于十公里外的乌茨瓦拉山坡上，需要开车或乘车前往。",
+    "h1": "莱维奢华别墅与套房",
+    "h2": {
+      "sijainti": "有多靠北，以及如何抵达",
+      "valo": "莱维的极光与日照，逐月一览",
+      "huvilat": "莱维的别墅与套房",
+      "retket": "莱维的私人行程",
+      "kysy": "规划一次私人的Levi之旅"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "罗瓦涅米奢华别墅与套房，芬兰拉普兰",
+    "description": "拉普兰首府，乘飞机前往十分方便。我们推荐的套房和玻璃屋坐落在城外的森林中，从机场开车到市中心约需10至15分钟。",
+    "h1": "罗瓦涅米奢华别墅与套房",
+    "h2": {
+      "sijainti": "有多靠北，以及如何抵达",
+      "valo": "罗瓦涅米的极光与日照，逐月一览",
+      "huvilat": "罗瓦涅米的别墅与套房",
+      "retket": "罗瓦涅米的私人行程",
+      "kysy": "规划一次私人的Rovaniemi之旅"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "萨利色尔卡奢华别墅与套房，芬兰拉普兰",
+    "description": "萨利色尔卡的套房与玻璃屋顶木屋，紧邻乌尔霍·凯科宁国家公园。Star Arctic位于卡乌尼斯佩山上，Kakslauttanen在村子南面。",
+    "h1": "萨利色尔卡奢华别墅与套房",
+    "h2": {
+      "sijainti": "有多靠北，以及如何抵达",
+      "valo": "萨利色尔卡的极光与日照，逐月一览",
+      "huvilat": "萨利色尔卡的别墅与套房",
+      "retket": "萨利色尔卡的私人行程",
+      "kysy": "规划一次私人的Saariselkä之旅"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "于拉斯奢华别墅与套房，芬兰拉普兰",
+    "description": "两个小村分处山的两侧，紧邻帕拉斯-于拉斯通图里国家公园。我们推荐的公寓位于于拉斯耶尔维村，靠近缆车，适合想自己做饭的客人。",
+    "h1": "于拉斯奢华别墅与套房",
+    "h2": {
+      "sijainti": "有多靠北，以及如何抵达",
+      "valo": "于拉斯的极光与日照，逐月一览",
+      "huvilat": "于拉斯的别墅与套房",
+      "retket": "于拉斯的私人行程",
+      "kysy": "规划一次私人的Ylläs之旅"
+    }
+  },
+  "/experiences": {
+    "title": "拉普兰私人行程，极光、雪地摩托与驯鹿",
+    "description": "可预订的拉普兰私人行程，包括追逐极光、雪地摩托之旅、驯鹿之旅、参观雪村以及帝王蟹之旅，每项行程均由各自的运营方提供。",
+    "h1": "拉普兰私人行程"
+  },
+  "/midnight-sun": {
+    "title": "拉普兰午夜阳光，夏季奢华别墅",
+    "description": "罗瓦涅米从6月6日到7月7日太阳不落，越往北时间越长。看看拉普兰有哪些别墅在夏季开放，以及如何规划一次午夜阳光之旅。",
+    "h1": "拉普兰午夜阳光"
+  },
+  "/news": {
+    "title": "拉普兰高端旅行新闻",
+    "description": "芬兰拉普兰高端旅行新闻，涵盖新酒店与别墅、航班动态以及背后的企业消息。每篇报道均附来源链接，方便读者核对。",
+    "h1": "拉普兰高端旅行新闻"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora在穆奥尼奥的托拉西埃皮开业",
+    "description": "Arcora Boutique Hotel & Villas于12月14日在穆奥尼奥的托拉西埃皮开业，由家族企业Harriniva投资3300万欧元。",
+    "h1": "Arcora于12月14日在穆奥尼奥开业"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "罗瓦涅米奥勒龙瓦拉，新玻璃屋及其价格",
+    "description": "罗瓦涅米近郊的奥勒龙瓦拉（Olleronvaara）已有超过300栋住宿建筑获得建筑许可。看看不同季节里新建玻璃屋住一晚的价格，相差有多大。",
+    "h1": "罗瓦涅米近郊新添玻璃屋，临近圣诞一晚逾2,000欧元"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra，Venture Lapland入主罗瓦涅米高端旅行",
+    "description": "投资公司Venture Lapland收购了罗瓦涅米高端旅行集团Arctra的控股权，计划在该市附近新建高端住宿设施，并把服务扩展到接送、安保与礼宾。",
+    "h1": "Venture Lapland取得高端旅行集团Arctra的控股权"
+  },
+  "/privacy": {
+    "title": "隐私政策",
+    "description": "LaplandLuxuryVillas（运营方LaPeso Oy）如何处理您的数据，包括收集哪些信息、用途，以及您的私人咨询会如何处理。",
+    "h1": "隐私政策"
+  },
+  "/private-inquiry": {
+    "title": "私人咨询，拉普兰别墅与套房",
+    "description": "请告诉我们人数、日期与偏好。真人阅读您的留言后，会在一个工作日内回复建议。无需注册账户，也不需要公开个人资料。",
+    "h1": "私人咨询"
+  },
+  "/suites": {
+    "title": "拉普兰设计师套房，玻璃屋顶与极光",
+    "description": "拉普兰的套房与玻璃屋顶木屋，包括Star Arctic、Arctic TreeHouse、Kakslauttanen、Levin Iglut与Aurora Village。您直接向住宿方预订。",
+    "h1": "拉普兰设计师套房"
+  },
+  "/terms": {
+    "title": "服务条款",
+    "description": "适用于 laplandluxuryvillas.com 使用的条款。由芬兰的 LaPeso Oy 运营。访问或使用本网站，即表示您同意本条款。",
+    "h1": "服务条款"
+  },
+  "/villas": {
+    "title": "芬兰奢华别墅，玻璃屋顶木屋与套房",
+    "description": "芬兰拉普兰的私人住宿，包括玻璃屋顶极光木屋、设计师套房，以及于拉斯雪道脚下的公寓。您直接向住宿方预订。",
+    "h1": "芬兰奢华别墅"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin，罗瓦涅米玻璃屋",
+    "description": "Apukka Resort, Rovaniemi. 玻璃屋配有独立卫浴和可加热的玻璃屋顶，最多可住四人。哈士奇和驯鹿就在同一园区内。",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询罗瓦涅米的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite，罗瓦涅米",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. 林间的宽敞套房，配有私人桑拿和带壁炉的玻璃露台，步行可达圣诞老人村。",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询罗瓦涅米的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo，伊纳里玻璃屋顶木屋",
+    "description": "Aurora Village Ivalo, Inari. 位于伊瓦洛的玻璃屋顶木屋，距机场约15分钟车程，房价含早餐。木屋按两人设计，最多可住四人。",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询伊纳里的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo，萨利色尔卡玻璃屋",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. 以 kelo 古松原木建成的木屋，卧室上方是玻璃屋顶，配有私人桑拿和壁炉。",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询萨利色尔卡的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga，于拉斯公寓",
+    "description": "Lapland Hotels Saaga, Ylläs. 位于于拉斯耶尔维的独立公寓，距缆车300米，配有桑拿，房价含早餐、床品和退房清洁。",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询于拉斯的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown，莱维玻璃屋",
+    "description": "Levin Iglut, Levi. 玻璃屋位于乌茨瓦拉山坡上，距莱维村十公里，营业期为8月下旬至4月上旬。房价含早餐，园内设有餐厅Utsu。",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询莱维的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite，萨利色尔卡",
+    "description": "Star Arctic Hotel, Saariselkä. 位于卡乌尼斯佩山上的双层套房，床在阁楼的大窗旁，可住两名成人和两名儿童。",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询萨利色尔卡的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin，伊纳里玻璃屋顶木屋",
+    "description": "Wilderness Hotel Nellim, Inari. 位于伊纳里湖附近内利姆村的玻璃屋顶木屋，冬季营业期为11月下旬至4月上旬。",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "六处您抵达时即可亲自验证的细节",
+      "kysy": "咨询伊纳里的别墅",
+      "muut": "拉普兰的其他别墅与套房"
+    }
+  }
+}

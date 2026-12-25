@@ -70,9 +70,9 @@ export const AURORA_BANDS: Record<AuroraBand, {
   /** Nights in N on which the aurora is observed, as FMI states it. */
   nightsIn: [number, number];
 }> = {
-  // Kilpisjärvi and the northernmost municipalities.
+  // Kilpisjärvi only. Do not use it for Inari or Utsjoki.
   'far-north': { reference: 'Kilpisjärvi', nightsIn: [3, 4] },
-  // Sodankylä's latitude: the fell resorts and the Inari/Saariselkä belt.
+  // Sodankylä's latitude: the fell resorts and Saariselkä.
   'northern-lapland': { reference: 'Sodankylä', nightsIn: [1, 2] },
   // Oulu-Kuusamo's latitude: Rovaniemi and south.
   'southern-lapland': { reference: 'Oulu-Kuusamo', nightsIn: [1, 4] },
@@ -97,7 +97,13 @@ export interface DestinationFacts {
   municipality: string;
   /** Decimal degrees north. Determines the aurora band; also a sanity check. */
   latitude: number;
-  auroraBand: AuroraBand;
+  /**
+   * Omitted when FMI publishes no figure that fits the place. Inari has none: FMI
+   * gives 3 in 4 for Kilpisjärvi only, about 10 percentage points less for
+   * Utsjoki, and 1 in 2 for Sodankylä (read 2026-12-25). Consumers must skip
+   * the aurora figure when this is undefined, never fall back to another band.
+   */
+  auroraBand?: AuroraBand;
   airport: {
     iata: string;
     name: string;
@@ -124,9 +130,10 @@ export const DESTINATION_FACTS: Record<string, DestinationFacts> = {
       iata: 'IVL',
       name: 'Ivalo',
       distanceKm: {
-        value: 27,
-        source: 'https://www.finavia.fi/en/airports/ivalo',
-        verified: '2026-08-01',
+        // It was 27 until 2026-12-25. Finavia says 25.
+        value: 25,
+        source: 'https://www.finavia.fi/en/airports/ivalo/parking-access',
+        verified: '2026-12-25',
         note: 'Road distance Ivalo airport to Saariselkä village, about half an hour by car.',
       },
     },
@@ -146,15 +153,18 @@ export const DESTINATION_FACTS: Record<string, DestinationFacts> = {
     // 🔴 Inari is NORTH of the Arctic Circle. The luxuryvillas page claimed the
     // lowest light pollution "south of the polar circle", which is both wrong
     // and meaningless for a village at 68.9 N. Removed 2026-08-01.
-    auroraBand: 'far-north',
+    // No auroraBand: FMI gives no figure for Inari (see DestinationFacts).
+    // It was 'far-north' until 2026-12-25, which quoted Kilpisjärvi's 3 in 4.
     airport: {
       iata: 'IVL',
       name: 'Ivalo',
       distanceKm: {
-        value: 40,
-        source: 'https://www.finavia.fi/en/airports/ivalo',
-        verified: '2026-08-01',
-        note: 'Road distance Ivalo airport to Inari village, roughly 40 minutes by car.',
+        // It was 40 km and 40 minutes until 2026-12-25. The road is 50 km, and
+        // Wilderness Hotels gives about 45 minutes from the airport to Inari.
+        value: 50,
+        source: 'https://nellim.fi/',
+        verified: '2026-12-25',
+        note: 'Road distance Ivalo airport to Inari village, roughly 45 minutes by car.',
       },
     },
   },
@@ -224,14 +234,15 @@ export const DESTINATION_FACTS: Record<string, DestinationFacts> = {
       iata: 'KTT',
       name: 'Kittilä',
       distanceKm: {
-        value: 40,
-        source: 'https://www.finavia.fi/en/airports/kittila',
-        verified: '2026-08-01',
-        note: 'Road distance Kittilä airport to Äkäslompolo, about 45 minutes by car.',
+        // Äkäslompolo is 50 km (yllas.fi) and Ylläsjärvi 35 km (Finavia). It was 40.
+        value: 50,
+        source: 'https://yllas.fi/en/info/arrival/',
+        verified: '2026-12-25',
+        note: 'Road distance Kittilä airport to Äkäslompolo, about 50 minutes by car.',
       },
     },
     ski: {
-      slopes: { value: 62, source: YLLAS_SLOPES, verified: '2026-07-25' },
+      slopes: { value: 63, source: YLLAS_SLOPES, verified: '2026-12-24' },
       lifts: { value: 26, source: YLLAS_SLOPES, verified: '2026-07-25' },
       // 🔴 laplandluxuryvillas printed 250 km. The resort's own figure is ~300.
       crossCountryKm: { value: 300, source: 'https://www.yllas.fi/en/activity/cross-country-skiing/', verified: '2026-07-25', note: 'Maintained tracks, more than 30 km lit.' },

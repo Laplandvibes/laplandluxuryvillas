@@ -1,83 +1,106 @@
 [
   {
     "path": "/",
-    "fallbackTitle": "LaplandLuxuryVillas: Private Villas, Glass Igloos & Aurora Lodges",
-    "fallbackDescription": "Hand-picked luxury stays in Finnish Lapland: private wilderness villas, glass igloos and aurora lodges across Rovaniemi, Levi, Saariselkä and Inari.",
-    "appendSiteName": false,
+    "fallbackTitle": "Lapland Luxury Villas, Private Aurora Residences and Suites",
     "copyKey": "home",
     "harvestKeys": [
-      "hero",
-      "editorial"
+      "pageHero.home",
+      "midnightSunBand",
+      "inquiry"
     ]
   },
   {
     "path": "/villas",
-    "fallbackTitle": "Villas",
-    "copyKey": "villasPage"
+    "fallbackTitle": "Luxury Villas in Finland. Lapland Glass Cabins and Suites",
+    "copyKey": "villasPage",
+    "harvestKeys": [
+      "pageHero.villas"
+    ]
   },
   {
     "path": "/suites",
-    "fallbackTitle": "Suites",
+    "fallbackTitle": "Designer Suites in Lapland with a Glass Roof and Aurora Views",
     "copyKey": "suitesPage",
     "ogImage": "/og/suites.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-suites-summer.webp",
       "heroTalvi": "/images/commons/hero-suites-winter.webp",
       "line": "Glass-roof and designer suites"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.suites"
+    ]
   },
   {
     "path": "/destinations",
-    "fallbackTitle": "Destinations",
+    "fallbackTitle": "Where to Stay in Lapland. Saariselkä, Inari, Rovaniemi, Levi",
     "copyKey": "destinationsPage",
     "ogImage": "/og/destinations.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-destinations-summer.webp",
       "heroTalvi": "/images/commons/hero-destinations-winter.webp",
       "line": "Five Lapland bases, and who each suits"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.destinations",
+      "inquiry"
+    ]
   },
   {
     "path": "/experiences",
-    "fallbackTitle": "Experiences",
+    "fallbackTitle": "Private Lapland Tours. Aurora, Snowmobile and Reindeer",
     "copyKey": "experiencesPage",
     "ogImage": "/og/experiences.jpg",
     "ogCard": {
       "hero": "/images/hero-experiences-poster.webp",
       "line": "Aurora and wilderness tours you can book"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.experiences",
+      "inquiry"
+    ]
   },
   {
     "path": "/midnight-sun",
-    "fallbackTitle": "Midnight Sun",
+    "fallbackTitle": "Midnight Sun in Lapland. Luxury Villas in Summer",
     "copyKey": "midnightSunPage",
     "ogImage": "/og/midnight-sun.jpg",
     "ogCard": {
       "hero": "/images/hero-midnight-sun-tana.webp",
       "line": "Summer villas under the midnight sun"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.midnightSun"
+    ]
   },
   {
     "path": "/private-inquiry",
-    "fallbackTitle": "Private Inquiry",
+    "fallbackTitle": "Private Inquiry. Lapland Villas and Suites",
     "copyKey": "inquiryPage",
     "ogImage": "/og/private-inquiry.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-inquiry-summer.webp",
       "heroTalvi": "/images/commons/hero-inquiry-winter.webp",
       "line": "Send a private villa request"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.inquiry"
+    ]
   },
   {
     "path": "/about",
-    "fallbackTitle": "About",
+    "fallbackTitle": "About Us. LaPeso Oy, Finnish Lapland",
     "copyKey": "aboutPage",
     "ogImage": "/og/about.jpg",
     "ogCard": {
       "heroKesa": "/images/commons/hero-about-summer.webp",
       "heroTalvi": "/images/hero-about-levi-chalet.webp",
       "line": "Who picks these villas, and how we earn"
-    }
+    },
+    "harvestKeys": [
+      "pageHero.about",
+      "inquiry"
+    ]
   },
   {
     "path": "/contact",
@@ -86,14 +109,14 @@
   },
   {
     "path": "/privacy",
-    "fallbackTitle": "Privacy",
+    "fallbackTitle": "Privacy Policy",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
     ]
   },
   {
     "path": "/terms",
-    "fallbackTitle": "Terms",
+    "fallbackTitle": "Terms of Service",
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx"
     ]
@@ -111,7 +134,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "kakslauttanen-glass-igloo-suite"
-    }
+    },
+    "fallbackTitle": "Kakslauttanen Kelo-Glass Igloo, glass-roof cabin in Saariselkä"
   },
   {
     "path": "/villas/arctic-treehouse-suite",
@@ -119,7 +143,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "arctic-treehouse-suite"
-    }
+    },
+    "fallbackTitle": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi"
   },
   {
     "path": "/villas/aurora-village-glass-cabin",
@@ -127,7 +152,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "aurora-village-glass-cabin"
-    }
+    },
+    "fallbackTitle": "Aurora Village Ivalo, glass cabin in Inari"
   },
   {
     "path": "/villas/levin-iglut-golden-crown",
@@ -135,7 +161,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "levin-iglut-golden-crown"
-    }
+    },
+    "fallbackTitle": "Levin Iglut Golden Crown, glass igloo in Levi"
   },
   {
     "path": "/villas/wilderness-hotel-nellim-aurora-bubble",
@@ -143,7 +170,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "wilderness-hotel-nellim-aurora-bubble"
-    }
+    },
+    "fallbackTitle": "Wilderness Hotel Nellim Aurora Cabin, glass-roof cabin in Inari"
   },
   {
     "path": "/villas/star-arctic-suite",
@@ -151,7 +179,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "star-arctic-suite"
-    }
+    },
+    "fallbackTitle": "Star Arctic Hotel Scenic View Suite, Saariselkä"
   },
   {
     "path": "/villas/apukka-resort-aurora-cabin",
@@ -159,7 +188,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "apukka-resort-aurora-cabin"
-    }
+    },
+    "fallbackTitle": "Apukka Resort Aurora Cabin, glass igloo in Rovaniemi"
   },
   {
     "path": "/villas/lapland-hotels-saaga-apartment",
@@ -167,7 +197,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/villas.ts",
       "key": "lapland-hotels-saaga-apartment"
-    }
+    },
+    "fallbackTitle": "Lapland Hotels Saaga, apartment in Ylläs"
   },
   {
     "path": "/destinations/saariselka",
@@ -175,7 +206,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/destinations.ts",
       "key": "saariselka"
-    }
+    },
+    "fallbackTitle": "Saariselkä Luxury Villas and Suites in Finnish Lapland"
   },
   {
     "path": "/destinations/inari",
@@ -183,7 +215,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/destinations.ts",
       "key": "inari"
-    }
+    },
+    "fallbackTitle": "Inari Luxury Villas and Suites in Finnish Lapland"
   },
   {
     "path": "/destinations/rovaniemi",
@@ -191,7 +224,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/destinations.ts",
       "key": "rovaniemi"
-    }
+    },
+    "fallbackTitle": "Rovaniemi Luxury Villas and Suites in Finnish Lapland"
   },
   {
     "path": "/destinations/levi",
@@ -199,7 +233,8 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/destinations.ts",
       "key": "levi"
-    }
+    },
+    "fallbackTitle": "Levi Luxury Villas and Suites in Finnish Lapland"
   },
   {
     "path": "/destinations/yllas",
@@ -207,12 +242,13 @@
       "file": "src/lib/content.{lang}.ts",
       "baseFile": "src/lib/destinations.ts",
       "key": "yllas"
-    }
+    },
+    "fallbackTitle": "Ylläs Luxury Villas and Suites in Finnish Lapland"
   },
   {
     "path": "/news",
-    "fallbackTitle": "Lapland luxury travel news: Rovaniemi and beyond",
-    "fallbackDescription": "News on luxury travel in Finnish Lapland: new properties, capacity, flights and the companies behind them. Every story names and links its sources.",
+    "fallbackTitle": "Lapland Luxury Travel News",
+    "fallbackDescription": "News on luxury travel in Finnish Lapland. New hotels and villas, flights and the companies behind them. Every story links its sources.",
     "ogImage": "/og/news.jpg",
     "ogCard": {
       "hero": "/images/news/muonio-church-winter-1600.webp",

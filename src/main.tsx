@@ -1,6 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
+import './shared/uusiIlme/fontti.css'
+import './shared/uusiIlme/osat.css'
+import './villat.css'
 import App from './App'
 import { adoptPrerenderedHead } from './shared/seo/adoptPrerenderedHead'
 

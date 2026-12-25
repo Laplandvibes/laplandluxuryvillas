@@ -1,21 +1,9 @@
-import { Link } from 'react-router-dom'
-import { ArrowUpRight } from 'lucide-react'
-import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
+import { useLang, type Lang } from '../i18n/useLang'
+import { Kysymykset, Osio, OsionOtsikko, type Vari } from './evOsat'
 
 /**
- * Home FAQ — editorial Q&A on the onyx "members-club" surface (Cormorant
- * headings, brass accents, bone body). `a` feeds both the visible answer and the
- * FAQPage JSON-LD, so there is a single source of truth.
- *
- * Brand rules honoured: NO invented nightly prices, no fabricated statistics,
- * no banned adjectives.
- *
- * 🔴 WE ARE NOT A BOOKING AGENCY AND NOT A CONCIERGE (Vesa 2026-08-02).
- * An answer must never say we arrange, confirm, quote or hold anything. We
- * read an enquiry and reply with a suggestion; a property's OWN services may
- * be described as the property's. Rates live on the property's booking page.
- * `a` also feeds the FAQPage JSON-LD, so a wrong answer here goes to Google
- * as structured data.
+ * Etusivun kysymykset. Sama teksti on sivulla ja hakukoneille (FAQPage, pages/Home.tsx). Emme ota varauksia emmekä maksuja, joten vastaus ei
+ * koskaan lupaa, että järjestämme, vahvistamme tai pidämme jotain (Vesa 2.8.2026).
  */
 export interface VillaFaq {
   q: string
@@ -348,97 +336,27 @@ export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
   ],
 }
 
-// Contextual links under the FAQ — the natural next step after reading the
-// answers (premium_design_standard: FAQ/big blocks get contextual links).
-const FAQ_LINKS: Record<Lang, { prompt: string; collection: string; inquiry: string }> = {
-  en: { prompt: 'Did not find your answer?', collection: 'See the villas', inquiry: 'Ask for suggestions' },
-  fi: { prompt: 'Etkö löytänyt vastausta?', collection: 'Katso huvilat', inquiry: 'Pyydä ehdotus' },
-  de: { prompt: 'Keine Antwort gefunden?', collection: 'Zu den Villen', inquiry: 'Vorschläge anfragen' },
-  ja: { prompt: '答えが見つかりませんでしたか？', collection: 'ヴィラを見る', inquiry: '提案を頼む' },
-  es: { prompt: '¿No ha encontrado la respuesta?', collection: 'Ver las villas', inquiry: 'Pedir sugerencias' },
-  'pt-BR': { prompt: 'Não encontrou a resposta?', collection: 'Ver as vilas', inquiry: 'Pedir sugestões' },
-  'zh-CN': { prompt: '没有找到答案？', collection: '查看别墅', inquiry: '请求推荐' },
-  ko: { prompt: '답을 찾지 못하셨나요?', collection: '빌라 보기', inquiry: '추천 요청' },
-  fr: { prompt: 'Vous n’avez pas trouvé la réponse ?', collection: 'Voir les villas', inquiry: 'Demander des suggestions' },
-  it: { prompt: 'Non ha trovato la risposta?', collection: 'Vedi le ville', inquiry: 'Chiedi una proposta' },
-  nl: { prompt: 'Geen antwoord gevonden?', collection: "Bekijk de villa's", inquiry: 'Vraag om suggesties' },
-  sv: { prompt: 'Hittade du inte svaret?', collection: 'Se villorna', inquiry: 'Be om förslag' },
+const OTSIKKO: Record<Lang, string> = {
+  en: 'Questions before you stay',
+  fi: 'Kysymyksiä ennen oleskelua',
+  de: 'Fragen vor Ihrem Aufenthalt',
+  ja: 'ご滞在前のよくある質問',
+  es: 'Preguntas antes de su estancia',
+  'pt-BR': 'Perguntas antes da sua estadia',
+  'zh-CN': '入住前的常见问题',
+  ko: '머무시기 전 자주 묻는 질문',
+  fr: 'Questions avant votre séjour',
+  it: 'Domande prima del soggiorno',
+  nl: 'Vragen voor uw verblijf',
+  sv: 'Frågor inför din vistelse',
 }
 
-const HEADINGS: Record<Lang, { eyebrow: string; h2: string }> = {
-  en: { eyebrow: 'Good to know', h2: 'Questions before you stay' },
-  fi: { eyebrow: 'Hyvä tietää', h2: 'Kysymyksiä ennen oleskelua' },
-  de: { eyebrow: 'Gut zu wissen', h2: 'Fragen vor Ihrem Aufenthalt' },
-  ja: { eyebrow: '知っておきたいこと', h2: 'ご滞在前のよくある質問' },
-  es: { eyebrow: 'Bueno saberlo', h2: 'Preguntas antes de su estancia' },
-  'pt-BR': { eyebrow: 'Bom saber', h2: 'Perguntas antes da sua estadia' },
-  'zh-CN': { eyebrow: '了解一下', h2: '入住前的常见问题' },
-  ko: { eyebrow: '알아두면 좋아요', h2: '머무시기 전 자주 묻는 질문' },
-  fr: { eyebrow: 'Bon à savoir', h2: 'Questions avant votre séjour' },
-  it: { eyebrow: 'Utile da sapere', h2: 'Domande prima del soggiorno' },
-  nl: { eyebrow: 'Goed om te weten', h2: 'Vragen voor uw verblijf' },
-  sv: { eyebrow: 'Bra att veta', h2: 'Frågor inför din vistelse' },
-}
-
-export default function FAQ() {
+export default function FAQ({ yla, ala }: { yla: Vari; ala: Vari }) {
   const lang = useLang()
-  const to = useLocalePath()
-  const list = VILLA_FAQ_BY_LANG[lang]
-  const h = HEADINGS[lang]
-  const links = FAQ_LINKS[lang]
-
   return (
-    <section className="bg-[color:var(--color-onyx)] py-14 sm:py-20 md:py-32 border-y border-[color:var(--color-mist)]/60">
-      <div className="mx-auto max-w-3xl px-5 sm:px-7">
-        <div className="text-center max-w-2xl mx-auto mb-14">
-          <span className="eyebrow">{h.eyebrow}</span>
-          <h2 className="mt-5 font-heading text-4xl md:text-5xl text-[color:var(--color-snow)] leading-[1.1]">
-            {h.h2}
-          </h2>
-        </div>
-
-        <div className="divide-y divide-[color:var(--color-mist)]/60">
-          {list.map((faq, i) => (
-            <details key={i} className="group py-6">
-              <summary className="cursor-pointer list-none flex items-start justify-between gap-5">
-                <h3 className="font-heading text-2xl md:text-[1.7rem] text-[color:var(--color-snow)] leading-snug">
-                  {faq.q}
-                </h3>
-                <span
-                  className="mt-1 shrink-0 text-[color:var(--color-brass)] text-xl leading-none transition-transform duration-300 group-open:rotate-45"
-                  aria-hidden="true"
-                >
-                  +
-                </span>
-              </summary>
-              <p className="mt-4 text-[color:var(--color-bone)]/75 text-[15px] sm:text-base leading-relaxed font-body">
-                {faq.a}
-              </p>
-            </details>
-          ))}
-        </div>
-
-        {/* Contextual links — the natural next step after the answers. */}
-        <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-x-8 gap-y-4 text-center">
-          <span className="text-[color:var(--color-bone)]/75 text-sm font-body">{links.prompt}</span>
-          <div className="flex flex-wrap items-center justify-center gap-x-7 gap-y-3">
-            <Link
-              to={to('/villas')}
-              className="lv-tap inline-flex items-center gap-1.5 text-[color:var(--color-brass)] hover:text-[color:var(--color-brass-bright)] text-[12px] tracking-[0.18em] uppercase font-body group"
-            >
-              {links.collection}
-              <ArrowUpRight size={13} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </Link>
-            <Link
-              to={to('/private-inquiry')}
-              className="lv-tap inline-flex items-center gap-1.5 text-[color:var(--color-brass)] hover:text-[color:var(--color-brass-bright)] text-[12px] tracking-[0.18em] uppercase font-body group"
-            >
-              {links.inquiry}
-              <ArrowUpRight size={13} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-            </Link>
-          </div>
-        </div>
-      </div>
-    </section>
+    <Osio yla={yla} ala={ala}>
+      <OsionOtsikko otsikko={OTSIKKO[lang]} />
+      <Kysymykset items={VILLA_FAQ_BY_LANG[lang]} />
+    </Osio>
   )
 }

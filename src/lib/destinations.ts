@@ -5,42 +5,18 @@ import { seasonal } from './season'
 export interface Destination {
   slug: string
   name: string
-  /** Editorial framing — the angle for our high-end audience, not a tourist board line. */
   position: string
-  /** 2 paragraphs — what makes this destination land for a luxury guest. */
   copy: [string, string]
-  /** 4 highlights, each one a specific verifiable thing. */
+  /** Tarkistettavia asioita kohteesta. */
   highlights: string[]
-  /** Nearest airport with private-charter capability. */
   arrival: string
   /**
-   * What the aurora is actually like HERE — horizon, light pollution, the shape
-   * of the sky. Never a frequency number.
-   *
-   * 🔴 Until 2026-08-01 every entry ended in an invented statistic ("~200 /
-   * ~220 / ~150 / ~180 clear-sky aurora nights per season"), written at launch
-   * with no source and translated into eleven more languages. The phrasing also
-   * conflated two different things: how often the aurora is ACTIVE, which the
-   * Finnish Meteorological Institute does publish, and how often the sky is
-   * CLEAR, which it does not publish per village.
-   *
-   * The frequency claim now comes from `shared/destinations/facts.ts`, which
-   * quotes FMI's own scale for its own reference points and places each
-   * destination in the band its latitude sits in. This field says the part that
-   * is genuinely local and checkable.
+   * Millainen taivas juuri täällä on. Kuinka usein revontulia näkyy, tulee verkoston rekisteristä (shared/destinations/facts.ts), jossa sillä
+   * on Ilmatieteen laitoksen lähde. Omaa lukua ei kirjoiteta tähän.
    */
   auroraNote: string
-  /** Image placeholder gradient (fallback when image unavailable). */
-  imageGradient: string
-  /** Local 4:5 portrait WebP. */
-  /** Resolved for the visitor's season at call time (see `seasonal`). */
+  /** Kauden mukainen kuva. Talvi 1.10.–30.4., kesä 1.5.–30.9. Lähteet ovat tiedostossa src/data/photoCredits.ts. */
   image?: string
-  /**
-   * Real photographs per season (Vesa 19.9.2026: "niihin varmaan löytyisi aidot
-   * tunnelmalliset kuvat?"). Winter 1 Oct to 30 Apr, summer 1 May to 30 Sep.
-   * Receipts in src/data/photoCredits.ts; the AI renders they replace are
-   * archived under _reissu-2026-07/_ai-originals-backup/.
-   */
   imageWinter?: string
   imageSummer?: string
 }
@@ -62,7 +38,6 @@ export const DESTINATIONS: Destination[] = [
     ],
     arrival: 'Ivalo airport (IVL) is 25 kilometres away. The drive takes about half an hour.',
     auroraNote: 'At the latitude of Sodankylä the aurora shows on average every second dark and clear night. From the top of a fell you see far to the north. Walk away from the village lights and you will see more.',
-    imageGradient: 'linear-gradient(135deg, #0F1F3A 0%, #1A2F4F 50%, #0A1628 100%)',
     imageWinter: '/images/destinations/saariselka-winter.webp',
     imageSummer: '/images/destinations/saariselka-summer.webp',
   },
@@ -82,7 +57,6 @@ export const DESTINATIONS: Destination[] = [
     ],
     arrival: 'Ivalo airport (IVL) is 50 kilometres from Inari village. The drive takes about 45 minutes.',
     auroraNote: 'The further north you go, the more often the aurora shows. Inari lies between Sodankylä and Utsjoki. Out on the lake ice you see a wide sky without trees, but ask first if the ice is safe.',
-    imageGradient: 'linear-gradient(135deg, #0E1B2E 0%, #1B2A45 50%, #0B1424 100%)',
     imageWinter: '/images/destinations/inari-winter.webp',
     imageSummer: '/images/destinations/inari-summer.webp',
   },
@@ -101,7 +75,6 @@ export const DESTINATIONS: Destination[] = [
     ],
     arrival: 'Rovaniemi airport (RVN) is about ten kilometres from the centre. The drive takes 10 to 15 minutes.',
     auroraNote: 'Rovaniemi is our southernmost destination, so the aurora shows less often than in Inari. The city lights also get in the way. Stay out in the forest or join a guided trip in the evening.',
-    imageGradient: 'linear-gradient(135deg, #1A1A28 0%, #25243C 50%, #10101C 100%)',
     imageWinter: '/images/destinations/rovaniemi-winter.webp',
     imageSummer: '/images/destinations/rovaniemi-summer.webp',
   },
@@ -121,7 +94,6 @@ export const DESTINATIONS: Destination[] = [
     ],
     arrival: 'Kittilä airport (KTT) is 15 kilometres away. The drive takes about 20 minutes.',
     auroraNote: 'The lights of the village and the slopes get in the way of the aurora. Go a few kilometres out in the evening or stay outside the village. At the latitude of Sodankylä the aurora shows on average every second dark and clear night.',
-    imageGradient: 'linear-gradient(135deg, #1F1A2E 0%, #2A2240 50%, #14101F 100%)',
     imageWinter: '/images/destinations/levi-winter.webp',
     imageSummer: '/images/destinations/levi-summer.webp',
   },
@@ -141,7 +113,6 @@ export const DESTINATIONS: Destination[] = [
     ],
     arrival: 'Ylläsjärvi is 35 kilometres from Kittilä airport (KTT) and Äkäslompolo 50 kilometres. The drive to Äkäslompolo takes about 50 minutes.',
     auroraNote: 'The villages are small, so darkness is never far away. Walk out along a track or to the lakeshore when the sky is clear. At the latitude of Sodankylä the aurora shows on average every second dark and clear night.',
-    imageGradient: 'linear-gradient(135deg, #1A2A1F 0%, #243A2E 50%, #0F1A14 100%)',
     imageWinter: '/images/destinations/yllas-winter.webp',
     imageSummer: '/images/destinations/yllas-summer.webp',
   },

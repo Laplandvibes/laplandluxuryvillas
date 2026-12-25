@@ -1,31 +1,9 @@
 import { useLang, type Lang } from '../i18n/useLang'
 
-// ─────────────────────────────────────────────────────────────────────────────
-// InquiryPrivacy — what happens to a private inquiry.
-//
-// Vesa 2026-08-01: "onko tietosuoja ja käyttöehdot translatettu aidosti että
-// soveltuu myös asiakkaille ketkä haluavat privaten?"
-//
-// The translations were genuine — all 12 locales are native prose in the shared
-// Legal components. The gap was the other half of the question, and it was
-// real: the words for this funnel and `private@laplandvibes.com` appeared ZERO
-// times in Privacy, Terms and Cookie policy combined, while
-// `functions/api/inquiry.ts` accepts a name, an email address, dates, party
-// size, budget band and a free-text message and forwards them to a Supabase
-// Edge Function. A site whose whole promise is discretion was not telling
-// anyone what happens to the most sensitive thing it collects.
-//
-// 🔴 THIS IS SITE-SPECIFIC ON PURPOSE, NOT PART OF shared/Legal.
-// The enquiry funnel is this site's own feature; the shared components cover
-// processing every LV site does. Putting it in shared/ would push a paragraph
-// about a form that does not exist onto 26 other sites, and shared/Legal edits
-// need a monorepo commit plus a sync into every vendored copy. One site, one
-// blast radius.
-//
-// Keep this in step with `functions/api/inquiry.ts`. If the field list or the
-// processor changes, this text is wrong until it is changed too.
-// ─────────────────────────────────────────────────────────────────────────────
-
+/**
+ * Mitä kyselylomakkeen tiedoille tapahtuu. Tämä on vain tämän sivuston oma kohta (Vesa 1.8.2026), siksi se ei ole yhteisessä osassa
+ * src/shared/Legal. Pidä teksti samana kuin functions/api/inquiry.ts ja lomake: jos kentät tai käsittelijä muuttuvat, tämä muuttuu samalla.
+ */
 interface Block {
   heading: string
   /** What we ask for, verbatim from the form's own fields. */
@@ -126,23 +104,15 @@ const COPY: Record<Lang, Block> = {
 }
 
 export default function InquiryPrivacy() {
-  const lang = useLang()
-  const c = COPY[lang] ?? COPY.en
-
+  const c = COPY[useLang()]
   return (
-    <section className="bg-[color:var(--color-deep-night)] pb-16 md:pb-24">
-      <div className="mx-auto max-w-3xl px-5 sm:px-7">
-        <div className="card-onyx p-7 sm:p-9">
-          <h2 className="font-heading text-2xl sm:text-3xl text-[color:var(--color-snow)] leading-tight mb-5">
-            {c.heading}
-          </h2>
-          <div className="space-y-4 text-[color:var(--color-bone)]/85 font-body text-sm sm:text-base leading-relaxed">
-            <p>{c.collected}</p>
-            <p>{c.route}</p>
-            <p>{c.basis}</p>
-            <p>{c.rights}</p>
-          </div>
-        </div>
+    <section className="mt-10">
+      <h2>{c.heading}</h2>
+      <div className="space-y-4">
+        <p>{c.collected}</p>
+        <p>{c.route}</p>
+        <p>{c.basis}</p>
+        <p>{c.rights}</p>
       </div>
     </section>
   )

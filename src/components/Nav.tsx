@@ -1,283 +1,147 @@
-import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
-import { useEffect, useState } from 'react'
-import { Menu, X} from 'lucide-react'
-import Logo from './Logo'
+import { useEffect, useState, type CSSProperties } from 'react'
+import { createPortal } from 'react-dom'
+import { Link, useLocation } from 'react-router-dom'
+import { Menu, X } from 'lucide-react'
 import EcosystemMenu from '../shared/EcosystemMenu'
-import { useLang, useLocalePath, type Lang } from '../i18n/useLang'
-
-// Logolinkin ruudunlukijanimi, verkoston yhteinen sanasto (gate:a11y-nimet 24.10.2026).
-const HOME_LABEL: Record<string, string> = {
-  en: 'LaplandLuxuryVillas home',
-  fi: 'LaplandLuxuryVillas, etusivu',
-  sv: 'LaplandLuxuryVillas, startsida',
-  de: 'LaplandLuxuryVillas, Startseite',
-  es: 'LaplandLuxuryVillas, página de inicio',
-  fr: 'LaplandLuxuryVillas, page d’accueil',
-  it: 'LaplandLuxuryVillas, pagina iniziale',
-  nl: 'LaplandLuxuryVillas, startpagina',
-  'pt-BR': 'LaplandLuxuryVillas, página inicial',
-  ja: 'LaplandLuxuryVillas ホーム',
-  ko: 'LaplandLuxuryVillas 홈',
-  'zh-CN': 'LaplandLuxuryVillas 首页',
-}
-
-const LANG_PREFIX: Record<Lang, string> = {
-  en: '', fi: 'fi', de: 'de', ja: 'ja',
-  es: 'es', 'pt-BR': 'br', 'zh-CN': 'cn',
-  ko: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv',
-}
-import { COPY } from '../locales/copy'
 import LanguageSwitcher from '../i18n/LanguageSwitcher'
+import { useLang, useLocalePath } from '../i18n/useLang'
+import { COPY } from '../locales/copy'
+import '../shared/uusiIlme/ylapalkki.css'
+import './ylaosa.css'
 
-const LANG_OPTIONS: { code: Lang; label: string; native: string }[] = [
-  { code: 'en', label: 'EN', native: 'English' },
-  { code: 'fi', label: 'FI', native: 'Suomi' },
-  { code: 'de', label: 'DE', native: 'Deutsch' },
-  { code: 'ja', label: 'JA', native: '日本語' },
-  { code: 'es', label: 'ES', native: 'Español' },
-  { code: 'pt-BR', label: 'BR', native: 'Português' },
-  { code: 'zh-CN', label: 'CN', native: '中文' },
-  { code: 'ko', label: 'KR', native: '한국어' },
-  { code: 'fr', label: 'FR', native: 'Français' },
-  { code: 'it', label: 'IT', native: 'Italiano' },
-  { code: 'nl', label: 'NL', native: 'Nederlands' },
-  { code: 'sv', label: 'SV', native: 'Svenska' },
-]
+/* Valkoinen yläpalkki ja sininen vasen pää kuten koko verkostossa. Sanamerkki on virallinen tiedosto (Shared/brandi/sivustot/tummalle).
+   Leveys em-yksikköinä on laskettu niin, että kirjaimet ovat yhtä korkeita kuin muiden sivustojen merkeissä. Puhelimella ja tabletilla
+   koko tulee vapaasta tilasta (index.css LV-NAV-SANAMERKKI). */
+const SANAMERKKI_SUHDE = 6.9
+const WM_STYLE = { '--lv-wm-k': SANAMERKKI_SUHDE } as CSSProperties
 
-/**
- * Uutisosion nimi navissa. Osion omat käännökset (src/news/i18n/*.json) ladataan laiskasti
- * vasta osiossa, joten yhden sanan taulukko on tässä.
- */
-const NEWS_LABEL: Record<string, string> = {
+/** Uutisosion nimi. Osion omat tekstit (src/news/i18n) ladataan vasta osiossa. */
+export const NEWS_LABEL: Record<string, string> = {
   en: 'News', fi: 'Uutiset', de: 'Nachrichten', ja: 'ニュース', es: 'Noticias', 'pt-BR': 'Notícias',
   'zh-CN': '新闻', ko: '뉴스', fr: 'Actualités', it: 'Notizie', nl: 'Nieuws', sv: 'Nyheter',
 }
 
+/** Sama sivu loppukauttaviivasta riippumatta. */
+const sama = (a: string, b: string) => a.replace(/\/+$/, '') === b.replace(/\/+$/, '')
+
 export default function Nav() {
-  const [open, setOpen] = useState(false)
-  const [scrolled, setScrolled] = useState(false)
-  // LV-VALIKKO-VAAKA (8.10.2026): Escape sulkee mobiilivalikon.
-  useEffect(() => {
-    if (!open) return
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false) }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [open])
+  const [vieritetty, setVieritetty] = useState(false)
+  const [auki, setAuki] = useState(false)
+  const { pathname } = useLocation()
   const lang = useLang()
   const to = useLocalePath()
-  const location = useLocation()
-  const navigate = useNavigate()
   const c = COPY[lang]
 
-
-  const NAV_LINKS = [
-    { to: to('/villas'), label: c.nav.villas },
-    { to: to('/suites'), label: c.nav.suites },
-    { to: to('/destinations'), label: c.nav.destinations },
-    { to: to('/experiences'), label: c.nav.experiences },
-    { to: to('/midnight-sun'), label: c.nav.midnightSun },
-    { to: to('/about'), label: c.nav.about },
-    { to: to('/news'), label: NEWS_LABEL[lang] ?? NEWS_LABEL.en },
+  const linkit = [
+    { to: to('/villas'), nimi: c.nav.villas },
+    { to: to('/suites'), nimi: c.nav.suites },
+    { to: to('/destinations'), nimi: c.nav.destinations },
+    { to: to('/experiences'), nimi: c.nav.experiences },
+    { to: to('/midnight-sun'), nimi: c.nav.midnightSun },
+    { to: to('/news'), nimi: NEWS_LABEL[lang] },
   ]
+  const muut = [
+    { to: to('/about'), nimi: c.nav.about },
+    { to: to('/contact'), nimi: c.contactPage.eyebrow },
+  ]
+  /** Kohteen, huvilan ja uutisen sivulla korostuu niiden oma luettelo. */
+  const nyt = (osoite: string) => sama(pathname, osoite) || pathname.startsWith(osoite)
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8)
+    const onScroll = () => setVieritetty(window.scrollY > 50)
     window.addEventListener('scroll', onScroll, { passive: true })
-    onScroll()
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  useEffect(() => { setAuki(false) }, [pathname])
+
+  // Avoin valikko: sivu ei vieri sen alla, ja Escape sulkee sen.
   useEffect(() => {
-    if (!open) return
+    if (!auki) return
+    const ennen = document.body.style.overflow
     document.body.style.overflow = 'hidden'
-    return () => {
-      document.body.style.overflow = ''
-    }
-  }, [open])
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setAuki(false) }
+    document.addEventListener('keydown', onKey)
+    return () => { document.body.style.overflow = ennen; document.removeEventListener('keydown', onKey) }
+  }, [auki])
 
-  // Collapse mobile menu on navigation
-  useEffect(() => {
-    setOpen(false)
-  }, [location.pathname])
-
-  const switchTo = (target: Lang) => {
-    if (typeof window !== 'undefined' && window.localStorage) {
-      window.localStorage.setItem('lv_locale_choice', target)
-    }
-    const path = location.pathname
-    let bare = path
-    if (path === '/fi' || path.startsWith('/fi/')) bare = path.replace(/^\/fi/, '') || '/'
-    else if (path === '/de' || path.startsWith('/de/')) bare = path.replace(/^\/de/, '') || '/'
-    else if (path === '/ja' || path.startsWith('/ja/')) bare = path.replace(/^\/ja/, '') || '/'
-    else if (path === '/es' || path.startsWith('/es/')) bare = path.replace(/^\/es/, '') || '/'
-    else if (path === '/br' || path.startsWith('/br/')) bare = path.replace(/^\/br/, '') || '/'
-    else if (path === '/cn' || path.startsWith('/cn/')) bare = path.replace(/^\/cn/, '') || '/'
-    else if (path === '/kr' || path.startsWith('/kr/')) bare = path.replace(/^\/kr/, '') || '/'
-    else if (path === '/fr' || path.startsWith('/fr/')) bare = path.replace(/^\/fr/, '') || '/'
-    else if (path === '/it' || path.startsWith('/it/')) bare = path.replace(/^\/it/, '') || '/'
-    else if (path === '/nl' || path.startsWith('/nl/')) bare = path.replace(/^\/nl/, '') || '/'
-    else if (path === '/sv' || path.startsWith('/sv/')) bare = path.replace(/^\/sv/, '') || '/'
-    const prefix = LANG_PREFIX[target]
-    if (!prefix) {
-      navigate(bare)
-    } else {
-      navigate(bare === '/' ? `/${prefix}` : `/${prefix}${bare}`)
-    }
-  }
-
-  const langButton = (target: Lang, label: string) => (
-    <button
-      key={target}
-      type="button"
-      onClick={() => switchTo(target)}
-      className={`inline-flex items-center text-[11px] tracking-[0.22em] uppercase font-body transition-colors px-1.5 py-2.5 ${
-        lang === target
-          ? 'text-[color:var(--color-brass)]'
-          : 'text-[color:var(--color-bone)]/85 hover:text-[color:var(--color-brass)]'
-      }`}
-      aria-current={lang === target ? 'true' : undefined}
+  const rivi = (l: { to: string; nimi: string }) => (
+    <Link
+      key={l.to}
+      to={l.to}
+      aria-current={sama(pathname, l.to) ? 'page' : undefined}
+      className={`flex min-h-[52px] items-center border-l-[3px] py-2.5 pl-[13px] pr-4 font-body text-[17px] font-semibold text-[#0F172A] no-underline ${nyt(l.to) ? 'border-[#DB2777] bg-[#EAF2FB]' : 'border-transparent'}`}
     >
-      {label}
-    </button>
+      {l.nimi}
+    </Link>
   )
 
   return (
-    <header
-      className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled || open
-          ? 'bg-[color:var(--color-deep-night)]/95 backdrop-blur-md border-b border-[color:var(--color-mist)]/60'
-          : 'bg-gradient-to-b from-[color:var(--color-deep-night)]/80 via-[color:var(--color-deep-night)]/30 to-transparent'
-      }`}
-    >
-      <nav className="lv-navrivi mx-auto max-w-screen-2xl px-3 min-[360px]:px-4 sm:px-7 lg:px-10 xl:px-8 h-16 md:h-20 xl:h-16 flex items-center justify-between gap-2 min-[360px]:gap-3 sm:gap-4">
-        {/* 🔴 This group used to be `shrink-0`. With the wordmark at 212px on a
-            375px screen the row's min-content came to ~400px, and the last item
-            in the bar — the menu button — was pushed off the right edge. A fixed
-            bar contributes nothing to document.scrollWidth, so there was no
-            horizontal scroll to reveal it: on an iPhone SE the site simply had no
-            menu. The group now yields space, and the wordmark clips rather than
-            evicting the button. (Measured with _navprobe.mjs at 375/390.) */}
-        <div className="lv-navvasen flex items-center gap-1.5 min-[360px]:gap-2 sm:gap-5 min-w-0">
-          <EcosystemMenu lang={lang} currentDomain="laplandluxuryvillas.com" />
-          {/* 🔴 A logo click must ALWAYS land at the top of the front page
-              (Vesa 2026-09-20: "kun painan sivun logoa se ei vie etusivulle ja
-              scrollaa etusivun yläosaan, se puuttuu"). `ScrollToTop` in App.tsx
-              listens to `pathname`, so it never fires when you are already ON
-              the front page — measured live that day: from /fi/villas/ the
-              click scrolled to 0, from /fi/ at scrollY 3000 it did nothing at
-              all. React Router renders the same route and no effect runs.
-              🔴 He also reports the same on a sibling site, so check every
-              site's Nav for this pattern, not just this one. */}
+    <header className={`yp${vieritetty ? ' yp--vieritetty' : ''} fixed inset-x-0 top-0 z-50`}>
+      <div className="lv-navrivi mx-auto flex h-16 max-w-screen-2xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
+        <div className="lv-navvasen flex min-w-0 items-center gap-2 sm:gap-5">
+          <EcosystemMenu lang={lang} currentDomain="laplandluxuryvillas.com" variant="light" />
           <div className="lv-wm-paikka">
+            {/* Logo vie aina etusivun alkuun, myös etusivulta (Vesa 20.9.2026). */}
             <Link
               to={to('/')}
-              onClick={() => {
-                if (window.location.pathname.replace(/\/$/, '') === to('/').replace(/\/$/, '')) {
-                  window.scrollTo({ top: 0, behavior: 'smooth' })
-                }
-              }}
-              className="min-w-0 shrink overflow-hidden inline-flex items-center min-h-11"
-              aria-label={HOME_LABEL[lang] ?? HOME_LABEL.en}
+              onClick={() => { if (sama(pathname, to('/'))) window.scrollTo({ top: 0, behavior: 'smooth' }) }}
+              className="flex min-h-11 shrink-0 items-center xl:mr-2"
             >
-              <Logo nav />
+              <span translate="no" className="notranslate lv-wm inline-block text-3xl leading-none" data-lv-sanamerkki="" style={WM_STYLE}>
+                <img src="/brand/laplandluxuryvillas-tummalle.svg" alt="" width={1710} height={143} draggable={false} style={{ width: `${SANAMERKKI_SUHDE}em`, maxWidth: 'none', height: 'auto', display: 'inline-block', verticalAlign: 'middle' }} />
+                <span className="sr-only">#LAPLANDLUXURYVILLAS</span>
+              </span>
             </Link>
           </div>
         </div>
 
-        <ul className="hidden min-[1360px]:flex items-center gap-3">
-          {NAV_LINKS.map((l) => (
-            <li key={l.to}>
-              <NavLink
-                to={l.to}
-                end
-                className={({ isActive }) =>
-                  // 🔴 The link's CLICK TARGET is its box, not its letters. The
-                  // `navi` gate measured 16 px tall links here on 20.9.2026 —
-                  // the height of 12 px capitals with no vertical padding — in
-                  // all twelve languages at 1440 and 2000 px. 12 px of padding
-                  // makes the target 40 px without moving a single pixel of
-                  // type: the bar is a flex row and the letters stay centred.
-                  `inline-flex items-center whitespace-nowrap py-3 text-sm font-body transition-colors ${
-                    isActive
-                      ? 'text-[color:var(--color-brass)]'
-                      : 'text-[color:var(--color-bone)] drop-shadow-[0_1px_6px_rgba(0,0,0,0.65)] hover:text-[color:var(--color-brass)]'
-                  }`
-                }
-              >
-                {l.label}
-              </NavLink>
-            </li>
+        <nav className="hidden items-center gap-0.5 xl:flex">
+          {linkit.map((l) => (
+            <Link
+              key={l.to}
+              to={l.to}
+              aria-current={sama(pathname, l.to) ? 'page' : undefined}
+              className={`inline-flex min-h-9 items-center whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium no-underline transition-colors yp-linkki${nyt(l.to) ? ' yp-nyt' : ''}`}
+            >
+              {l.nimi}
+            </Link>
           ))}
-        </ul>
-
-        <div className="hidden min-[1360px]:flex items-center gap-3">
-          <div className="relative border-l border-[color:var(--color-mist)]/60 pl-4">
-            <LanguageSwitcher tone={'dark'} />
-          </div>
-          <Link
-            to={to('/private-inquiry')}
-            className="inline-flex items-center gap-2 whitespace-nowrap border border-[color:var(--color-brass)]/70 text-[color:var(--color-brass)] px-4 py-2.5 text-sm font-body hover:bg-[color:var(--color-brass)] hover:text-[color:var(--color-deep-night)] transition-all"
-          >
+          <div className="ml-1.5 mr-2"><LanguageSwitcher tone="light" /></div>
+          <Link to={to('/private-inquiry')} className="shrink-0 whitespace-nowrap rounded-full bg-[#DB2777] px-5 py-2 text-sm font-semibold text-white no-underline transition-all duration-200 hover:bg-[#BE185D]">
             {c.nav.privateInquiry}
           </Link>
-        </div>
+        </nav>
 
-        <div className="min-[1360px]:hidden flex items-center gap-1 min-[360px]:gap-2 shrink-0">
-          <LanguageSwitcher tone={'dark'} />
+        <div className="flex shrink-0 items-center gap-2 xl:hidden">
+          <LanguageSwitcher tone="light" />
           <button
             type="button"
-            aria-label={open ? c.nav.closeMenu : c.nav.openMenu}
-            aria-expanded={open}
-            onClick={() => setOpen((v) => !v)}
-            className="inline-flex items-center justify-center w-11 h-11 -mr-2 text-[color:var(--color-bone)] hover:text-[color:var(--color-brass)]"
+            className="yp-nappi flex h-11 w-11 shrink-0 items-center justify-center rounded-full transition-colors"
+            onClick={() => setAuki((v) => !v)}
+            aria-label={auki ? c.nav.closeMenu : c.nav.openMenu}
+            aria-expanded={auki}
           >
-            {open ? <X size={22} /> : <Menu size={22} />}
+            {auki ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
-      </nav>
+      </div>
 
-      {/* LV-VALIKKO-VAAKA (8.10.2026): laatikko oli navin sisällä ilman korkeusrajaa, joten vaakapuhelimessa
-          4/8 linkkiä jäi ruudun ulkopuolelle. Nyt enintään näkyvän ruudun korkuinen (rivi md:ssä 80 px) ja
-          vierittyvä, ≥ 640 px linkit palstoina; z-[45] verkostovalikon vihjeen (z 40) yli. */}
-      {open && (
-        <div className="min-[1360px]:hidden bg-[color:var(--color-deep-night)] border-t border-[color:var(--color-mist)]/60 max-h-[calc(100vh_-_5rem)] supports-[height:100dvh]:max-h-[calc(100dvh_-_5rem)] overflow-y-auto overscroll-contain relative z-[45]">
-          <ul className="px-5 sm:px-7 py-6 sm:py-4 space-y-1 sm:space-y-0 sm:grid sm:grid-cols-2 md:grid-cols-3 sm:gap-x-6 sm:content-start">
-            {NAV_LINKS.map((l) => (
-              <li key={l.to}>
-                <NavLink
-                  to={l.to}
-                  onClick={() => setOpen(false)}
-                  className={({ isActive }) =>
-                    `block py-3 text-base font-body border-b border-[color:var(--color-mist)]/40 ${
-                      isActive
-                        ? 'text-[color:var(--color-brass)]'
-                        : 'text-[color:var(--color-bone)]/85 hover:text-[color:var(--color-brass)]'
-                    }`
-                  }
-                >
-                  {l.label}
-                </NavLink>
-              </li>
-            ))}
-            <li className="pt-4 flex items-center justify-center gap-2 flex-wrap border-b border-[color:var(--color-mist)]/40 pb-4 sm:col-span-full">
-              {LANG_OPTIONS.map((l, i) => (
-                <span key={l.code} className="flex items-center gap-2">
-                  {i > 0 && <span className="text-[color:var(--color-bone)]/25 text-[11px]">·</span>}
-                  {langButton(l.code, l.label)}
-                </span>
-              ))}
-            </li>
-            <li className="pt-5 sm:col-span-full">
-              <Link
-                to={to('/private-inquiry')}
-                onClick={() => setOpen(false)}
-                className="block w-full text-center border border-[color:var(--color-brass)] text-[color:var(--color-brass)] px-5 py-4 text-sm font-body hover:bg-[color:var(--color-brass)] hover:text-[color:var(--color-deep-night)] transition-all"
-              >
+      {auki && createPortal(
+        <>
+          <button type="button" aria-label={c.nav.closeMenu} onClick={() => setAuki(false)} className="fixed inset-x-0 bottom-0 top-[67px] z-[45] hidden bg-[#002F6C]/40 md:block xl:hidden" />
+          <nav className="yp-peite fixed inset-x-0 bottom-0 top-[67px] z-[45] overflow-y-auto overscroll-contain pb-10 md:left-auto md:w-[400px] md:border-l md:border-[#B4C7DD] xl:hidden">
+            <div className="p-4">
+              <Link to={to('/private-inquiry')} className="flex min-h-14 items-center justify-center rounded-full bg-[#DB2777] px-4 text-center font-body text-[17px] font-bold text-white no-underline">
                 {c.nav.privateInquiry}
               </Link>
-            </li>
-          </ul>
-        </div>
+            </div>
+            {linkit.map(rivi)}
+            <div className="mx-4 my-3 h-px bg-[#D5E2F0]" />
+            {muut.map(rivi)}
+          </nav>
+        </>,
+        document.body,
       )}
     </header>
   )

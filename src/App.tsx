@@ -1,12 +1,13 @@
-import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Navigate, useLocation, useNavigationType } from 'react-router-dom'
 import { AppPromoNudge } from './components/AppPromo'
-import React, { useEffect, useReducer, lazy, Suspense } from 'react'
+import React, { useEffect, useLayoutEffect, useReducer, lazy, Suspense } from 'react'
+import OsioonVieritys from './shared/OsioonVieritys'
 import { COPY, loadCopy } from './locales/copy'
 import { isOverlayLoaded, loadOverlays } from './lib/villaI18n'
 import Nav from './components/Nav'
 import Footer from './components/Footer'
-import Evastelippu from './shared/evasteet/Evastelippu';
-import { EVASTEET } from './evasteasetukset';
+import Evastelippu from './shared/evasteet/Evastelippu'
+import { EVASTEET } from './evasteasetukset'
 import NewsletterPopup from './components/NewsletterPopup'
 import { trackPageView, initScrollDepth, initOutboundTracking } from './lib/analytics'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
@@ -29,18 +30,37 @@ const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'))
 const Terms = lazy(() => import('./pages/Terms'))
 const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const NotFound = lazy(() => import('./pages/NotFound'))
+/** Vierityskohta historian kohdan mukaan: takaisin-nappi vie samaan huvilaan, josta lukija lähti. */
+const KOHDAT = new Map<string, number>()
+
+/** Uusi sivu alkaa alusta. Osoitteen #osioon vie OsioonVieritys. Huvilan valinta muuttaa vain osoitteen loppua, eikä se vieritä sivua. */
 function ScrollToTop() {
-  const { pathname, hash } = useLocation()
+  const { pathname, hash, key } = useLocation()
+  const tyyppi = useNavigationType()
+
+  useLayoutEffect(() => {
+    const talleta = () => { KOHDAT.set(key, window.scrollY) }
+    if (tyyppi === 'REPLACE') talleta() // huvilan valinta vaihtaa osoitteen, mutta kohta sivulla on sama
+    window.addEventListener('scroll', talleta, { passive: true })
+    return () => window.removeEventListener('scroll', talleta)
+  }, [key, tyyppi])
+
   useEffect(() => {
-    if (hash) {
-      const el = document.getElementById(hash.slice(1))
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
-        return
-      }
-    }
-    window.scrollTo(0, 0)
     trackPageView(pathname)
+    if (hash) return
+    const kohta = tyyppi === 'POP' ? KOHDAT.get(key) : 0
+    if (kohta === undefined) return // sivun ensimmäinen lataus, jonka kohdan selain palauttaa itse
+    let ajastin = 0
+    let kerta = 0
+    const vie = () => {
+      window.scrollTo(0, kohta)
+      // Kortit piirtyvät vasta latauksen jälkeen, joten kohtaan yritetään hetki uudelleen.
+      if (kohta > 0 && Math.abs(window.scrollY - kohta) > 2 && kerta++ < 20) ajastin = window.setTimeout(vie, 60)
+    }
+    vie()
+    return () => window.clearTimeout(ajastin)
+    // Vain sivun vaihto vierittää: `key` ja `tyyppi` luetaan sen hetken arvoina.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname, hash])
   return null
 }
@@ -159,22 +179,19 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <OsioonVieritys />
       <AnalyticsBootstrap />
       <AffiliateLinkWarmup />
       <LocaleAutoRedirect />
       <LocaleSync />
       <CopyGate>
       <Nav />
-      <div className="min-h-screen flex flex-col">
-        <div className="flex-1">
-          <LocalizedRoutes />
-        </div>
-        <Footer />
-      </div>
+      <LocalizedRoutes />
+      <Footer />
       </CopyGate>
       <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
-    <AppPromoNudge />
+      <AppPromoNudge />
     </BrowserRouter>
   )
 }

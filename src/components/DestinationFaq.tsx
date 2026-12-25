@@ -1,30 +1,11 @@
 import { destinationFacts, AURORA_BANDS, type DestinationFacts } from '../shared/destinations/facts'
 import { factText } from '../shared/destinations/factsI18n'
-import { useLang, type Lang } from '../i18n/useLang'
+import type { Lang } from '../i18n/useLang'
 
-// ─────────────────────────────────────────────────────────────────────────────
-// DestinationFaq — the questions a reader actually arrives with, answered from
-// the verified facts registry rather than from new prose.
-//
-// Why generated and not written: every answer here is a restatement of a number
-// in `shared/destinations/facts.ts`, which carries its own source URL and read
-// date. Hand-writing five answers per destination in twelve languages would
-// have produced sixty places for a number to drift out of step with the
-// registry — which is the exact failure this whole 2026-08-01 pass was cleaning
-// up ("43 lifts", "250 km", "~220 aurora nights"). Generated answers cannot
-// drift: change the registry and every locale follows.
-//
-// 🔴 THE PLACE NAME NEVER SITS INSIDE A SENTENCE. Every question is
-// "<Place>: <question>". Finnish would need Inarissa / Levillä / Ylläksellä and
-// German in Inari / auf Levi; a template with the name mid-sentence produces
-// broken grammar in half the locales, and that is precisely the appositive bug
-// Vesa flagged in the destination copy earlier the same day. The colon form is
-// correct in all twelve and reads as a heading, not as a mistake.
-//
-// The same array feeds the visible list and the FAQPage JSON-LD, so the two can
-// never disagree.
-// ─────────────────────────────────────────────────────────────────────────────
-
+/**
+ * Kohteen kysymykset. Vastaukset tehdään tarkistetuista luvuista (shared/destinations/facts.ts), joten ne eivät voi vanheta erikseen.
+ * Kysymyksessä ei ole paikan nimeä, koska koko sivu kertoo siitä. Sama luettelo menee sivulle ja hakukoneille (FAQPage).
+ */
 interface T {
   heading: string
   qArrive: string
@@ -226,49 +207,26 @@ const L: Record<Lang, T> = {
 
 export interface FaqItem { q: string; a: string }
 
-/** The Q&A for one destination, built from the registry. Exported so the page
- *  can put the identical text into FAQPage JSON-LD. */
 export function destinationFaqItems(slug: string, lang: Lang): FaqItem[] {
   const f: DestinationFacts | undefined = destinationFacts(slug)
   if (!f) return []
   const t = L[lang] ?? L.en
   // Inarille Ilmatieteen laitos ei anna omaa lukua, joten kysymys jää silloin pois.
   const band = f.auroraBand ? AURORA_BANDS[f.auroraBand] : undefined
-  const p = f.name
   const items: FaqItem[] = [
-    { q: `${p}: ${t.qArrive}`, a: t.aArrive(f.airport.name, f.airport.iata, f.airport.distanceKm.value, factText(f.airport.distanceKm.note, lang) ?? '') },
-    ...(band ? [{ q: `${p}: ${t.qAurora}`, a: t.aAurora(band.nightsIn[0], band.nightsIn[1], band.reference) }] : []),
+    { q: t.qArrive, a: t.aArrive(f.airport.name, f.airport.iata, f.airport.distanceKm.value, factText(f.airport.distanceKm.note, lang) ?? '') },
+    ...(band ? [{ q: t.qAurora, a: t.aAurora(band.nightsIn[0], band.nightsIn[1], band.reference) }] : []),
     {
-      q: `${p}: ${t.qWhen}`,
+      q: t.qWhen,
       a: [t.aWhenAurora, f.ski ? t.aWhenSki : '', t.aWhenSummer].filter(Boolean).join(' '),
     },
   ]
-  if (f.ski) items.push({ q: `${p}: ${t.qSki}`, a: t.aSki(f.ski.slopes.value, f.ski.lifts.value) })
-  if (f.nationalPark) items.push({ q: `${p}: ${t.qPark}`, a: t.aPark(factText(f.nationalPark.name, lang) ?? f.nationalPark.name) })
+  if (f.ski) items.push({ q: t.qSki, a: t.aSki(f.ski.slopes.value, f.ski.lifts.value) })
+  if (f.nationalPark) items.push({ q: t.qPark, a: t.aPark(factText(f.nationalPark.name, lang) ?? f.nationalPark.name) })
   return items
 }
 
-export default function DestinationFaq({ slug }: { slug: string }) {
-  const lang = useLang()
-  const items = destinationFaqItems(slug, lang)
-  if (!items.length) return null
-  const t = L[lang] ?? L.en
+/** Ilmatieteen laitoksen luku yhdestä paikasta lauseena, vertailutaulukon alle. */
+export const auroraVastaus = (a: number, b: number, paikka: string, lang: Lang): string => L[lang].aAurora(a, b, paikka)
 
-  return (
-    <section className="bg-[color:var(--color-deep-night)] py-16 md:py-24">
-      <div className="mx-auto max-w-3xl px-5 sm:px-7">
-        <h2 className="font-heading text-3xl md:text-4xl text-[color:var(--color-snow)] leading-[1.1] mb-10 text-center lg:text-left">
-          {t.heading}
-        </h2>
-        <dl className="space-y-7">
-          {items.map((it) => (
-            <div key={it.q} className="border-b border-[color:var(--color-mist)]/40 pb-7 last:border-0">
-              <dt className="font-heading text-xl text-[color:var(--color-brass)] leading-tight mb-2.5">{it.q}</dt>
-              <dd className="text-[color:var(--color-bone)]/85 font-body text-sm sm:text-base leading-relaxed">{it.a}</dd>
-            </div>
-          ))}
-        </dl>
-      </div>
-    </section>
-  )
-}
+export const ukkOtsikko = (lang: Lang): string => L[lang].heading

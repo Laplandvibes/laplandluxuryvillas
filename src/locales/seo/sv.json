@@ -1,0 +1,222 @@
+{
+  "/": {
+    "title": "Lyxvillor i Lappland, privata boenden under norrskenet",
+    "description": "Privata villor och sviter i Lappland. Stugor med glastak, designsviter under norrskenet och en lägenhet i Ylläs. Du bokar direkt hos boendet.",
+    "h1": "Lyxvillor i Lappland"
+  },
+  "/about": {
+    "title": "Om oss. LaPeso Oy i finska Lappland",
+    "description": "En kort lista med villor och sviter i Lappland. Den drivs från finska Lappland av LaPeso Oy, en del av LaplandVibes-nätverket.",
+    "h1": "Vilka vi är och vad vi inte gör"
+  },
+  "/contact": {
+    "title": "Kontakta oss",
+    "description": "Skriv till private@laplandvibes.com. Webbplatsen drivs av LaPeso Oy från finska Lappland. Kontakt för press och samarbeten finns nedan.",
+    "h1": "Kontakta oss"
+  },
+  "/cookie-policy": {
+    "title": "Cookiepolicy",
+    "description": "Cookieanvändning på laplandluxuryvillas.com. Analys nekad som standard tills du samtycker via bannern med finska flaggan. Drivs av LaPeso Oy.",
+    "h1": "Cookiepolicy"
+  },
+  "/destinations": {
+    "title": "Var ska man bo i Lappland. Saariselkä, Inari, Rovaniemi, Levi",
+    "description": "Saariselkä, Inari, Rovaniemi, Levi och Ylläs jämförda för en lyxresa. Hur ofta norrskenet syns, hur du tar dig dit och vilka villor som finns på varje plats.",
+    "h1": "Var ska man bo i Lappland"
+  },
+  "/destinations/inari": {
+    "title": "Inari, lyxvillor och sviter i finska Lappland",
+    "description": "Vårt nordligaste resmål. Stugorna med glastak på vår lista finns i Ivalo och i byn Nellim. Här finns också Enare träsk, samisk kultur och en mörk vinterhimmel.",
+    "h1": "Inari, lyxvillor och sviter",
+    "h2": {
+      "sijainti": "Hur långt norrut, och hur du kommer hit",
+      "valo": "Norrsken och dagsljus i Inari, månad för månad",
+      "huvilat": "Villor och sviter i Inari",
+      "retket": "Privata turer i Inari",
+      "kysy": "Planera en privat resa till Inari"
+    }
+  },
+  "/destinations/levi": {
+    "title": "Levi, lyxvillor och sviter i finska Lappland",
+    "description": "I Levi ligger backarna, restaurangerna och hotellen i samma by. Glasigloorna på vår lista finns på sluttningen av Utsuvaara, tio kilometer bort.",
+    "h1": "Levi, lyxvillor och sviter",
+    "h2": {
+      "sijainti": "Hur långt norrut, och hur du kommer hit",
+      "valo": "Norrsken och dagsljus i Levi, månad för månad",
+      "huvilat": "Villor och sviter i Levi",
+      "retket": "Privata turer i Levi",
+      "kysy": "Planera en privat resa till Levi"
+    }
+  },
+  "/destinations/rovaniemi": {
+    "title": "Rovaniemi, lyxvillor och sviter i finska Lappland",
+    "description": "Lapplands huvudstad, dit det är lätt att flyga. Sviter och glasigloor i skogen utanför stan. Från flygplatsen till centrum kör man på 10–15 minuter.",
+    "h1": "Rovaniemi, lyxvillor och sviter",
+    "h2": {
+      "sijainti": "Hur långt norrut, och hur du kommer hit",
+      "valo": "Norrsken och dagsljus i Rovaniemi, månad för månad",
+      "huvilat": "Villor och sviter i Rovaniemi",
+      "retket": "Privata turer i Rovaniemi",
+      "kysy": "Planera en privat resa till Rovaniemi"
+    }
+  },
+  "/destinations/saariselka": {
+    "title": "Saariselkä, lyxvillor och sviter i finska Lappland",
+    "description": "Sviter och stugor med glastak i Saariselkä, intill Urho Kekkonens nationalpark. Star Arctic ligger på fjället Kaunispää och Kakslauttanen söder om byn.",
+    "h1": "Saariselkä, lyxvillor och sviter",
+    "h2": {
+      "sijainti": "Hur långt norrut, och hur du kommer hit",
+      "valo": "Norrsken och dagsljus i Saariselkä, månad för månad",
+      "huvilat": "Villor och sviter i Saariselkä",
+      "retket": "Privata turer i Saariselkä",
+      "kysy": "Planera en privat resa till Saariselkä"
+    }
+  },
+  "/destinations/yllas": {
+    "title": "Ylläs, lyxvillor och sviter i finska Lappland",
+    "description": "Två små byar på var sin sida om fjället, intill Pallas-Yllästunturi nationalpark. Lägenheten på vår lista ligger i Ylläsjärvi, nära gondolliften.",
+    "h1": "Ylläs, lyxvillor och sviter",
+    "h2": {
+      "sijainti": "Hur långt norrut, och hur du kommer hit",
+      "valo": "Norrsken och dagsljus i Ylläs, månad för månad",
+      "huvilat": "Villor och sviter i Ylläs",
+      "retket": "Privata turer i Ylläs",
+      "kysy": "Planera en privat resa till Ylläs"
+    }
+  },
+  "/experiences": {
+    "title": "Privata turer i Lappland. Norrsken, snöskoter och renar",
+    "description": "Boka en privat tur i Lappland. Välj mellan norrskensjakt, skoter- och rensafari, en snöby och kungskrabbsafari. Varje tur drivs av sin egen arrangör.",
+    "h1": "Privata turer i Lappland"
+  },
+  "/midnight-sun": {
+    "title": "Midnattssol i Lappland. Lyxvillor på sommaren",
+    "description": "I Rovaniemi går solen inte ner mellan 6 juni och 7 juli, och längre norrut varar det ännu längre. Se vilka villor i Lappland som har öppet på sommaren.",
+    "h1": "Midnattssol i Lappland"
+  },
+  "/news": {
+    "title": "Nyheter om lyxresor i Lappland",
+    "description": "Nyheter om lyxresor i finska Lappland. Nya hotell och villor, flyg och företagen bakom. Varje artikel länkar till sina källor.",
+    "h1": "Nyheter om lyxresor i Lappland"
+  },
+  "/news/arcora-torassieppi-muonio-opening": {
+    "title": "Arcora öppnade i Torassieppi i Muonio",
+    "description": "Arcora Boutique Hotel & Villas öppnade i Torassieppi i Muonio den 14 december, en investering på 33 miljoner euro av familjeföretaget Harriniva.",
+    "h1": "Arcora öppnade i Muonio 14 december"
+  },
+  "/news/olleronvaara-rovaniemi-glass-igloos": {
+    "title": "Olleronvaara, Rovaniemi. Nya glasigloor och deras priser",
+    "description": "I Olleronvaara nära Rovaniemi har bygglov beviljats för mer än 300 boendebyggnader. Så mycket varierar priset för en natt i de nya glasigloorna.",
+    "h1": "Nya glasigloor vid Rovaniemi. En natt före jul över 2 000 euro"
+  },
+  "/news/venture-lapland-arctra-majority": {
+    "title": "Arctra. Venture Lapland blir huvudägare i Rovaniemi",
+    "description": "Investmentbolaget Venture Lapland har köpt majoriteten i lyxresekoncernen Arctra i Rovaniemi och planerar att bygga mer kapacitet nära staden.",
+    "h1": "Venture Lapland tar majoriteten i lyxresekoncernen Arctra"
+  },
+  "/privacy": {
+    "title": "Integritetspolicy",
+    "description": "Så hanterar LaplandLuxuryVillas (LaPeso Oy) dina uppgifter. Vad vi samlar in, vad det används till och vad som händer med din förfrågan.",
+    "h1": "Integritetspolicy"
+  },
+  "/private-inquiry": {
+    "title": "Privat förfrågan. Villor och sviter i Lappland",
+    "description": "Berätta hur många ni är, vilka datum som passar och vad ni önskar. En människa läser och svarar med förslag inom en arbetsdag. Inget konto behövs.",
+    "h1": "Privat förfrågan"
+  },
+  "/suites": {
+    "title": "Designsviter i Lappland. Glastak och norrsken",
+    "description": "Sviter och stugor med glastak i Lappland. Star Arctic, Arctic TreeHouse, Kakslauttanen, Levin Iglut och Aurora Village. Du bokar direkt hos boendet.",
+    "h1": "Designsviter i Lappland"
+  },
+  "/terms": {
+    "title": "Användarvillkor",
+    "description": "Villkor för användning av laplandluxuryvillas.com. Drivs av LaPeso Oy i Finland.",
+    "h1": "Användarvillkor"
+  },
+  "/villas": {
+    "title": "Lyxvillor i Finland. Sviter och stugor med glastak",
+    "description": "Privata boenden i finska Lappland, från stugor med glastak till designsviter och en lägenhet vid foten av Ylläs backar.",
+    "h1": "Lyxvillor i Finland"
+  },
+  "/villas/apukka-resort-aurora-cabin": {
+    "title": "Apukka Resort Aurora Cabin, glasigloo i Rovaniemi",
+    "description": "Apukka Resort, Rovaniemi. En glasigloo med eget badrum och uppvärmt glastak. Huskyhundar och renar finns på samma område.",
+    "h1": "Apukka Aurora Cabin",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Rovaniemi",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/arctic-treehouse-suite": {
+    "title": "Arctic TreeHouse Hotel ArcticScene Executive Suite, Rovaniemi",
+    "description": "Arctic TreeHouse Hotel, Rovaniemi. En rymlig svit i skogen med egen bastu och en inglasad terrass med öppen spis. Det är gångavstånd till Jultomtens by.",
+    "h1": "ArcticScene Executive Suite",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Rovaniemi",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/aurora-village-glass-cabin": {
+    "title": "Aurora Village Ivalo, stuga med glastak i Inari",
+    "description": "Aurora Village Ivalo, Inari. En stuga med glastak i Ivalo, cirka 15 minuter med bil från flygplatsen. Frukost ingår i priset.",
+    "h1": "Aurora Village Glass Cabin",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Inari",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/kakslauttanen-glass-igloo-suite": {
+    "title": "Kakslauttanen Kelo-Glass Igloo, glasigloo i Saariselkä",
+    "description": "Kakslauttanen Arctic Resort, Saariselkä. En stuga av kelotimmer med glastak över sovrummet, egen bastu och öppen spis.",
+    "h1": "Kakslauttanen Kelo-Glass Igloo",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Saariselkä",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/lapland-hotels-saaga-apartment": {
+    "title": "Lapland Hotels Saaga, lägenhet i Ylläs",
+    "description": "Lapland Hotels Saaga, Ylläs. En egen lägenhet i Ylläsjärvi, 300 meter från gondolliften. Lägenheten har bastu, och frukost ingår i priset.",
+    "h1": "Saaga Holiday Apartment",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Ylläs",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/levin-iglut-golden-crown": {
+    "title": "Levin Iglut Golden Crown, glasigloo i Levi",
+    "description": "Levin Iglut, Levi. Glasigloor på sluttningen av Utsuvaara, tio kilometer från byn Levi. Öppet från slutet av augusti till början av april.",
+    "h1": "Levin Iglut Golden Crown",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Levi",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/star-arctic-suite": {
+    "title": "Star Arctic Hotel Scenic View Suite, Saariselkä",
+    "description": "Star Arctic Hotel, Saariselkä. En svit i två plan på fjället Kaunispää för två vuxna och två barn. Sängen står på loftet vid ett stort fönster.",
+    "h1": "Star Arctic Scenic View Suite",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Saariselkä",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  },
+  "/villas/wilderness-hotel-nellim-aurora-bubble": {
+    "title": "Wilderness Hotel Nellim Aurora Cabin, stuga med glastak",
+    "description": "Wilderness Hotel Nellim, Inari. En stuga med glastak i byn Nellim nära Enare träsk. Vintersäsongen pågår från slutet av november till början av april.",
+    "h1": "Nellim Aurora Cabin",
+    "h2": {
+      "tiedot": "Sex saker du kan verifiera vid ankomst",
+      "kysy": "Fråga om villor i Inari",
+      "muut": "Fler villor och sviter i Lappland"
+    }
+  }
+}

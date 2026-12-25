@@ -1,12 +1,10 @@
 import type { Villa } from './villas';
 import type { Destination } from './destinations';
-import type { Experience } from './experiences';
 
 type VillaOv = Partial<Pick<Villa, 'tagline' | 'copy' | 'signature'>>;
 type DestOv = Partial<Pick<Destination, 'position' | 'copy' | 'highlights' | 'arrival' | 'auroraNote'>>;
-type ExpOv = Partial<Pick<Experience, 'hook' | 'copy' | 'available'>>;
 
-const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; experiences: Record<string, ExpOv> } = {
+const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, DestOv>; } = {
   villas: {
     'kakslauttanen-glass-igloo-suite': {
       tagline: '켈로 소나무 통나무로 지은 캐빈으로 침실 위가 유리 지붕입니다. 전용 사우나와 벽난로도 있습니다.',
@@ -204,8 +202,6 @@ const overlay: { villas: Record<string, VillaOv>; destinations: Record<string, D
       arrival: '키틸래 공항(KTT)에서 윌래스야르비까지는 35킬로미터, 애캐슬롬폴로까지는 50킬로미터입니다. 애캐슬롬폴로까지 차로 약 50분 걸립니다.',
       auroraNote: '마을이 작아 가까운 곳에 어둠이 있습니다. 하늘이 맑으면 스키 코스 옆이나 호숫가까지 걸어 보세요. 소단퀼래 위도에서는 어둡고 맑은 밤이면 평균 이틀에 한 번꼴로 오로라가 나타납니다.',
     },
-  },
-  experiences: {
   },
 };
 

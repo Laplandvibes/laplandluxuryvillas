@@ -26,11 +26,10 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DIR = 'dist/assets';
-// Nykyinen koko ~107 kt. Raja on 15 % alle sen, mutta selvasti yli
-// alaskannatun buildin (~60 kt), jotta normaali vaihtelu ei laukaise tata.
-const MIN_BYTES = 90_000;
+// Uuden ilmeen koko on noin 90–140 kt. Raja on selvästi yli vajaan rakennuksen.
+const MIN_BYTES = 75_000;
 // Luokat jotka tulevat VAIN taman sivuston src/:sta -- ei shared/:sta.
-const REQUIRED = ['border-y', 'gap-12', 'grid-cols-4'];
+const REQUIRED = ['lx-hero', 'lx-paneeli', 'lx-ukk', 'lx-huvila', 'ev-kortti-sisus', 'lx-palstat'];
 
 const files = readdirSync(DIR).filter((f) => /^index-.*\.css$/.test(f));
 if (files.length !== 1) {

@@ -1,32 +1,26 @@
 /**
- * Uutisosion SIVUSTOSOVITIN — laplandluxuryvillas.com.
+ * Uutisosion sivustosovitin, laplandluxuryvillas.com. Tietomalli, kortit, artikkelipohja ja portti ovat samat kuin laplandskiresorts.comissa
+ * ja laplandvibes.comin artikkeleissa (sääntö 106). Vain tämä tiedosto, embeds.tsx ja i18n/ tuntevat sivuston.
  *
- * Osio on kopioitu laplandflights.fi:n mallista laplandnaturen kautta (24.9.2026).
- * Tietomalli, rekisteri, kortit, runko ja portti ovat tavu tavulta samat; vain tämä
- * tiedosto, news.css ja embeds.tsx tuntevat sivuston.
- *
- * Tämä on verkoston DOKUMENTOITU VARIANTTI: Cormorant Garamond -otsikot, DM Sans
- * leipäteksti, deep-night/onyx pohja ja **messinki `#C9A46B` pinkin sijaan**. Osiossa
- * ei ole pinkkiä lainkaan — ei linkeissä, ei korostuksissa (CLAUDE.md: agentti vaihtoi
- * kerran tämän sivuston messingin pinkiksi ja se peruttiin 16.8.2026).
- *
- * Erot malliin, kaikki sivuston omasta rakenteesta:
- *  1. Navi ja alatunniste tulevat App.tsx:stä ⇒ NewsChrome kääriytyy vain juureensa.
- *  2. Otsikot ja metat sivuston omalla <SEO>-komponentilla, joka on komponentti eikä
- *     hookki ⇒ useNewsHead palauttaa ReactNoden.
- *  3. Murupolun JSON-LD:tä EI latota tässä: esirenderöijä kirjoittaa sen jokaiselle
- *     reitille (mitattu laplandnaturessa livenä 24.9. — oma lohko tuotti kaksi).
- *  4. Ei mainosruudukkoa jutun alle.
+ *  1. Yläpalkki ja alaosa tulevat App.tsx:stä, joten NewsChrome on vain sivun runko (.lx, tumma pohja) ja osion juuri (.nw).
+ *  2. Otsikko, kuvaus, kanoninen osoite ja hreflang sivuston omalla <SEO>-osalla. Otsikko ja kuvaus tulevat tiedostosta locales/seo/<kieli>.json.
+ *  3. Murupolun JSON-LD:n ja jakokuvan kirjoittaa esirenderöinti (scripts/_prerender_routes.mjs, routes.json), ei tämä.
  */
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import SEO from '../components/SEO'
+import Newsletter from '../components/Newsletter'
+import Page from '../components/Page'
 import { useLang, useLocalePath } from '../i18n/useLang'
 import { COPY } from '../locales/copy'
+import SiteNotFound from '../pages/NotFound'
 import type { NewsBlock, NewsMeta } from './types'
 import { ScaleFigure } from './embeds'
 import { renderFactsEmbed } from './factsEmbeds'
 import './news.css'
+import './lisat.css'
+import './mitat.css'
+import { renderKuvaEmbed } from './kuvaEmbed'
 import { renderActionEmbed } from './actionEmbed'
 
 export const SITE = {
@@ -34,10 +28,12 @@ export const SITE = {
   origin: 'https://laplandluxuryvillas.com',
   /** Osion polku ilman kieliprefiksiä. Sama arvo scripts/news-prerender.mjs:ssä. */
   path: '/news',
+  /** Osion etusivun lopun linkki (i18n index.allRoutes): kaikki huvilat. */
+  allRoutesPath: '/villas',
 } as const
 
-/** Sivuston omat sivut jutun perään — sama linkkijoukko kuin navissa. */
-function MorePages({ current }: { current: string }) {
+/** Sivuston omat sivut jutun jälkeen, samat nimet kuin yläpalkissa. */
+function MorePages() {
   const lang = useLang()
   const to = useLocalePath()
   const c = COPY[lang].nav
@@ -47,11 +43,11 @@ function MorePages({ current }: { current: string }) {
     { href: '/destinations', label: c.destinations },
     { href: '/experiences', label: c.experiences },
     { href: '/midnight-sun', label: c.midnightSun },
-    { href: '/about', label: c.about },
-  ].filter((i) => !current.startsWith(i.href))
+    { href: '/private-inquiry', label: c.privateInquiry },
+  ]
   return (
     <nav className="nw-morepages" aria-label={SITE.name}>
-      <div className="wrap">
+      <div className="nw-wrap">
         <ul>
           {items.map((i) => (
             <li key={i.href}><Link to={to(i.href)}>{i.label}</Link></li>
@@ -62,12 +58,15 @@ function MorePages({ current }: { current: string }) {
   )
 }
 
-export function NewsChrome({ current, children }: { current: string; children: ReactNode }) {
+export function NewsChrome({ children }: { current: string; children: ReactNode }) {
   return (
-    <div className="nw">
-      {children}
-      <MorePages current={current} />
-    </div>
+    <Page>
+      <div className="nw">
+        {children}
+        <MorePages />
+      </div>
+      <Newsletter />
+    </Page>
   )
 }
 
@@ -91,15 +90,14 @@ export function useNewsHead(m: {
 }
 
 export function renderEmbed(block: Extract<NewsBlock, { t: 'embed' }>, meta: NewsMeta): ReactNode {
-  // Toimintanappi (actionEmbed.tsx, 26.11.2026) ensin: type 'action'.
   const action = renderActionEmbed(block, meta)
   if (action) return action
-  // Tietokortit (facts/bars) ensin; sivuston oma mitta-asteikko (embeds.tsx) ennallaan.
+  const kuva = renderKuvaEmbed(block, meta)
+  if (kuva) return kuva
   const facts = renderFactsEmbed(block, meta)
   if (facts) return facts
   const cfg = meta.embeds?.[block.id]
-  if (!cfg) return null
-  if (cfg.type === 'scale') return <ScaleFigure config={cfg} block={block} />
+  if (cfg?.type === 'scale') return <ScaleFigure config={cfg} block={block} />
   return null
 }
 
@@ -109,11 +107,5 @@ export function NewsAds(_: { meta: NewsMeta }) {
 }
 
 export function NotFoundPage() {
-  return (
-    <div className="nw">
-      <header className="nw-head">
-        <div className="wrap"><h1 className="nw-h1">404</h1></div>
-      </header>
-    </div>
-  )
+  return <SiteNotFound />
 }

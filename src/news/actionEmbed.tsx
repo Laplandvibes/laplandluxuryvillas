@@ -30,6 +30,8 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
+import { otsikko } from './otsikko';
+import { sidoTeksti } from './sido';
 import type { NewsBlock, NewsMeta } from './types';
 import { discoverCarsUrl } from '../lib/discoverCars';
 
@@ -128,8 +130,8 @@ function ActionCard({ block, cfg }: { block: Extract<NewsBlock, { t: 'embed' }>;
   return (
     <aside className="nw-act" aria-label={eyebrow ?? label}>
       {eyebrow && <p className="nw-act-eyebrow">{eyebrow}</p>}
-      {block.title && <h3 className="nw-act-title">{glue(block.title)}</h3>}
-      {block.text && <p className="nw-act-text">{glue(block.text)}</p>}
+      {block.title && <h3 className="nw-act-title">{otsikko(glue(block.title), lang)}</h3>}
+      {block.text && <p className="nw-act-text">{sidoTeksti(glue(block.text))}</p>}
       <div className="nw-act-row">
         <ActionLink href={cfg.href} className="nw-act-btn">
           <span>{label}</span>

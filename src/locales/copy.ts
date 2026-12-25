@@ -1,6 +1,7 @@
 import type { Lang } from '../i18n/useLang'
 import type { SiteCopy } from './types'
 import en from './copy.en'
+import { lataaSeo } from './seo'
 
 export type { SiteCopy } from './types'
 
@@ -25,7 +26,8 @@ export const COPY = { en } as Record<Lang, SiteCopy>
 
 export function loadCopy(lang: Lang): Promise<void> {
   if (COPY[lang]) return Promise.resolve()
-  return loaders[lang]().then((m) => {
+  // Otsikot, kuvaukset ja H1:t (locales/seo/<kieli>.json) ensin: sivu näytetään vasta, kun molemmat ovat valmiina.
+  return Promise.all([loaders[lang](), lataaSeo(lang)]).then(([m]) => {
     COPY[lang] = m.default
   })
 }

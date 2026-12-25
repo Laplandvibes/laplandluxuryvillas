@@ -3,10 +3,12 @@ import type { ReactNode } from 'react';
 import { useEffect } from 'react';
 import { dedupeHeadLinks } from '../shared/seo/dedupeHeadLinks';
 import { useLang, type Lang } from '../i18n/useLang';
+import { useSeoTeksti } from '../locales/seo';
 
 interface SEOProps {
-  title: string;
-  description: string;
+  /** Tarvitaan vain sivulla, jolla ei ole riviä tiedostossa locales/seo/<kieli>.json. */
+  title?: string;
+  description?: string;
   path?: string;
   canonical?: string;
   canonicalPath?: string;
@@ -91,8 +93,8 @@ function dropBreadcrumbs(ld: unknown): unknown {
 }
 
 export default function SEO({
-  title,
-  description,
+  title: sivunOma,
+  description: sivunKuvaus,
   path,
   canonical,
   canonicalPath,
@@ -103,6 +105,10 @@ export default function SEO({
 }: SEOProps): ReactNode {
   const lang = useLang();
   const bcp47 = BCP47[lang];
+  // Otsikko ja kuvaus tulevat samasta tiedostosta kuin esirenderöidyssä HTML:ssä (scripts/seo-meta.mjs).
+  const seo = useSeoTeksti();
+  const title = seo?.title ?? sivunOma ?? SITE_NAME;
+  const description = seo?.description ?? sivunKuvaus ?? '';
   // No brand suffix in the title (Vesa 2026-09-22): Google prints the site name and
   // domain above every result, so " | LaplandLuxuryVillas" only repeated them and spent
   // characters of the ~60 the result shows. Static HTML and hydration agree.
@@ -169,8 +175,4 @@ export default function SEO({
       )}
     </>
   );
-}
-
-export function useSEO(_: SEOProps): void {
-  /* no-op */
 }

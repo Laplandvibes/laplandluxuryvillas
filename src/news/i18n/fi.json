@@ -2,8 +2,8 @@
   "section": "Lapin uutiset",
   "nav": "Uutiset",
   "index": {
-    "seoTitle": "Lapin luksusmatkailun uutiset: Rovaniemi ja Lappi",
-    "description": "Uutisia Suomen Lapin luksusmatkailusta: uudet kohteet, kapasiteetti, lennot ja yhtiöt niiden takana. Jokainen juttu nimeää ja linkittää lähteensä.",
+    "seoTitle": "Lapin luksusmatkailun uutiset",
+    "description": "Uutisia Lapin luksusmatkailusta. Uudet hotellit ja huvilat, lennot ja yritykset niiden takana. Jokaisessa jutussa on linkit lähteisiin.",
     "h1": "Lapin luksusmatkailun uutiset",
     "lead": "Mitä Lapin matkailun yläpäässä rakennetaan, ostetaan ja varataan. Jutut kirjoitetaan alkuperäisistä tiedotteista, ja jokainen lähde on nimetty ja linkitetty.",
     "aboutTitle": "Näin teemme uutiset",
@@ -24,6 +24,10 @@
     "photo": "Kuva",
     "latest": "Uusimmat Lapin uutiset",
     "allNews": "Kaikki uutiset",
-    "moreNews": "Lisää uutisia"
+    "moreNews": "Lisää uutisia",
+    "readTime": "Lukuaika",
+    "minShort": "min",
+    "writtenIn": "Kirjoitettu Suomessa",
+    "cropped": "rajattu"
   }
 }

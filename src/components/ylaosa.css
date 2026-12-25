@@ -1,0 +1,19 @@
+/* Yläpalkin ja alaosan fontti, linkit ja sanamerkin koko, samat kuin laplandskiresorts.comissa. */
+.yp,.yp-peite,.lvf,.lvuk,:root .lv-eco-panel{--font-body:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+.yp,.yp-peite{font-family:var(--font-body);font-weight:450}
+.yp .lv-wm{line-height:1}
+.yp .yp-linkki{min-height:44px;color:#14325C;font-weight:600;background:none}
+.yp .yp-linkki:hover{color:#002F6C;background:#EAF2FB}
+.yp .yp-linkki.yp-nyt{color:#002F6C;border-radius:0;box-shadow:inset 0 -3px 0 #DB2777}
+.yp .lv-eco-btn{font-family:var(--font-body)!important;font-size:12px!important;font-weight:700;letter-spacing:.06em!important}
+.yp .lv-eco-btn .lv-eco-lbl{transform:none!important}
+@media(min-width:1280px){.yp .lv-wm.lv-wm{font-size:30px!important}}
+@media(min-width:1440px){.yp .lv-wm.lv-wm{font-size:36px!important}}
+@media(min-width:1720px){.yp .lv-wm.lv-wm{font-size:40px!important}}
+.lvf{--lvf-reuna:16px;--lvf-max:1472px;font-family:var(--font-body)}
+@media(min-width:640px){.lvf{--lvf-reuna:32px}}
+/* Verkosto-napin kupla kuten hubissa: pinkki pohja ja valkoinen teksti */
+:root .yp.yp .lv-eco-hint-pill{background:#DB2777;box-shadow:0 14px 28px -12px rgb(131 24 67/.6),0 2px 6px rgb(15 23 42/.18);color:#fff}
+:root .yp.yp .lv-eco-hint-arrow{background:#DB2777;box-shadow:none}
+:root .yp.yp .lv-eco-hint-x{background:rgb(131 24 67/.45);color:#fff}
+:root .yp.yp .lv-eco-hint-x:hover{background:rgb(131 24 67/.8)}
