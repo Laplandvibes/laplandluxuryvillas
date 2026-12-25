@@ -5,13 +5,13 @@
     "h1": "라플란드 럭셔리 빌라"
   },
   "/about": {
-    "title": "소개, 핀란드 라플란드의 LaPeso Oy",
-    "description": "라플란드의 빌라와 스위트를 골라 담은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 LaPeso Oy가 핀란드 라플란드에서 운영합니다.",
+    "title": "소개, 핀란드 LaPeso Oy",
+    "description": "라플란드의 빌라와 스위트를 모은 작은 컬렉션입니다. LaplandVibes 네트워크의 일원인 핀란드 기업 LaPeso Oy가 운영합니다.",
     "h1": "누가 운영하고, 무엇을 하지 않는지"
   },
   "/contact": {
     "title": "문의",
-    "description": "private@laplandvibes.com으로 문의해 주세요. 핀란드 라플란드의 LaPeso Oy가 운영합니다. 언론·제휴 문의처도 아래에 있습니다.",
+    "description": "private@laplandvibes.com으로 문의해 주세요. 핀란드 기업 LaPeso Oy가 운영합니다. 언론·제휴 문의처도 아래에 있습니다.",
     "h1": "문의"
   },
   "/cookie-policy": {
@@ -136,7 +136,7 @@
   },
   "/villas": {
     "title": "핀란드 럭셔리 빌라, 유리 지붕 캐빈과 스위트",
-    "description": "핀란드 라플란드의 프라이빗 숙소를 하나씩 골랐습니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다.",
+    "description": "핀란드 라플란드의 프라이빗 숙소입니다. 유리 지붕 오로라 캐빈부터 디자이너 스위트, 윌래스 슬로프 아래 아파트까지 소개합니다.",
     "h1": "핀란드 럭셔리 빌라"
   },
   "/villas/apukka-resort-aurora-cabin": {
@@ -144,7 +144,7 @@
     "description": "Apukka Resort, Rovaniemi. 전용 욕실과 난방이 되는 유리 지붕을 갖춘 유리 이글루입니다. 허스키와 순록도 같은 부지에 있습니다.",
     "h1": "Apukka Aurora Cabin",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "tiedot": "주요 정보",
       "kysy": "로바니에미 빌라 문의하기",
       "muut": "라플란드의 다른 빌라와 스위트"
     }
@@ -154,7 +154,7 @@
     "description": "Arctic TreeHouse Hotel, Rovaniemi. 숲속의 넓은 스위트입니다. 전용 사우나와 벽난로가 있는 유리 테라스를 갖췄고, 산타클로스 마을까지 걸어갈 수 있습니다.",
     "h1": "ArcticScene Executive Suite",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "tiedot": "주요 정보",
       "kysy": "로바니에미 빌라 문의하기",
       "muut": "라플란드의 다른 빌라와 스위트"
     }
@@ -164,7 +164,7 @@
     "description": "Aurora Village Ivalo, Inari. 이발로에 있는 유리 지붕 캐빈입니다. 공항에서 차로 약 15분이며 요금에 조식이 포함됩니다.",
     "h1": "Aurora Village Glass Cabin",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "tiedot": "주요 정보",
       "kysy": "이나리 빌라 문의하기",
       "muut": "라플란드의 다른 빌라와 스위트"
     }
@@ -174,9 +174,9 @@
     "description": "Kakslauttanen Arctic Resort, Saariselkä. 켈로 소나무 통나무로 지은 캐빈입니다. 침실 위는 유리 지붕이며 전용 사우나와 벽난로가 있습니다.",
     "h1": "Kakslauttanen Kelo-Glass Igloo",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
-      "kysy": "라플란드의 다른 빌라와 스위트",
-      "muut": "빈 빌라 날짜와 조용한 주간"
+      "tiedot": "주요 정보",
+      "kysy": "사리셀카 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
     }
   },
   "/villas/lapland-hotels-saaga-apartment": {
@@ -184,9 +184,9 @@
     "description": "Lapland Hotels Saaga, Ylläs. 윌래스얘르비에 있는 독립형 아파트입니다. 곤돌라까지 300m이며 사우나가 있고 조식이 포함됩니다.",
     "h1": "Saaga Holiday Apartment",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
-      "kysy": "라플란드의 다른 빌라와 스위트",
-      "muut": "빈 빌라 날짜와 조용한 주간"
+      "tiedot": "주요 정보",
+      "kysy": "윌래스 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
     }
   },
   "/villas/levin-iglut-golden-crown": {
@@ -194,7 +194,7 @@
     "description": "Levin Iglut, Levi. 우츠바라 언덕 비탈에 자리한 유리 이글루입니다. 레비 마을에서 10km 떨어져 있으며 8월 말부터 4월 초까지 운영합니다.",
     "h1": "Levin Iglut Golden Crown",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "tiedot": "주요 정보",
       "kysy": "레비 빌라 문의하기",
       "muut": "라플란드의 다른 빌라와 스위트"
     }
@@ -204,9 +204,9 @@
     "description": "Star Arctic Hotel, Saariselkä. 카우니스패 언덕에 있는 2층 스위트입니다. 침대는 로프트의 큰 창 옆에 있으며 성인 2명과 어린이 2명이 묵을 수 있습니다.",
     "h1": "Star Arctic Scenic View Suite",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
-      "kysy": "라플란드의 다른 빌라와 스위트",
-      "muut": "빈 빌라 날짜와 조용한 주간"
+      "tiedot": "주요 정보",
+      "kysy": "사리셀카 빌라 문의하기",
+      "muut": "라플란드의 다른 빌라와 스위트"
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
@@ -214,7 +214,7 @@
     "description": "Wilderness Hotel Nellim, Inari. 이나리 호수 근처 넬림 마을에 있는 유리 지붕 캐빈입니다. 겨울 시즌은 11월 말부터 4월 초까지입니다.",
     "h1": "Nellim Aurora Cabin",
     "h2": {
-      "tiedot": "도착 시 확인 가능한 여섯 가지",
+      "tiedot": "주요 정보",
       "kysy": "이나리 빌라 문의하기",
       "muut": "라플란드의 다른 빌라와 스위트"
     }

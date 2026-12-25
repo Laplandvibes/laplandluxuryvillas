@@ -163,7 +163,7 @@ const de: SiteCopy = {
     },
     signature: {
       h2: 'Villen und Suiten in Lappland, beginnen Sie hier',
-      lede: "Beginnen Sie hier, wenn Sie noch nicht wissen, wohin in Lappland Sie reisen möchten. Auf jeder Seite steht, für wie viele Personen die Unterkunft passt und was es dort gibt.",
+      lede: 'Auf jeder Seite steht, für wie viele Personen die Unterkunft passt und was es dort gibt.',
     },
     destinations: {
       h2: 'Wo in Lappland Sie übernachten sollten',
@@ -300,7 +300,7 @@ const de: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: "Die Website wird von der LaPeso Oy in Finnisch-Lappland betrieben. Dasselbe kleine Team macht auch ",
+            pre: 'Die Website wird vom finnischen Unternehmen LaPeso Oy betrieben. Dasselbe kleine Team macht auch ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: " und weitere Reiseseiten über Lappland.",
@@ -329,7 +329,7 @@ const de: SiteCopy = {
     cards: {
       private: {
         eyebrow: "Reiseplanung",
-        body: "Fragen Sie nach Unterkünften, Terminen und Preisen. Wir antworten innerhalb eines Werktags.",
+        body: 'Fragen Sie nach Unterkünften, Terminen und Preisen. Nennen Sie uns Reisedaten, Personenzahl und Wünsche, dann schlagen wir etwas Passendes vor. Wir antworten innerhalb eines Werktags.',
       },
       press: {
         eyebrow: "Presse und Partner",
@@ -346,7 +346,7 @@ const de: SiteCopy = {
     },
     privateCta: "Vorschläge anfordern",
     operatorEyebrow: "Wer die Website betreibt",
-    location: "Finnisch-Lappland. Das Unternehmen ist in Finnland eingetragen.",
+    location: 'Das Unternehmen ist in Finnland eingetragen.',
     aboutPre: "Mehr dazu auf der Seite ",
     aboutLabel: "Über uns",
     aboutPost: ".",

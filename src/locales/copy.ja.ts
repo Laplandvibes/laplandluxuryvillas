@@ -163,7 +163,7 @@ const ja: SiteCopy = {
     },
     signature: {
       h2: 'ラップランドのヴィラとスイート、まずはこちらから',
-      lede: "ラップランドのどこへ行くか決まっていなければ、ここから始めてください。各ページで、何人に合う宿か、何があるかを紹介しています。",
+      lede: '各ページで、何人に合う宿か、何があるかを紹介しています。',
     },
     destinations: {
       h2: 'ラップランドのどの地域に泊まるか',
@@ -300,7 +300,7 @@ const ja: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: "このサイトは、フィンランド・ラップランドのLaPeso Oyが運営しています。同じ小さなチームが",
+            pre: 'このサイトは、フィンランドの企業LaPeso Oyが運営しています。同じ小さなチームが',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: "と、ラップランドのほかの旅行サイトも作っています。",
@@ -329,7 +329,7 @@ const ja: SiteCopy = {
     cards: {
       private: {
         eyebrow: "旅行の計画",
-        body: "宿、日程、料金についてお尋ねください。1営業日以内にお返事します。",
+        body: '宿、日程、料金についてお尋ねください。日程、人数、ご希望を書いていただければ、合う宿をご提案します。1営業日以内にお返事します。',
       },
       press: {
         eyebrow: "プレス・パートナー",
@@ -346,7 +346,7 @@ const ja: SiteCopy = {
     },
     privateCta: "提案を依頼する",
     operatorEyebrow: "サイトの運営者",
-    location: "フィンランド・ラップランド。フィンランドで登録された会社です。",
+    location: 'フィンランドで登録された会社です。',
     aboutPre: "詳しくはこちらのページへ ",
     aboutLabel: "私たちについて",
     aboutPost: "。",

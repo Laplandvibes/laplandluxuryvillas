@@ -284,7 +284,7 @@ export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
   nl: [
     {
       q: "Wat is een noorderlichtvilla?",
-      a: "Dat is een cabin of suite waar u de hemel van binnenuit ziet. Sommige hebben een glazen dak boven het bed, andere een groot raam of een glazen wand. Sommige zijn losse cabins en andere hotelsuites, dus controleer dat voor het boeken.",
+      a: 'Dat is een hut of suite waar u de hemel van binnenuit ziet. Sommige hebben een glazen dak boven het bed, andere een groot raam of een glazen wand. Sommige zijn losse hutten en andere hotelsuites, dus controleer dat voor het boeken.',
     },
     {
       q: "Wat is bij de prijs inbegrepen?",
@@ -292,7 +292,7 @@ export const VILLA_FAQ_BY_LANG: Record<Lang, VillaFaq[]> = {
     },
     {
       q: "Hoeveel personen kunnen er in een villa?",
-      a: "In cabins met glazen dak kunnen meestal twee tot vier personen. In de Kelo-Glass Igloo kunnen er zes en in de grootste appartementen van Saaga acht. Het aantal gasten staat op de pagina van elk verblijf.",
+      a: 'In hutten met glazen dak kunnen meestal twee tot vier personen. In de Kelo-Glass Igloo kunnen er zes en in de grootste appartementen van Saaga acht. Het aantal gasten staat op de pagina van elk verblijf.',
     },
     {
       q: "Wanneer ziet u het noorderlicht het best?",

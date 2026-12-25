@@ -5,13 +5,13 @@
     "h1": "Villas de luxe en Laponie"
   },
   "/about": {
-    "title": "À propos. LaPeso Oy, Laponie finlandaise",
-    "description": "Une petite sélection de villas et de suites en Laponie, gérée depuis la Laponie finlandaise par LaPeso Oy, au sein du réseau LaplandVibes.",
+    "title": "À propos. LaPeso Oy, Finlande",
+    "description": "Une petite sélection de villas et de suites en Laponie, gérée par la société finlandaise LaPeso Oy, au sein du réseau LaplandVibes.",
     "h1": "Qui est derrière ce site, et ce que nous ne faisons pas"
   },
   "/contact": {
     "title": "Contactez-nous",
-    "description": "Écrivez à private@laplandvibes.com. Le site est géré par LaPeso Oy depuis la Laponie finlandaise. Contacts presse et partenariats ci-dessous.",
+    "description": "Écrivez à private@laplandvibes.com. Le site est géré par la société finlandaise LaPeso Oy. Contacts presse et partenariats ci-dessous.",
     "h1": "Contactez-nous"
   },
   "/cookie-policy": {
@@ -136,7 +136,7 @@
   },
   "/villas": {
     "title": "Villas de luxe en Finlande. Suites et cabanes à toit de verre",
-    "description": "Des adresses privées choisies une à une en Laponie finlandaise, des cabanes à toit de verre aux suites design, avec un appartement au pied des pistes d’Ylläs.",
+    "description": "Des adresses privées en Laponie finlandaise, des cabanes à toit de verre aux suites design, avec un appartement au pied des pistes d’Ylläs.",
     "h1": "Villas de luxe en Finlande"
   },
   "/villas/apukka-resort-aurora-cabin": {
@@ -144,7 +144,7 @@
     "description": "Apukka Resort, Rovaniemi. Un igloo de verre avec salle de bains privée et toit de verre chauffé. Les huskies et les rennes sont sur place.",
     "h1": "Apukka Aurora Cabin",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
+      "tiedot": "L’essentiel",
       "kysy": "Demander une villa à Rovaniemi",
       "muut": "D’autres villas et suites en Laponie"
     }
@@ -154,7 +154,7 @@
     "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite spacieuse en forêt, avec sauna privé et terrasse vitrée avec cheminée. Le village du Père Noël est accessible à pied.",
     "h1": "ArcticScene Executive Suite",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
+      "tiedot": "L’essentiel",
       "kysy": "Demander une villa à Rovaniemi",
       "muut": "D’autres villas et suites en Laponie"
     }
@@ -164,7 +164,7 @@
     "description": "Aurora Village Ivalo, Inari. Une cabane à toit de verre à Ivalo, à environ 15 minutes en voiture de l’aéroport. Le petit-déjeuner est compris.",
     "h1": "Aurora Village Glass Cabin",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
+      "tiedot": "L’essentiel",
       "kysy": "Demander une villa à Inari",
       "muut": "D’autres villas et suites en Laponie"
     }
@@ -174,9 +174,9 @@
     "description": "Kakslauttanen Arctic Resort, Saariselkä. Un chalet en rondins de pin kelo avec toit de verre au-dessus de la chambre, sauna privé et cheminée.",
     "h1": "Kakslauttanen Kelo-Glass Igloo",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
-      "kysy": "D’autres villas et suites en Laponie",
-      "muut": "Dates libres des villas et semaines tranquilles"
+      "tiedot": "L’essentiel",
+      "kysy": "Demander une villa à Saariselkä",
+      "muut": "D’autres villas et suites en Laponie"
     }
   },
   "/villas/lapland-hotels-saaga-apartment": {
@@ -184,9 +184,9 @@
     "description": "Lapland Hotels Saaga, Ylläs. Un appartement indépendant à Ylläsjärvi, à 300 mètres de la télécabine. Il a un sauna, et le petit-déjeuner est compris.",
     "h1": "Saaga Holiday Apartment",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
-      "kysy": "D’autres villas et suites en Laponie",
-      "muut": "Dates libres des villas et semaines tranquilles"
+      "tiedot": "L’essentiel",
+      "kysy": "Demander une villa à Ylläs",
+      "muut": "D’autres villas et suites en Laponie"
     }
   },
   "/villas/levin-iglut-golden-crown": {
@@ -194,7 +194,7 @@
     "description": "Levin Iglut, Levi. Igloos de verre sur le versant d’Utsuvaara, à dix kilomètres du village de Levi. Ouvert de fin août à début avril.",
     "h1": "Levin Iglut Golden Crown",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
+      "tiedot": "L’essentiel",
       "kysy": "Demander une villa à Levi",
       "muut": "D’autres villas et suites en Laponie"
     }
@@ -204,9 +204,9 @@
     "description": "Star Arctic Hotel, Saariselkä. Suite à deux niveaux sur le mont Kaunispää, pour deux adultes et deux enfants. Lit en mezzanine, près d’une grande fenêtre.",
     "h1": "Star Arctic Scenic View Suite",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
-      "kysy": "D’autres villas et suites en Laponie",
-      "muut": "Dates libres des villas et semaines tranquilles"
+      "tiedot": "L’essentiel",
+      "kysy": "Demander une villa à Saariselkä",
+      "muut": "D’autres villas et suites en Laponie"
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
@@ -214,7 +214,7 @@
     "description": "Wilderness Hotel Nellim, Inari. Une cabane à toit de verre dans le village de Nellim, près du lac Inari. La saison d’hiver va de fin novembre à début avril.",
     "h1": "Nellim Aurora Cabin",
     "h2": {
-      "tiedot": "Six choses à vérifier à l'arrivée",
+      "tiedot": "L’essentiel",
       "kysy": "Demander une villa à Inari",
       "muut": "D’autres villas et suites en Laponie"
     }

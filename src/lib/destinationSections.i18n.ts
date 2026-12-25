@@ -6,7 +6,7 @@ type L = Record<Lang, string>
 export const SECTION_LABELS = {
   locLede: {
     en: "The scale shows how far the place is from the Arctic Circle. Further north the polar night and the midnight sun last longer, and the aurora shows more often.",
-    fi: "Kartan asteikko näyttää, kuinka kaukana napapiiristä paikka on. Pohjoisessa kaamos ja yötön yö kestävät pidempään, ja revontulia näkyy useammin.",
+    fi: 'Asteikko näyttää, kuinka kaukana napapiiristä paikka on. Pohjoisessa kaamos ja yötön yö kestävät pidempään, ja revontulia näkyy useammin.',
     de: "Die Skala zeigt, wie weit der Ort vom Polarkreis entfernt ist. Weiter nördlich dauern Polarnacht und Mitternachtssonne länger, und Polarlichter sind häufiger zu sehen.",
     ja: "目盛りは、その場所が北極圏の線からどのくらい離れているかを示します。北へ行くほど極夜と白夜は長く続き、オーロラもよく見えます。",
     es: "La escala muestra a qué distancia del Círculo Polar Ártico está el lugar. Más al norte, la noche polar y el sol de medianoche duran más, y la aurora se ve más a menudo.",
@@ -21,9 +21,9 @@ export const SECTION_LABELS = {
   arcticCircle: { en: "Arctic Circle", fi: "Napapiiri", de: 'Polarkreis', ja: '北極圏', es: 'Círculo Polar Ártico', 'pt-BR': 'Círculo Polar Ártico', 'zh-CN': '北极圈', ko: '북극권', fr: 'Cercle polaire arctique', it: 'Circolo Polare Artico', nl: 'Poolcirkel', sv: 'Polcirkeln' },
 
   locNote: {
-    en: "The distances are by road from the airport. The table above shows the sources.", fi: "Etäisyydet ovat ajomatkoja lentoasemalta. Lähteet näet yllä olevasta taulukosta.", de: "Die Entfernungen sind Straßenkilometer ab dem Flughafen. Die Quellen stehen in der Tabelle oben.", ja: "距離は空港からの道のりです。出典は上の表をご覧ください。",
-    es: "Las distancias son por carretera desde el aeropuerto. Las fuentes están en la tabla de arriba.", 'pt-BR': "As distâncias são por estrada a partir do aeroporto. As fontes estão na tabela acima.", 'zh-CN': "距离为从机场出发的公路里程。资料来源见上方表格。", ko: "거리는 공항에서 오는 도로 기준입니다. 출처는 위 표에서 볼 수 있습니다.",
-    fr: "Les distances sont des trajets routiers depuis l’aéroport. Les sources figurent dans le tableau ci-dessus.", it: "Le distanze sono percorsi stradali dall’aeroporto. Le fonti sono nella tabella qui sopra.", nl: "De afstanden zijn over de weg vanaf de luchthaven. De bronnen staan in de tabel hierboven.", sv: "Avstånden är körsträckor från flygplatsen. Källorna ser du i tabellen ovan.",
+    en: 'The distances are by road from the airport.', fi: 'Etäisyydet ovat ajomatkoja lentoasemalta.', de: 'Die Entfernungen sind Straßenkilometer ab dem Flughafen.', ja: '距離は空港からの道のりです。',
+    es: 'Las distancias son por carretera desde el aeropuerto.', 'pt-BR': 'As distâncias são por estrada a partir do aeroporto.', 'zh-CN': '距离为从机场出发的公路里程。', ko: '거리는 공항에서 오는 도로 기준입니다.',
+    fr: 'Les distances sont des trajets routiers depuis l’aéroport.', it: 'Le distanze sono percorsi stradali dall’aeroporto.', nl: 'De afstanden zijn over de weg vanaf de luchthaven.', sv: 'Avstånden är körsträckor från flygplatsen.',
   },
   seasonLede: {
     en: "Each bar shows how many hours of daylight there are in the middle of the month.",

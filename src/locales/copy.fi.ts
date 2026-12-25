@@ -34,8 +34,8 @@ const fi: SiteCopy = {
   photo: {
     "cropped": "rajattu",
     "nellimLake": "Revontulet Inarijärven yllä, ei itse hotelli",
-    "heroSummer": "Hirsimökki kallioniemellä tyynen, usvaisen järven rannalla matalassa auringossa, vieressä korkea mänty",
-    "heroWinter": "Arctic TreeHouse Hotelin lasiseinäiset sviitit paalujen päällä lumisessa männikössä Rovaniemellä",
+    "heroSummer": 'Keskiyön aurinko järven yllä Inarissa, vastarannalla metsäinen vaara',
+    "heroWinter": 'Revontulet Aurora Villagen lasikattomökkien yllä Ivalossa, katoista loistaa lämmin valo',
     "heroAlt": {
       "aboutWinter": "Valaistu puuhuvila Levillä illan hämärässä ensilumen jälkeen",
       "aboutSummer": "Lehtevät koivut Kilpisjärven yllä, vastarannan tuntureilla vielä lumilaikkuja",
@@ -52,7 +52,7 @@ const fi: SiteCopy = {
     }
   },
   inquiry: {
-    defaultTitle: "Rauhallisempi tapa suunnitella Lapin-reissu",
+    defaultTitle: 'Kerro toiveesi, me ehdotamme majoitusta',
     defaultBody: "Kerro päivät, henkilömäärä ja mitä toivot matkalta. Ihminen lukee viestisi ja ehdottaa sopivia majoituksia yhden työpäivän kuluessa. Tunnusta ei tarvita.",
     inquireBtn: "Pyydä ehdotus",
     emailLabel: "private@laplandvibes.com",
@@ -63,7 +63,7 @@ const fi: SiteCopy = {
     },
   },
   midnightSunBand: {
-    h2: "Samat huvilat yöttömän yön aikaan",
+    h2: 'Mitkä huvilat ovat auki kesällä?',
     body: "Kesällä lasikaton läpi näkyy valoisa yötaivas. Järvet ovat sulia ja metsässä pääsee kävelemään. Kaikki majoitukset eivät ole auki kesällä, joten tarkista aukiolo ennen kuin varaat lennot.",
     primary: "Lue kesästä Lapissa",
   },
@@ -111,7 +111,7 @@ const fi: SiteCopy = {
   },
   home: {
     packages: {
-      "h2": "Kolme Lapin viikkoa, suunniteltu viimeistä iltaa myöten",
+      "h2": 'Kolme esimerkkiviikkoa Lapissa',
       "lede": "Jokaisessa viikossa on majoitus, vuokra-auto ja yksi retki, joka kannattaa varata ennen matkaa. Varaat ne erikseen kunkin yrityksen omalta sivulta. Autojen hinnat näet, kun syötät päivät.",
       "stay": "Missä nukut",
       "car": "Miten liikut",
@@ -154,7 +154,7 @@ const fi: SiteCopy = {
       ]
     },
     philosophy: {
-      h2: "Me tarkastamme ja ehdotamme. Sinä varaat suoraan kohteesta.",
+      h2: 'Me ehdotamme, sinä varaat majoituspaikasta',
       items: [
         { title: "Tiedot kohteen omalta sivulta", body: "Listalla on {n} majoitusta. Olemme lukeneet niiden tiedot majoituspaikkojen omilta sivuilta. Jos tieto muuttuu, korjaamme sen." },
         { title: "Ehdotus yhden työpäivän kuluessa", body: "Kerro päivät, henkilömäärä ja toiveet. Ehdotamme majoituksia, jotka sopivat teille. Se ei maksa mitään eikä sido sinua varaamaan." },
@@ -162,8 +162,8 @@ const fi: SiteCopy = {
       ],
     },
     signature: {
-      h2: "Lapin huvilat, joita suosittelemme useimmin",
-      lede: "Aloita näistä, jos et tiedä vielä, minne päin Lappia menisit. Jokaisen sivulla kerromme, kuinka monelle majoitus sopii ja mitä siellä on.",
+      h2: 'Lapin huvilat ja sviitit, aloita näistä',
+      lede: 'Jokaisen huvilan sivulla kerromme, kuinka monelle se sopii ja mitä siellä on.',
     },
     destinations: {
       h2: "Missä päin Lappia yöpyä",
@@ -300,7 +300,7 @@ const fi: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: "Sivustoa pitää LaPeso Oy Suomen Lapista. Sama pieni tiimi tekee myös ",
+            pre: 'Sivustoa pitää suomalainen LaPeso Oy. Sama pieni tiimi tekee myös ',
             label: "LaplandVibes",
             href: 'https://laplandvibes.com',
             post: "-sivustoa ja muita Lapin matkailusivuja.",
@@ -329,7 +329,7 @@ const fi: SiteCopy = {
     cards: {
       private: {
         eyebrow: "Matkan suunnittelu",
-        body: "Kysy majoituksista, päivistä ja hinnoista. Vastaamme yhden työpäivän kuluessa.",
+        body: 'Kysy majoituksista, päivistä ja hinnoista. Kerro päivät, henkilömäärä ja toiveet, niin osaamme ehdottaa sopivaa paikkaa. Vastaamme yhden työpäivän kuluessa.',
       },
       press: {
         eyebrow: "Media ja kumppanit",
@@ -346,7 +346,7 @@ const fi: SiteCopy = {
     },
     privateCta: "Pyydä ehdotus",
     operatorEyebrow: "Sivuston pitäjä",
-    location: "Suomen Lappi. Yritys on rekisteröity Suomeen.",
+    location: 'Yritys on rekisteröity Suomeen.',
     aboutPre: "Lue lisää sivulta ",
     aboutLabel: "Keitä olemme",
     aboutPost: ".",

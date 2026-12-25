@@ -5,13 +5,13 @@
     "h1": "Ville di lusso in Lapponia"
   },
   "/about": {
-    "title": "Chi siamo. LaPeso Oy, Lapponia finlandese",
-    "description": "Una piccola selezione di ville e suite in Lapponia, curata da LaPeso Oy nella Lapponia finlandese, parte della rete LaplandVibes.",
+    "title": "Chi siamo. LaPeso Oy, Finlandia",
+    "description": "Una piccola selezione di ville e suite in Lapponia. Il sito è gestito dalla società finlandese LaPeso Oy, parte della rete LaplandVibes.",
     "h1": "Chi c’è dietro e che cosa non facciamo"
   },
   "/contact": {
     "title": "Contatti",
-    "description": "Scriva a private@laplandvibes.com. Il sito è gestito da LaPeso Oy dalla Lapponia finlandese. Più sotto i contatti per stampa e collaborazioni.",
+    "description": "Scriva a private@laplandvibes.com. Il sito è gestito dalla società finlandese LaPeso Oy. Più sotto i contatti per stampa e collaborazioni.",
     "h1": "Contatti"
   },
   "/cookie-policy": {
@@ -136,15 +136,15 @@
   },
   "/villas": {
     "title": "Ville di lusso in Finlandia. Suite e chalet con tetto di vetro",
-    "description": "Alloggi privati scelti uno a uno nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste.",
+    "description": "Alloggi privati nella Lapponia finlandese, dagli chalet con tetto di vetro alle suite di design e a un appartamento ai piedi delle piste.",
     "h1": "Ville di lusso in Finlandia"
   },
   "/villas/apukka-resort-aurora-cabin": {
-    "title": "Apukka Resort Aurora Cabin, igloo di vetro a Rovaniemi",
+    "title": "Apukka Resort Aurora Cabins, igloo di vetro a Rovaniemi",
     "description": "Apukka Resort, Rovaniemi. Un igloo di vetro con bagno privato e tetto di vetro riscaldato. Gli husky e le renne sono nello stesso resort.",
-    "h1": "Apukka Aurora Cabin",
+    "h1": "Apukka Aurora Cabins",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
+      "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Rovaniemi",
       "muut": "Altre ville e suite in Lapponia"
     }
@@ -154,7 +154,7 @@
     "description": "Arctic TreeHouse Hotel, Rovaniemi. Suite spaziosa nel bosco, con sauna privata e terrazza vetrata con camino. Il Villaggio di Babbo Natale si raggiunge a piedi.",
     "h1": "ArcticScene Executive Suite",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
+      "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Rovaniemi",
       "muut": "Altre ville e suite in Lapponia"
     }
@@ -162,9 +162,9 @@
   "/villas/aurora-village-glass-cabin": {
     "title": "Aurora Village Ivalo, chalet con tetto di vetro a Inari",
     "description": "Aurora Village Ivalo, Inari. Uno chalet con tetto di vetro a Ivalo, a circa 15 minuti d’auto dall’aeroporto. La colazione è inclusa.",
-    "h1": "Aurora Village Glass Cabin",
+    "h1": "Aurora Village Glass Cabins",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
+      "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Inari",
       "muut": "Altre ville e suite in Lapponia"
     }
@@ -174,9 +174,9 @@
     "description": "Kakslauttanen Arctic Resort, Saariselkä. Uno chalet in tronchi di pino kelo con tetto di vetro sopra la camera, sauna privata e camino.",
     "h1": "Kakslauttanen Kelo-Glass Igloo",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
-      "kysy": "Altre ville e suite in Lapponia",
-      "muut": "Date libere delle ville e le settimane tranquille"
+      "tiedot": "Informazioni principali",
+      "kysy": "Chieda informazioni sulle ville a Saariselkä",
+      "muut": "Altre ville e suite in Lapponia"
     }
   },
   "/villas/lapland-hotels-saaga-apartment": {
@@ -184,9 +184,9 @@
     "description": "Lapland Hotels Saaga, Ylläs. Un appartamento indipendente a Ylläsjärvi, a 300 metri dalla cabinovia. Ha la sauna e la colazione è inclusa.",
     "h1": "Saaga Holiday Apartment",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
-      "kysy": "Altre ville e suite in Lapponia",
-      "muut": "Date libere delle ville e le settimane tranquille"
+      "tiedot": "Informazioni principali",
+      "kysy": "Chieda informazioni sulle ville a Ylläs",
+      "muut": "Altre ville e suite in Lapponia"
     }
   },
   "/villas/levin-iglut-golden-crown": {
@@ -194,7 +194,7 @@
     "description": "Levin Iglut, Levi. Igloo di vetro sul pendio di Utsuvaara, a dieci chilometri dal villaggio di Levi. Aperto da fine agosto a inizio aprile.",
     "h1": "Levin Iglut Golden Crown",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
+      "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Levi",
       "muut": "Altre ville e suite in Lapponia"
     }
@@ -204,17 +204,17 @@
     "description": "Star Arctic Hotel, Saariselkä. Suite su due livelli sul monte Kaunispää per due adulti e due bambini. Il letto è sul soppalco, accanto a una grande finestra.",
     "h1": "Star Arctic Scenic View Suite",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
-      "kysy": "Altre ville e suite in Lapponia",
-      "muut": "Date libere delle ville e le settimane tranquille"
+      "tiedot": "Informazioni principali",
+      "kysy": "Chieda informazioni sulle ville a Saariselkä",
+      "muut": "Altre ville e suite in Lapponia"
     }
   },
   "/villas/wilderness-hotel-nellim-aurora-bubble": {
-    "title": "Nellim Aurora Cabin, chalet con tetto di vetro a Inari",
+    "title": "Nellim Aurora Cabins, chalet con tetto di vetro a Inari",
     "description": "Wilderness Hotel Nellim, Inari. Chalet con tetto di vetro a Nellim, vicino al lago Inari. La stagione invernale va da fine novembre a inizio aprile.",
-    "h1": "Nellim Aurora Cabin",
+    "h1": "Nellim Aurora Cabins",
     "h2": {
-      "tiedot": "Sei cose da verificare all'arrivo",
+      "tiedot": "Informazioni principali",
       "kysy": "Chieda informazioni sulle ville a Inari",
       "muut": "Altre ville e suite in Lapponia"
     }

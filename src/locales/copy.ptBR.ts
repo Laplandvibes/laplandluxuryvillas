@@ -163,7 +163,7 @@ const ptBR: SiteCopy = {
     },
     signature: {
       h2: 'Villas e suítes na Lapônia, comece por estas',
-      lede: "Comece por aqui se ainda não sabe para que parte da Lapônia ir. Cada página conta para quantas pessoas a hospedagem serve e o que há nela.",
+      lede: 'Cada página conta para quantas pessoas a hospedagem serve e o que há nela.',
     },
     destinations: {
       h2: 'Em que parte da Lapônia ficar',
@@ -300,7 +300,7 @@ const ptBR: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: "O site é mantido pela LaPeso Oy, da Lapônia finlandesa. A mesma equipe pequena também faz o ",
+            pre: 'O site é mantido pela empresa finlandesa LaPeso Oy. A mesma equipe pequena também faz o ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: " e outros sites de viagem sobre a Lapônia.",
@@ -329,7 +329,7 @@ const ptBR: SiteCopy = {
     cards: {
       private: {
         eyebrow: "Planejar a viagem",
-        body: "Pergunte sobre hospedagens, datas e preços. Respondemos em até um dia útil.",
+        body: 'Pergunte sobre hospedagens, datas e preços. Conte as datas, o número de pessoas e o que deseja, e sugerimos algo adequado. Respondemos em até um dia útil.',
       },
       press: {
         eyebrow: "Imprensa e parceiros",
@@ -346,7 +346,7 @@ const ptBR: SiteCopy = {
     },
     privateCta: "Peça sugestões",
     operatorEyebrow: "Quem mantém o site",
-    location: "Lapônia finlandesa. A empresa é registrada na Finlândia.",
+    location: 'A empresa é registrada na Finlândia.',
     aboutPre: "Leia mais na página ",
     aboutLabel: "Quem somos",
     aboutPost: ".",
