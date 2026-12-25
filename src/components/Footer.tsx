@@ -37,7 +37,7 @@ const FI_DICT: FooterDict = {
   },
   partner: {
     title: 'Tee yhteistyötä kanssamme',
-    body: 'Mainosta tai tee yhteistyötä 21+ Lapin sivustolla.',
+    body: 'Mainosta tai tee yhteistyötä yli 25 Lappi-sivustolla.',
     cta: 'Ota yhteyttä →',
   },
   press: {
@@ -80,7 +80,7 @@ const DE_DICT: FooterDict = {
   },
   partner: {
     title: 'Mit uns zusammenarbeiten',
-    body: 'Werben oder kollaborieren Sie 27 Lappland-Websites hinweg.',
+    body: 'Werben oder kooperieren Sie über mehr als 25 Lappland-Websites hinweg.',
     cta: 'Kontakt aufnehmen →',
   },
   press: {
