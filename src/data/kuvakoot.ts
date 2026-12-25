@@ -21,7 +21,7 @@ export const LEVEYDET: Record<string, number> = {
   'hero-about-levi-chalet': 2560,
   'hero-experiences-poster': 1920,
   'hero-midnight-sun-tana': 2000,
-  'hero-summer-inari': 2400,
+  'hero-summer-inari': 2560,
   'hero-winter-aurora-village': 2560,
   'levi-revontulet': 1920,
   'midnight-sun/fell': 1200,
