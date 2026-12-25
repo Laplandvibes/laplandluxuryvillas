@@ -522,7 +522,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/jako/saariselka-summer.webp': {
     kind: 'commons', author: 'Htm', license: 'CC BY 4.0', licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
     sourceUrl: 'https://commons.wikimedia.org/wiki/File:Kaunisp%C3%A4%C3%A4_triangulation_tower_3.jpg', sourceId: 'File:Kaunispää triangulation tower 3.jpg',
-    taken: '2016-07-18', retrieved: '2026-12-25', changes: 'Resized 3990x2660 -> 1800x1200, WebP.', cropped: true,
+    taken: '2016-07-18', retrieved: '2026-12-25', changes: 'Cropped and resized 3990x2660 -> 1800x730, WebP.', cropped: true,
   },
   '/images/jako/yllas-winter.webp': {
     kind: 'commons', author: 'Antti T. Nissinen', license: 'CC BY 2.0', licenseUrl: 'https://creativecommons.org/licenses/by/2.0/',

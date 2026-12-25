@@ -51,6 +51,7 @@ export default function Contact() {
         </div>
         <div className="lx-paneeli mt-4">
           <dl className="lx-rivit">
+            {c.inquiryPage.trustStrip.map((t) => <div key={t.title}><dt>{t.title.includes('@') ? <span className="lx-osoite" translate="no">{t.title}</span> : t.title}</dt><dd>{t.body}</dd></div>)}
             <div>
               <dt>{y.operatorEyebrow}</dt>
               <dd><span className="lx-osoite" translate="no">LaPeso Oy</span><br />{y.location} {y.aboutPre}<Link className="lx-tekstilinkki" to={to('/about')}>{y.aboutLabel}</Link>{y.aboutPost}</dd>

@@ -294,7 +294,7 @@ const nl: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: 'De site is van LaPeso Oy uit Fins Lapland. Hetzelfde kleine team maakt ook ',
+            pre: 'De site is van het Finse bedrijf LaPeso Oy. Hetzelfde kleine team maakt ook ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: ' en andere reissites over Lapland.',
@@ -323,7 +323,7 @@ const nl: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Reis plannen',
-        body: 'Vraag naar verblijven, data en prijzen. We antwoorden binnen één werkdag.',
+        body: 'Vraag naar verblijven, data en prijzen. Geef uw data, het aantal personen en uw wensen door, dan stellen we iets passends voor. We antwoorden binnen één werkdag.',
       },
       press: {
         eyebrow: 'Pers en partners',
@@ -340,7 +340,7 @@ const nl: SiteCopy = {
     },
     privateCta: 'Vraag suggesties',
     operatorEyebrow: 'Wie de site beheert',
-    location: 'Fins Lapland. Het bedrijf is geregistreerd in Finland.',
+    location: 'Het bedrijf is geregistreerd in Finland.',
     aboutPre: 'Lees meer op de pagina ',
     aboutLabel: 'Over ons',
     aboutPost: '.',

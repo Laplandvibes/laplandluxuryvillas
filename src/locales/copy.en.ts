@@ -300,7 +300,7 @@ const en: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: 'The site is run by LaPeso Oy from Finnish Lapland. The same small team also makes ',
+            pre: 'The site is run by the Finnish company LaPeso Oy. The same small team also makes ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: ' and other travel sites about Lapland.',
@@ -329,7 +329,7 @@ const en: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Planning a trip',
-        body: 'Ask about places to stay, dates and prices. We reply within one working day.',
+        body: 'Ask about places to stay, dates and prices. Tell us your dates, how many you are and what you hope for, so we can suggest something that fits. We reply within one working day.',
       },
       press: {
         eyebrow: 'Press and partners',
@@ -346,7 +346,7 @@ const en: SiteCopy = {
     },
     privateCta: 'Ask for suggestions',
     operatorEyebrow: 'Who runs the site',
-    location: 'Finnish Lapland. The company is registered in Finland.',
+    location: 'The company is registered in Finland.',
     aboutPre: 'Read more on the page ',
     aboutLabel: 'About us',
     aboutPost: '.',

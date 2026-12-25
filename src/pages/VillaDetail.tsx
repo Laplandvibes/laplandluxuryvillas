@@ -88,10 +88,10 @@ export default function VillaDetail() {
 
       <Osio yla="yo" ala="yo">
         <FeaturedPartnerSlot placement="villa_detail" locale={lang} />
-        <div className="lx-palstat">
+        <div className={`lx-palstat${kuvat.length === 1 ? ' lx-palstat--kolme' : ''}`}>
           <div className="lx-paneeli">
             <h2>{seo?.h2?.tiedot}</h2>
-            <ul className="lx-pallot lx-pallot--kaksi">{villa.signature.map((s) => <li key={s}>{s}</li>)}</ul>
+            <ul className={`lx-pallot${kuvat.length === 1 ? '' : ' lx-pallot--kaksi'}`}>{villa.signature.map((s) => <li key={s}>{s}</li>)}</ul>
           </div>
           <div className="lx-paneeli">
             <div className="lx-teksti">
@@ -100,13 +100,15 @@ export default function VillaDetail() {
             </div>
             {lahella && <a href={lahella} target="_blank" rel="sponsored nofollow noopener" className="ev-linkki mt-5">{c.cta.nearbyStays}<Nuoli suunta="ulos" /></a>}
           </div>
+          {/* Yksi kuva ei täytä omaa riviään, joten se on tietojen vieressä. */}
+          {kuvat.length === 1 && <div className="lx-paneeli lx-paneeli--kuva"><Kuva src={kuvat[0]} alt={hotelli?.name ?? villa.name} koko="kolmannes" /></div>}
         </div>
       </Osio>
 
-      {kuvat.length > 0 && (
+      {kuvat.length > 1 && (
         <Osio yla="yo" ala="yo">
           <ul className="lx-galleria" data-maara={kuvat.length}>
-            {kuvat.map((k) => <li key={k}><Kuva src={k} alt={hotelli?.name ?? villa.name} koko="kolmannes" /></li>)}
+            {kuvat.map((k) => <li key={k}><Kuva src={k} alt={hotelli?.name ?? villa.name} koko={kuvat.length === 2 ? 'puolikas' : kuvat.length === 3 ? 'kolmannes' : 'neljannes'} /></li>)}
           </ul>
         </Osio>
       )}

@@ -300,7 +300,7 @@ const zhCN: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: '本网站由芬兰拉普兰的 LaPeso Oy 运营。同一个小团队还制作 ',
+            pre: '本网站由芬兰公司 LaPeso Oy 运营。同一个小团队还制作 ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: ' 和其他介绍拉普兰的旅行网站。',
@@ -329,7 +329,7 @@ const zhCN: SiteCopy = {
     cards: {
       private: {
         eyebrow: '规划旅行',
-        body: '咨询住宿、日期和价格。我们会在一个工作日内回复。',
+        body: '咨询住宿、日期和价格。请告诉我们日期、人数和期望，我们会推荐合适的住处。我们会在一个工作日内回复。',
       },
       press: {
         eyebrow: '媒体与合作伙伴',
@@ -346,7 +346,7 @@ const zhCN: SiteCopy = {
     },
     privateCta: '获取推荐',
     operatorEyebrow: '网站运营方',
-    location: '芬兰拉普兰。公司在芬兰注册。',
+    location: '公司在芬兰注册。',
     aboutPre: '更多内容请看页面 ',
     aboutLabel: '关于我们',
     aboutPost: '。',

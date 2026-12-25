@@ -75,7 +75,7 @@ export default function KuvienTekijat({ kuvat, pohja = 'yo', kumppanit = false }
         {kumppanit && <p className="lx-kumppanit" role="note">{c.affiliateDisclosure.full}</p>}
         {rivit.length > 0 && (
           <details className="lx-tekijat">
-            <summary>{OTSIKKO[lang]} ({rivit.length})</summary>
+            <summary>{OTSIKKO[lang]}</summary>
             <ul>
               {rivit.map((r) => (
                 <li key={r.avain}>

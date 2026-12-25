@@ -9,6 +9,10 @@ export const KOKO = {
   kolmannes: '(min-width: 1024px) 480px, (min-width: 640px) 48vw, 92vw',
   rivikolmannes: '(min-width: 1024px) 480px, (min-width: 640px) 48vw, 122px',
   puolikas: '(min-width: 1024px) 780px, 96vw',
+  /** Yksi tai kaksi riviä: tietokoneella puoli riviä, puhelimella pieni kuva vasemmalla. */
+  rivipuolikas: '(min-width: 1024px) 780px, (min-width: 640px) 48vw, 122px',
+  /** Neljä kuvaa rinnakkain, puhelimella kaksi. */
+  neljannes: '(min-width: 1024px) 390px, 48vw',
   laatta: '(min-width: 1024px) 352px, 48vw',
   /** Etusivun yläkuva: tietokoneella kolme neljäsosaa ruudusta. Sama arvo on index.html:n ennakkolatauksessa. */
   yla: '(min-width: 1680px) 80vw, (min-width: 1024px) 78vw, 100vw',

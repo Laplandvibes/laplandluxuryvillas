@@ -294,7 +294,7 @@ const sv: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: 'Webbplatsen drivs av LaPeso Oy i finska Lappland. Samma lilla team gör också ',
+            pre: 'Webbplatsen drivs av det finska företaget LaPeso Oy. Samma lilla team gör också ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: ' och andra resesajter om Lappland.',
@@ -323,7 +323,7 @@ const sv: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Planera resan',
-        body: 'Fråga om boenden, datum och priser. Vi svarar inom en arbetsdag.',
+        body: 'Fråga om boenden, datum och priser. Berätta om datum, antal personer och önskemål, så föreslår vi något som passar. Vi svarar inom en arbetsdag.',
       },
       press: {
         eyebrow: 'Press och partner',
@@ -340,7 +340,7 @@ const sv: SiteCopy = {
     },
     privateCta: 'Be om förslag',
     operatorEyebrow: 'Vem som driver webbplatsen',
-    location: 'Finska Lappland. Företaget är registrerat i Finland.',
+    location: 'Företaget är registrerat i Finland.',
     aboutPre: 'Läs mer på sidan ',
     aboutLabel: 'Om oss',
     aboutPost: '.',

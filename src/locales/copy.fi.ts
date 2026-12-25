@@ -300,7 +300,7 @@ const fi: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: 'Sivustoa pitää LaPeso Oy Suomen Lapista. Sama pieni tiimi tekee myös ',
+            pre: 'Sivustoa pitää suomalainen LaPeso Oy. Sama pieni tiimi tekee myös ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: '-sivustoa ja muita Lapin matkailusivuja.',
@@ -329,7 +329,7 @@ const fi: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Matkan suunnittelu',
-        body: 'Kysy majoituksista, päivistä ja hinnoista. Vastaamme yhden työpäivän kuluessa.',
+        body: 'Kysy majoituksista, päivistä ja hinnoista. Kerro päivät, henkilömäärä ja toiveet, niin osaamme ehdottaa sopivaa paikkaa. Vastaamme yhden työpäivän kuluessa.',
       },
       press: {
         eyebrow: 'Media ja kumppanit',
@@ -346,7 +346,7 @@ const fi: SiteCopy = {
     },
     privateCta: 'Pyydä ehdotus',
     operatorEyebrow: 'Sivuston pitäjä',
-    location: 'Suomen Lappi. Yritys on rekisteröity Suomeen.',
+    location: 'Yritys on rekisteröity Suomeen.',
     aboutPre: 'Lue lisää sivulta ',
     aboutLabel: 'Keitä olemme',
     aboutPost: '.',

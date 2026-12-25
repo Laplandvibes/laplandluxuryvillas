@@ -175,7 +175,7 @@
   },
   {
     "path": "/about",
-    "fallbackTitle": "About Us. LaPeso Oy, Finnish Lapland",
+    "fallbackTitle": "About Us. LaPeso Oy, Finland",
     "copyKey": "aboutPage",
     "harvestKeys": [
       "pageHero.about",

@@ -300,7 +300,7 @@ const es: SiteCopy = {
         paragraphs: [
           {
             type: 'link',
-            pre: 'El sitio lo lleva LaPeso Oy, desde la Laponia finlandesa. El mismo equipo pequeño hace también ',
+            pre: 'El sitio lo lleva la empresa finlandesa LaPeso Oy. El mismo equipo pequeño hace también ',
             label: 'LaplandVibes',
             href: 'https://laplandvibes.com',
             post: ' y otros sitios de viajes sobre Laponia.',
@@ -329,7 +329,7 @@ const es: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Planificar el viaje',
-        body: 'Pregunte por alojamientos, fechas y precios. Respondemos en un día laborable.',
+        body: 'Pregunte por alojamientos, fechas y precios. Díganos las fechas, cuántas personas son y qué desean, y le propondremos algo adecuado. Respondemos en un día laborable.',
       },
       press: {
         eyebrow: 'Prensa y socios',
@@ -346,7 +346,7 @@ const es: SiteCopy = {
     },
     privateCta: 'Pida sugerencias',
     operatorEyebrow: 'Quién lleva el sitio',
-    location: 'Laponia finlandesa. La empresa está registrada en Finlandia.',
+    location: 'La empresa está registrada en Finlandia.',
     aboutPre: 'Lea más en la página ',
     aboutLabel: 'Quiénes somos',
     aboutPost: '.',

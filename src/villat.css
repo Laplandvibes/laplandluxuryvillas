@@ -140,7 +140,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
   .lx-alku .lx-hero--iso { position: static; min-height: 830px; background: none; overflow: visible; }
   .lx-alku .lx-hero--iso .lx-hero-kuva { position: absolute; inset: 0 0 auto 0; height: 1010px; -webkit-mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); mask-image: linear-gradient(#000 0, #000 74%, rgb(0 0 0 / .5) 86%, rgb(0 0 0 / .18) 94%, transparent 100%); }
   .lx-alku .lx-hero--iso .lx-hero-kuva img { width: 76%; -webkit-mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .22) 18%, rgb(0 0 0 / .46) 32%, #000 52%); mask-image: linear-gradient(90deg, transparent 0, rgb(0 0 0 / .22) 18%, rgb(0 0 0 / .46) 32%, #000 52%); }
-  .lx-alku .lx-hero--iso .lx-hero-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 70%, rgb(10 22 48 / .62) 87%, rgb(10 22 48 / .9) 100%); }
+  .lx-alku .lx-hero--iso .lx-hero-kuva::after { content: ""; position: absolute; inset: 0; background: radial-gradient(28% 34% at 38% 28%, rgb(10 22 48 / .42) 0, rgb(10 22 48 / .3) 56%, transparent 100%), linear-gradient(180deg, transparent 70%, rgb(10 22 48 / .62) 87%, rgb(10 22 48 / .9) 100%); }
   .lx-alku .lx-hero--iso .ev-sisus { position: relative; z-index: 1; }
   .lx-alku .lx-hero--iso .lx-levy { gap: 24px; max-width: 880px; padding: 64px 0 96px; }
   .lx-alku .lx-hero--iso .lx-levy h1 { font-size: clamp(76px, 3.6vw, 94px); }
@@ -210,6 +210,9 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
   .lx-kortit:is([data-maara="1"], [data-maara="2"]) > .ev-kortti:not(.lx-retki) .ev-kortti-kuva { aspect-ratio: auto; min-height: 360px; }
   .lx-kortit[data-maara="2"] > .lx-retki .ev-kortti-kuva { aspect-ratio: 16 / 9; }
   .lx-kortit[data-maara="1"] > .ev-kortti { grid-column: 1 / -1; }
+  .lx-kortit[data-maara="1"] > .lx-retki { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lx-kortit[data-maara="1"] > .lx-retki .ev-kortti-kuva { aspect-ratio: auto; min-height: 340px; }
+  .lx-kortit[data-maara="1"] > .lx-retki .ev-linkki { margin-top: 0; }
   .lx-kortit[data-maara="1"] .ev-kortti-sisus { justify-content: center; gap: 14px; padding: 36px 44px; }
   .lx-kortit[data-maara="1"] .lx-ruudut { margin-top: 6px; }
   .lx-kortit[data-maara="1"] .ev-kortti h3 { font-size: 30px; }
@@ -323,6 +326,10 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
   .lx-palstat { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lx-palstat--leveavasen { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
 }
+.lx-paneeli--kuva { padding: 0; }
+.lx-paneeli--kuva img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+@media (min-width: 640px) and (max-width: 1023.98px) { .lx-paneeli--kuva img { aspect-ratio: 2 / 1; } }
+@media (min-width: 1024px) { .lx-paneeli--kuva img { aspect-ratio: auto; min-height: 320px; } }
 @media (min-width: 1024px) { .lx-paneeli--seuraa { position: sticky; top: 92px; align-self: start; } }
 .lx-teksti { font-size: 17px; line-height: 1.62; }
 .lx-teksti p + p { margin-top: 14px; }
@@ -425,7 +432,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-galleria { display: grid; gap: var(--ev-rako); margin: 0; padding: 0; list-style: none; }
 .lx-galleria img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; border: 1px solid var(--lx-viiva); border-radius: 20px; }
 @media (max-width: 639.98px) { .lx-galleria[data-maara="2"], .lx-galleria[data-maara="4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lx-galleria[data-maara="3"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lx-galleria[data-maara="3"] > :first-child { grid-column: 1 / -1; } .lx-galleria img { border-radius: 16px; } }
-@media (min-width: 640px) { .lx-galleria[data-maara="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lx-galleria[data-maara="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lx-galleria[data-maara="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lx-galleria[data-maara="1"] { max-width: 640px; } }
+@media (min-width: 640px) { .lx-galleria[data-maara="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lx-galleria[data-maara="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } .lx-galleria[data-maara="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* ── Retkikortti ── */
 .lx-retki h3 { font-size: 19px; }
@@ -582,7 +589,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx .nw > .nwa + .nw-morepages ul { border-color: var(--lx-viiva); }
 .lx .nw > .nwa + .nw-morepages a { display: inline-flex; align-items: center; min-height: 44px; border-color: var(--lx-viiva-valo); background: none; color: var(--lx-linkki); }
 .lx .nw > .nwa + .nw-morepages a:hover { border-color: #fff; color: #fff; }
-@media (min-width: 1024px) { .lx .nwl .nwa-sailio { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; } }
+@media (min-width: 1024px) { .lx .nwl + .nw-morepages .nw-wrap, .lx .nwl .nwa-sailio { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; } }
 /* Etusivun uutiset puhelimella rivikorttina: kuva vasemmalla, otsikko ja päivä oikealla. */
 @media (max-width: 639.98px) {
   .lx .nw .nw-grid-2 .nw-card { display: grid; grid-template-columns: 122px minmax(0, 1fr); }
@@ -610,7 +617,8 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 
 /* ── Lakisivut ja 404: sama paneeli ja leveys kuin muilla sivuilla ── */
 .lx-ehdot { padding-block: 95px clamp(40px, 6vw, 72px); background: linear-gradient(180deg, #1B3A70 0, var(--lx-yo) 340px); }
-.lx-ehdot-kortti { padding: 26px 20px 30px; border: 1px solid var(--lx-viiva); border-radius: 24px; background: linear-gradient(180deg, var(--lx-kortti-yla) 0, var(--lx-kortti) 420px); box-shadow: var(--ev-varjo-iso); }
+/* Teksti alkaa samasta reunasta kuin yläpalkin logo, joten sen ympärillä ei ole korttia. */
+.lx-ehdot-kortti { padding: 0; }
 .lx-ehdot-kortti > *, .lx-ehdot-kortti main, .lx-ehdot-kortti [class*="min-h-screen"] { min-height: 0; padding: 0; background: none; }
 .lx-ehdot-kortti [class*="max-w-3xl"] { max-width: none; padding: 0; }
 .lx-ehdot-kortti h1 { margin-bottom: 12px; font-size: clamp(30px, 22px + 1.8vw, 52px); line-height: 1.08; letter-spacing: -.03em; color: #fff; }
@@ -618,9 +626,8 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-ehdot-kortti :is(p, li, td, th) { font-size: 16.5px; line-height: 1.62; color: var(--lx-teksti); }
 .lx-ehdot-kortti a { color: var(--lx-linkki); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 .lx-ehdot-kortti table { min-width: 560px; }
-.lx-ehdot-kortti :is(code, .font-mono) { font-size: 15px; }
-@media (min-width: 640px) { .lx-ehdot-kortti { padding: 36px 36px 40px; } }
-@media (min-width: 1024px) { .lx-ehdot { padding-top: 95px; } .lx-ehdot-kortti { padding: 44px 56px 48px; } .lx-ehdot-kortti :is(p, li) { max-width: 86ch; } }
+.lx-ehdot-kortti :is(code, .font-mono) { font-size: 15px; overflow-wrap: anywhere; }
+@media (min-width: 1024px) { .lx-ehdot-kortti :is(p, li) { max-width: 86ch; } }
 
 .lx-404 { min-height: min(760px, 100svh); padding-top: 67px; background: linear-gradient(180deg, #1B3A70 0, var(--lx-yo) 420px); }
 .lx-404 a { min-height: 48px; }

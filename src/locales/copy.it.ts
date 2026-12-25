@@ -234,7 +234,7 @@ const it: SiteCopy = {
       'Da alcuni link di prenotazione riceviamo una piccola commissione. Non cambia il Suo prezzo né quello che consigliamo. Gli annunci a pagamento sono sempre segnalati come tali.',
     ] },
     { title: 'Chi lo gestisce', paragraphs: [
-      { type: 'link', pre: 'Il sito è gestito da LaPeso Oy, nella Lapponia finlandese. Lo stesso piccolo team cura anche ', label: 'LaplandVibes', href: 'https://laplandvibes.com', post: ' e altri siti di viaggio sulla Lapponia.' },
+      { type: 'link', pre: 'Il sito è gestito dalla società finlandese LaPeso Oy. Lo stesso piccolo team cura anche ', label: 'LaplandVibes', href: 'https://laplandvibes.com', post: ' e altri siti di viaggio sulla Lapponia.' },
       'Una persona legge il Suo messaggio e una persona risponde. Se nell’elenco non c’è nulla di adatto al Suo gruppo, lo diciamo con franchezza e proponiamo altro.',
     ] },
     { title: 'Due tipi di viaggio che non accettiamo', paragraphs: [
@@ -255,7 +255,7 @@ const it: SiteCopy = {
     cards: {
       private: {
         eyebrow: 'Organizzare il viaggio',
-        body: 'Chieda di alloggi, date e prezzi. Rispondiamo entro un giorno lavorativo.',
+        body: 'Chieda di alloggi, date e prezzi. Ci dica le date, il numero di persone e i Suoi desideri, e Le proporremo qualcosa di adatto. Rispondiamo entro un giorno lavorativo.',
       },
       press: {
         eyebrow: 'Stampa e partner',
@@ -272,7 +272,7 @@ const it: SiteCopy = {
     },
     privateCta: 'Chieda suggerimenti',
     operatorEyebrow: 'Chi gestisce il sito',
-    location: 'Lapponia finlandese. L’azienda è registrata in Finlandia.',
+    location: 'L’azienda è registrata in Finlandia.',
     aboutPre: 'Scopra di più alla pagina ',
     aboutLabel: 'Chi siamo',
     aboutPost: '.',
