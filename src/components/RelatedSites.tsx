@@ -162,7 +162,7 @@ export default function RelatedSites({ yla, ala }: { yla: Vari; ala: Vari }) {
   return (
     <Osio yla={yla} ala={ala}>
       <OsionOtsikko otsikko={t.h2} />
-      <div className="ev-ruudukko lx-verkosto">
+      <div className="lx-kortit lx-verkosto" data-maara={t.cards.length}>
         {t.cards.map((card) => (
           <a key={card.href} className="ev-kortti" href={card.href === 'https://laplanddeals.com/' ? card.href : sisterHref(card.href, lang)} target="_blank" rel="noopener">
             <div className="ev-kortti-kuva"><Kuva src={KUVA[new URL(card.href).hostname]} koko="laatta" /></div>

@@ -512,7 +512,13 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 
 /* ── Verkoston kortit ── */
 /* Puhelimella pienissä laatoissa on kuva ja nimi, kuten verkoston etusivulla. */
-@media (max-width: 639.98px) { .lx-verkosto .ev-kortti-teksti { justify-content: center; padding: 10px 12px; } .lx-verkosto .ev-kortti-teksti > :is(p, .ev-linkki) { display: none; } }
+@media (max-width: 639.98px) {
+  .lx-verkosto { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lx-verkosto > .ev-kortti:last-child:nth-child(odd) { grid-column: 1 / -1; display: grid; grid-template-columns: 44% minmax(0, 1fr); }
+  .lx-verkosto > .ev-kortti:last-child:nth-child(odd) .ev-kortti-kuva { aspect-ratio: auto; min-height: 150px; }
+  .lx-verkosto .ev-kortti-teksti { justify-content: center; padding: 10px 12px; }
+  .lx-verkosto .ev-kortti-teksti > :is(p, .ev-linkki) { display: none; }
+}
 
 /* ── Kuvien tekijät ja kumppanilinkkien lause sivun lopussa (SAANNOT 63, 121) ── */
 .lx-loppu { padding-block: 8px 30px; background: var(--lx-loppu-pohja, var(--lx-yo)); }
