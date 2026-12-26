@@ -325,7 +325,7 @@
 .nwa-aihe a:hover{text-decoration:underline;text-underline-offset:4px}
 .nwa h1.nwa-otsikko{margin:0 0 18px;font-family:inherit;font-weight:700;font-size:36px;line-height:1.06;letter-spacing:-.025em;color:#0F172A;text-wrap:balance}
 .nwa-johdanto{margin:0 0 26px;font-size:18px;line-height:1.6;color:#0F172A}
-.nwa :is(h1,h2,p,dd,span):lang(ja){word-break:auto-phrase;line-break:strict}
+.nwa :is(h1,h2,p,dd,span):where(:not([data-cjk-pitka])):lang(ja){word-break:auto-phrase;line-break:strict} /* pitkä katakanasana katkeaa sisältä vain, jos se ei mahdu riville (cjkOtsikotPlugin.ts): muuten otsikko ylitti puhelimen reunan */
 .nwa :is(h1,h2,p,dd,span):lang(ko){word-break:keep-all}
 .nwa h1.nwa-otsikko:is(:lang(ja),:lang(zh),:lang(ko)){font-size:30px;line-height:1.28;letter-spacing:0}
 @media(max-width:379.98px){.nwa h1.nwa-otsikko{font-size:32px}}

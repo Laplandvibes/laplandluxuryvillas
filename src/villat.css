@@ -286,7 +286,11 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 .lx-viikot { display: grid; grid-auto-flow: column; grid-auto-columns: min(86vw, 420px); gap: var(--ev-rako); margin: 0 calc(-1 * var(--ev-reuna)); padding: 4px var(--ev-reuna) 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--ev-reuna); list-style: none; scrollbar-width: thin; scrollbar-color: var(--lx-viiva-valo) transparent; }
 .lx-viikot > li { scroll-snap-align: start; }
 .lx-viikot .ev-kortti-sisus { gap: 11px; }
-@media (max-width: 1023.98px) { .lx-viikot .ev-kortti-kuva { aspect-ratio: 16 / 9; } }
+@media (max-width: 1023.98px) {
+  .lx-viikot .ev-kortti-kuva { aspect-ratio: 16 / 9; }
+  /* Seuraava kortti häipyy reunaan eikä katkea kesken sanan (sama 30 px kuin hubin aiherivissä). */
+  .lx-viikot, .lx-mokkirivi { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 30px), transparent); }
+}
 .lx-viikot h3 { font-size: 21px; line-height: 1.2; }
 .lx-viikko-kausi { font-size: 15px !important; font-weight: 650; color: var(--lx-nimi) !important; }
 .lx-viikko-rivit { margin: auto 0 0; padding: 0; list-style: none; border-top: 1px solid var(--lx-viiva); }
