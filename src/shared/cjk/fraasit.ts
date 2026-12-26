@@ -51,6 +51,8 @@ const EI_LOPPUUN = /[(（[［{｛「『【〔〈《“‘]$/u;
 const ZH_EDELLISEEN = /^[的地得了们們着著过過之]$/u;
 // japanin kunniaetuliite kuuluu seuraavaan sanaan
 const JA_ETULIITE = /^[ごお御]$/u;
+// etuliitekanji kuuluu seuraavaan sanaan, kun se on kahden katakanasanan välissä (ロヴァニエミ|新ガラスイグルー)
+const JA_ALKULIITE = /^[新旧当各全両同毎元本総準副超再初諸]$/u;
 // japanin partikkeli, jonka JÄLKEEN on lauseenosaraja
 const JA_PARTIKKELI = /^[のはがをにへとでもやて]$/u;
 // monimerkkinen partikkeli, pääte tai apuverbi, joka ei irtoa edeltävästä katakanasanasta (ロヴァニエミ|から, オーロラ|という)
@@ -117,8 +119,10 @@ export function katkokohdat(teksti: string): number[] {
     else if (CJK.test(a) && NUMERO.test(b)) l = /[第約约每毎共計计近逾]/u.test(a) ? 'kova' : 'pehmea'; // 第6條; 6月から|7月
     else if (ja) {
       if (JA_ETULIITE.test(edTeksti)) l = 'kova'; // ご|期待
-      else if (ed.length === 1 && HAN.test(a) && KATA.test(b)) l = 'kova'; // etuliite: 当|サイト
-      else if (nyt.length === 1 && HAN.test(b) && KATA.test(a)) l = 'kova'; // pääte: イグルー|泊
+      // Yksi kanji kahden katakanasanan välissä kuuluu vain toiseen sanaan: 新 ja muut etuliitteet seuraavaan (ロヴァニエミ|新ガラスイグルー),
+      // muut edelliseen (ニューカッスル発|ロヴァニエミ便, オールインクルーシブ型|リゾート). Toisella puolella on pehmeä raja.
+      else if (ed.length === 1 && HAN.test(a) && KATA.test(b)) l = KATA.test(ennenEd) && !JA_ALKULIITE.test(a) ? 'pehmea' : 'kova'; // etuliite: 当|サイト
+      else if (nyt.length === 1 && HAN.test(b) && KATA.test(a)) l = JA_ALKULIITE.test(b) && KATA.test(cps[i + 1] ?? '') ? 'pehmea' : 'kova'; // pääte: イグルー|泊
       // Kunniaetuliitteellä alkava sana (お知らせ, ご予約) on uusi lauseenosa, ei edellisen taivutusta: pehmeä raja.
       // Ilman tätä 求人が出たらお知らせします oli yksi 10 merkin yksikkö, joka keep-allilla levitti flex-rivin
       // otsikon vanhempaansa leveämmäksi (laplandwork /ja/jobs/ 360 px, 8.10.2026).
