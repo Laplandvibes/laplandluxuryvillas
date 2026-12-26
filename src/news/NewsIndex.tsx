@@ -8,6 +8,11 @@ import { NewsChrome, SITE, useNewsHead } from './site';
 import { sido } from './sido';
 import type { NewsMeta } from './types';
 
+const MURUPOLKU: Record<Lang, string> = {
+  en: 'Breadcrumb', fi: 'Murupolku', de: 'Brotkrümelnavigation', ja: 'パンくずリスト', es: 'Ruta de navegación', 'pt-BR': 'Trilha de navegação',
+  'zh-CN': '面包屑导航', ko: '이동 경로', fr: 'Fil d’Ariane', it: 'Percorso di navigazione', nl: 'Broodkruimelpad', sv: 'Brödsmulor',
+}
+
 const KUVIEN_TEKIJAT: Partial<Record<Lang, string>> & { en: string } = {
   en: 'Photo credits', fi: 'Kuvien tekijät', de: 'Bildnachweise', ja: '写真のクレジット', es: 'Créditos de las fotos', 'pt-BR': 'Créditos das fotos',
   'zh-CN': '图片来源', ko: '사진 출처', fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotocredits', sv: 'Bildkällor',
@@ -73,7 +78,7 @@ export default function NewsIndex() {
       <div className="nwa nwl">
         <div className="nwa-sailio">
           <header className="nwa-alku">
-            <nav className="nwa-aihe" aria-label="Breadcrumb">
+            <nav className="nwa-aihe" aria-label={MURUPOLKU[lang] ?? MURUPOLKU.en}>
               <Link to={to('/')}>{ui.ui.home}</Link> <span className="nwl-erotin" aria-hidden="true">›</span> <span aria-current="page">{ui.section}</span>
             </nav>
             <h1 className="nwa-otsikko">{sido(ui.index.h1)}</h1>

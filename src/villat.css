@@ -522,7 +522,7 @@ body { background: var(--lx-yo); color: var(--lx-teksti); font-family: var(--fon
 
 /* ── Kuvien tekijät ja kumppanilinkkien lause sivun lopussa (SAANNOT 63, 121) ── */
 .lx-loppu { padding-block: 8px 30px; background: var(--lx-loppu-pohja, var(--lx-yo)); }
-.lx-kumppanit { max-width: 880px; margin: 0 0 14px; font-size: 14.5px; line-height: 1.55; color: var(--lx-sivu); }
+.lx-kumppanit { max-width: 880px; margin: 0 0 14px; font-size: 16px; line-height: 1.55; color: var(--lx-sivu); }
 .lx-tekijat { border: 1px solid var(--lx-viiva); border-radius: 16px; background: rgb(9 20 45 / .5); }
 .lx-tekijat summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 10px 20px; list-style: none; cursor: pointer; font-size: 15px; font-weight: 700; color: var(--lx-linkki); }
 .lx-tekijat summary::-webkit-details-marker { display: none; }
